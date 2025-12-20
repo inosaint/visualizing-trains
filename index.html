@@ -770,13 +770,15 @@ var packages = {
             var nodeElement = d3.select(this);
             nodeElement.classed("source", true);
 
-            // Highlight connections
+            // Highlight connections and their nodes
             svg.selectAll("path.link.target-" + d.key)
                 .classed("target", true)
+                .each(updateNodes("source", true))
                 .each(function(link) { addMovingDot(this, link); });
 
             svg.selectAll("path.link.source-" + d.key)
                 .classed("source", true)
+                .each(updateNodes("target", true))
                 .each(function(link) { addMovingDot(this, link); });
 
             // Show tooltip
