@@ -13,6 +13,7 @@
         margin: 0;
         padding: 0;
         overflow: hidden;
+        overflow-x: hidden;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -113,9 +114,13 @@
         border-radius: 8px;
         box-shadow: 0 4px 20px rgba(0,0,0,0.15);
         z-index: 1001;
+      }
+
+      .search-wrapper {
         display: flex;
         align-items: center;
         gap: 8px;
+        position: relative;
       }
 
       .search-box input {
@@ -135,6 +140,53 @@
         width: 18px;
         height: 18px;
         fill: #a0aec0;
+      }
+
+      .search-suggestions {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        margin-top: 8px;
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        max-height: 300px;
+        overflow-y: auto;
+        display: none;
+        z-index: 1002;
+      }
+
+      .search-suggestions.active {
+        display: block;
+      }
+
+      .search-suggestion-item {
+        padding: 10px 16px;
+        cursor: pointer;
+        font-size: 13px;
+        color: #2d3748;
+        transition: background 0.2s;
+        border-bottom: 1px solid #e2e8f0;
+      }
+
+      .search-suggestion-item:last-child {
+        border-bottom: none;
+      }
+
+      .search-suggestion-item:hover {
+        background: #f7fafc;
+      }
+
+      .search-suggestion-item .station-name {
+        font-weight: 500;
+        color: #1a202c;
+      }
+
+      .search-suggestion-item .connection-count {
+        font-size: 11px;
+        color: #718096;
+        margin-left: 8px;
       }
 
       /* Info Icon */
@@ -331,10 +383,13 @@
 
     <!-- Search Box -->
     <div class="search-box">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-        <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
-      </svg>
-      <input type="text" id="searchInput" placeholder="Search station...">
+      <div class="search-wrapper">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+        </svg>
+        <input type="text" id="searchInput" placeholder="Search station..." autocomplete="off">
+        <div class="search-suggestions" id="searchSuggestions"></div>
+      </div>
     </div>
 
     <!-- Info Icon -->
@@ -649,12 +704,96 @@ var packages = {
     <script>
       // Search functionality
       var searchInput = document.getElementById('searchInput');
+      var searchSuggestions = document.getElementById('searchSuggestions');
       var searchTimeout;
+      var allStations = [];
+
+      // Collect all station data
+      setTimeout(function() {
+        svg.selectAll(".node").each(function(d) {
+          if (d.key && d.name) {
+            allStations.push({
+              key: d.key,
+              name: d.name,
+              connectionCount: d.imports ? d.imports.length : 0,
+              data: d
+            });
+          }
+        });
+      }, 1000);
+
+      function showSuggestions(searchTerm) {
+        var matches = allStations.filter(function(station) {
+          return station.key.toLowerCase().indexOf(searchTerm) !== -1;
+        }).slice(0, 10); // Limit to 10 results
+
+        if (matches.length === 0) {
+          searchSuggestions.classList.remove('active');
+          return;
+        }
+
+        var html = matches.map(function(station) {
+          var displayName = station.key.replace(/-/g, ' ');
+          return '<div class="search-suggestion-item" data-key="' + station.key + '">' +
+                 '<span class="station-name">' + displayName + '</span>' +
+                 '<span class="connection-count">' + station.connectionCount + ' connections</span>' +
+                 '</div>';
+        }).join('');
+
+        searchSuggestions.innerHTML = html;
+        searchSuggestions.classList.add('active');
+
+        // Add click handlers to suggestions
+        var items = searchSuggestions.querySelectorAll('.search-suggestion-item');
+        items.forEach(function(item) {
+          item.addEventListener('click', function() {
+            var stationKey = this.getAttribute('data-key');
+            selectStation(stationKey);
+            searchInput.value = stationKey.replace(/-/g, ' ');
+            searchSuggestions.classList.remove('active');
+          });
+        });
+      }
+
+      function selectStation(stationKey) {
+        // Reset all highlights
+        svg.selectAll(".node").classed("source", false).classed("target", false);
+        svg.selectAll(".link").classed("source", false).classed("target", false);
+        svg.selectAll(".connection-dot").remove();
+
+        // Find and highlight the station
+        svg.selectAll(".node").each(function(d) {
+          if (d.key === stationKey) {
+            // Trigger mouseover for this node
+            var nodeElement = d3.select(this);
+            nodeElement.classed("source", true);
+
+            // Highlight connections
+            svg.selectAll("path.link.target-" + d.key)
+                .classed("target", true)
+                .each(function(link) { addMovingDot(this, link); });
+
+            svg.selectAll("path.link.source-" + d.key)
+                .classed("source", true)
+                .each(function(link) { addMovingDot(this, link); });
+
+            // Show tooltip
+            showTooltip(d.name, d.connections || d.imports);
+          }
+        });
+      }
 
       searchInput.addEventListener('input', function() {
         clearTimeout(searchTimeout);
         searchTimeout = setTimeout(function() {
           var searchTerm = searchInput.value.toLowerCase().trim();
+
+          // Show suggestions if 3+ characters
+          if (searchTerm.length >= 3) {
+            showSuggestions(searchTerm);
+          } else {
+            searchSuggestions.classList.remove('active');
+          }
 
           // Reset all highlights if search is empty
           if (!searchTerm) {
@@ -664,25 +803,14 @@ var packages = {
             hideTooltip();
             return;
           }
-
-          // Find matching stations
-          svg.selectAll(".node").each(function(d) {
-            if (d.key && d.key.toLowerCase().indexOf(searchTerm) !== -1) {
-              // Trigger mouseover for this node
-              var nodeElement = d3.select(this);
-              nodeElement.classed("source", true);
-
-              // Highlight connections
-              svg.selectAll("path.link.target-" + d.key)
-                  .classed("target", true)
-                  .each(function(link) { addMovingDot(this, link); });
-
-              svg.selectAll("path.link.source-" + d.key)
-                  .classed("source", true)
-                  .each(function(link) { addMovingDot(this, link); });
-            }
-          });
         }, 300);
+      });
+
+      // Close suggestions when clicking outside
+      document.addEventListener('click', function(e) {
+        if (!searchInput.contains(e.target) && !searchSuggestions.contains(e.target)) {
+          searchSuggestions.classList.remove('active');
+        }
       });
 
       // Modal functionality

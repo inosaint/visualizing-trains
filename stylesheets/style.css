@@ -126,7 +126,7 @@ path.arc {
 .link {
   fill: none;
   stroke: #1f77b4;
-  stroke-opacity: .2;
+  stroke-opacity: .1;
   pointer-events: stroke;
   stroke-width: 3px;
   cursor: pointer;
