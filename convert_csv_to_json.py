@@ -5,6 +5,7 @@ from collections import defaultdict
 
 # Read CSV and build station connections
 stations = defaultdict(set)
+all_stations = set()
 
 with open('trains-full.csv', 'r', encoding='utf-8') as csvfile:
     reader = csv.DictReader(csvfile)
@@ -16,8 +17,17 @@ with open('trains-full.csv', 'r', encoding='utf-8') as csvfile:
         if not from_station or not to_station or from_station == to_station:
             continue
 
+        # Track all stations
+        all_stations.add(from_station)
+        all_stations.add(to_station)
+
         # Add bidirectional connection
         stations[from_station].add(to_station)
+
+# Ensure all referenced stations exist (even with empty imports)
+for station in all_stations:
+    if station not in stations:
+        stations[station] = set()
 
 # Convert to required JSON format
 output = []

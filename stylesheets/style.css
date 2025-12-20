@@ -117,7 +117,9 @@ path.arc {
   fill: none;
   stroke: #1f77b4;
   stroke-opacity: .2;
-  pointer-events: none;
+  pointer-events: stroke;
+  stroke-width: 3px;
+  cursor: pointer;
   transition: stroke-opacity 0.3s ease, stroke-width 0.3s ease;
 }
 
