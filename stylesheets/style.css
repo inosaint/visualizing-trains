@@ -110,7 +110,7 @@ path.arc {
 }
 
 .node text {
-  fill-opacity: 0.3;
+  fill-opacity: 0;
   transition: fill-opacity 0.3s ease;
 }
 

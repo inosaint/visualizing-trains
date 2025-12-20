@@ -103,11 +103,45 @@
         line-height: 1.5;
       }
 
+      /* Search Box */
+      .search-box {
+        position: fixed;
+        top: 30px;
+        left: 30px;
+        background: white;
+        padding: 12px 16px;
+        border-radius: 8px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        z-index: 1001;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .search-box input {
+        border: none;
+        outline: none;
+        font-family: 'Inter', sans-serif;
+        font-size: 14px;
+        width: 200px;
+        color: #2d3748;
+      }
+
+      .search-box input::placeholder {
+        color: #a0aec0;
+      }
+
+      .search-box svg {
+        width: 18px;
+        height: 18px;
+        fill: #a0aec0;
+      }
+
       /* Info Icon */
       .info-icon {
         position: fixed;
-        bottom: 30px;
-        left: 30px;
+        top: 30px;
+        right: 30px;
         width: 48px;
         height: 48px;
         background: white;
@@ -155,7 +189,7 @@
       .info-modal {
         position: fixed;
         top: 0;
-        right: -500px;
+        right: -450px;
         width: 450px;
         height: 100vh;
         background: white;
@@ -259,9 +293,18 @@
           overflow-y: auto;
         }
 
-        .info-icon {
-          bottom: 20px;
+        .search-box {
+          top: 20px;
           left: 20px;
+        }
+
+        .search-box input {
+          width: 150px;
+        }
+
+        .info-icon {
+          top: 20px;
+          right: 20px;
           width: 44px;
           height: 44px;
         }
@@ -284,6 +327,14 @@
     <div class="hover-tooltip" id="tooltip">
       <strong id="tooltip-title"></strong>
       <div class="connections" id="tooltip-content"></div>
+    </div>
+
+    <!-- Search Box -->
+    <div class="search-box">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+      </svg>
+      <input type="text" id="searchInput" placeholder="Search station...">
     </div>
 
     <!-- Info Icon -->
@@ -313,12 +364,6 @@
       <p>The full dataset can be found <a href="./data/trains-full.csv">here</a>.</p>
 
       <p>Concept by <a href="http://twitter.com/kenneth">Kenneth</a> and <a href="http://in.linkedin.com/pub/shweta-humnabadkar-cua/7/997/457">Shweta</a>, students of Information and Interface Design, at National Institute of Design, R & D Campus Bangalore.</p>
-
-      <div class="stations">
-        <h4>Live Connections</h4>
-        <p><strong>From:</strong> <br><span id="from">Hover over a station</span></p>
-        <p><strong>To:</strong> <br><span id="to">—</span></p>
-      </div>
     </div>
 
     <script src="./d3/d3.v3.min.js"></script>
@@ -328,8 +373,7 @@
 var w = 1280,
     h = 740,
     rx = w / 2,
-    ry = h / 2,
-    toStations = "";
+    ry = h / 2;
 
 var cluster = d3.layout.cluster()
     .size([360, ry - 120])
@@ -420,28 +464,6 @@ function mouseover(d) {
       .each(updateNodes("target", true))
       .each(function(link) { addMovingDot(this, link); });
 
-  document.getElementById('from').innerHTML = d.name;
-
-  // Build connection list with train counts
-  if (d.connections && d.connections.length > 0) {
-    for(var i = 0; i < d.connections.length; i++) {
-      var conn = d.connections[i];
-      toStations += conn.name;
-      if (conn.count > 1) {
-        toStations += " (" + conn.count + " trains)";
-      }
-      toStations += "<br>";
-    }
-  } else if (d.imports) {
-    for(var i = 0; i < d.imports.length; i++) {
-      toStations += d.imports[i];
-      toStations += "<br>";
-    }
-  }
-  document.getElementById('to').innerHTML = toStations;
-
-  toStations = "";
-
   // Update tooltip
   showTooltip(d.name, d.connections || d.imports);
 }
@@ -461,10 +483,6 @@ function lineMouseover(d, element) {
   var sourceName = d.source.name.replace(/\./g, ' / ');
   var targetName = d.target.name.replace(/\./g, ' / ');
   showTooltip(sourceName + " → " + targetName, []);
-
-  // Update right panel
-  document.getElementById('from').innerHTML = sourceName;
-  document.getElementById('to').innerHTML = targetName;
 }
 
 function showTooltip(title, connections) {
@@ -629,6 +647,44 @@ var packages = {
     </script>
 
     <script>
+      // Search functionality
+      var searchInput = document.getElementById('searchInput');
+      var searchTimeout;
+
+      searchInput.addEventListener('input', function() {
+        clearTimeout(searchTimeout);
+        searchTimeout = setTimeout(function() {
+          var searchTerm = searchInput.value.toLowerCase().trim();
+
+          // Reset all highlights if search is empty
+          if (!searchTerm) {
+            svg.selectAll(".node").classed("source", false).classed("target", false);
+            svg.selectAll(".link").classed("source", false).classed("target", false);
+            svg.selectAll(".connection-dot").remove();
+            hideTooltip();
+            return;
+          }
+
+          // Find matching stations
+          svg.selectAll(".node").each(function(d) {
+            if (d.key && d.key.toLowerCase().indexOf(searchTerm) !== -1) {
+              // Trigger mouseover for this node
+              var nodeElement = d3.select(this);
+              nodeElement.classed("source", true);
+
+              // Highlight connections
+              svg.selectAll("path.link.target-" + d.key)
+                  .classed("target", true)
+                  .each(function(link) { addMovingDot(this, link); });
+
+              svg.selectAll("path.link.source-" + d.key)
+                  .classed("source", true)
+                  .each(function(link) { addMovingDot(this, link); });
+            }
+          });
+        }, 300);
+      });
+
       // Modal functionality
       var infoIcon = document.getElementById('infoIcon');
       var infoModal = document.getElementById('infoModal');
