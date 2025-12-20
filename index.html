@@ -2,6 +2,7 @@
 <html>
   <head>
     <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
     <link type="text/css" rel="stylesheet" href="./stylesheets/style.css"/>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     <title>Visualizing the Indian Train Network</title>
@@ -251,6 +252,31 @@
         color: #4a5568;
         font-weight: 400;
       }
+
+      /* Mobile Responsiveness */
+      @media (max-width: 768px) {
+        body {
+          overflow-y: auto;
+        }
+
+        .info-icon {
+          bottom: 20px;
+          left: 20px;
+          width: 44px;
+          height: 44px;
+        }
+
+        .info-modal {
+          width: 100%;
+          right: -100%;
+          padding: 30px 20px;
+        }
+
+        .hover-tooltip {
+          max-width: 200px;
+          font-size: 12px;
+        }
+      }
     </style>
   </head>
   <body>
@@ -299,8 +325,8 @@
 
     <script type="text/javascript">
 
-var w = 2560,
-    h = 1480,
+var w = 1280,
+    h = 740,
     rx = w / 2,
     ry = h / 2,
     toStations = "";
@@ -361,6 +387,17 @@ d3.json("trains-full.json", function(classes) {
       .attr("dy", ".31em")
       .attr("text-anchor", function(d) { return d.x < 180 ? "start" : "end"; })
       .attr("transform", function(d) { return d.x < 180 ? null : "rotate(180)"; })
+      .style("font-size", function(d) {
+        // Scale text based on connection count
+        var connectionCount = d.imports ? d.imports.length : 0;
+        if (connectionCount >= 20) return "14px";
+        if (connectionCount >= 10) return "12px";
+        return "10px";
+      })
+      .style("font-weight", function(d) {
+        var connectionCount = d.imports ? d.imports.length : 0;
+        return connectionCount >= 10 ? "600" : "400";
+      })
       .text(function(d) { var str = d.key; str = str.replace(/-/g, ' '); return str; })
       .on("mouseover", mouseover)
       .on("mouseout", mouseout)
@@ -385,21 +422,37 @@ function mouseover(d) {
 
   document.getElementById('from').innerHTML = d.name;
 
-  for(var i = 0; i < d.imports.length; i++) {
-    toStations += d.imports[i];
-    toStations += "<br>";
+  // Build connection list with train counts
+  if (d.connections && d.connections.length > 0) {
+    for(var i = 0; i < d.connections.length; i++) {
+      var conn = d.connections[i];
+      toStations += conn.name;
+      if (conn.count > 1) {
+        toStations += " (" + conn.count + " trains)";
+      }
+      toStations += "<br>";
+    }
+  } else if (d.imports) {
+    for(var i = 0; i < d.imports.length; i++) {
+      toStations += d.imports[i];
+      toStations += "<br>";
+    }
   }
   document.getElementById('to').innerHTML = toStations;
 
   toStations = "";
 
   // Update tooltip
-  showTooltip(d.name, d.imports);
+  showTooltip(d.name, d.connections || d.imports);
 }
 
 function lineMouseover(d, element) {
   // Highlight this specific link
   d3.select(element).classed("target", true);
+
+  // Highlight source and target nodes
+  svg.select("#node-" + d.source.key).classed("source", true);
+  svg.select("#node-" + d.target.key).classed("target", true);
 
   // Add moving dot to this line
   addMovingDot(element, d);
@@ -420,7 +473,16 @@ function showTooltip(title, connections) {
 
   if (connections && connections.length > 0) {
     var connectionsHTML = connections.map(function(c) {
-      return c.replace(/\./g, ' / ');
+      // Handle both array of objects and array of strings
+      if (typeof c === 'object' && c.name) {
+        var text = c.name.replace(/\./g, ' / ');
+        if (c.count > 1) {
+          text += ' (' + c.count + ' trains)';
+        }
+        return text;
+      } else {
+        return c.replace(/\./g, ' / ');
+      }
     }).join('<br>');
     document.getElementById('tooltip-content').innerHTML = connectionsHTML;
   } else {
@@ -484,6 +546,9 @@ function mouseout(d) {
 function lineMouseout() {
   // Remove highlight from all links
   d3.selectAll(".link").classed("target", false).classed("source", false);
+
+  // Remove highlight from all nodes
+  svg.selectAll(".node").classed("source", false).classed("target", false);
 
   // Remove all animated dots
   svg.selectAll(".connection-dot").remove();

@@ -3,8 +3,8 @@ import csv
 import json
 from collections import defaultdict
 
-# Read CSV and build station connections
-stations = defaultdict(set)
+# Read CSV and build station connections with train counts
+stations = defaultdict(lambda: defaultdict(int))
 all_stations = set()
 
 with open('trains-full.csv', 'r', encoding='utf-8') as csvfile:
@@ -21,21 +21,31 @@ with open('trains-full.csv', 'r', encoding='utf-8') as csvfile:
         all_stations.add(from_station)
         all_stations.add(to_station)
 
-        # Add bidirectional connection
-        stations[from_station].add(to_station)
+        # Count trains between stations
+        stations[from_station][to_station] += 1
 
 # Ensure all referenced stations exist (even with empty imports)
 for station in all_stations:
     if station not in stations:
-        stations[station] = set()
+        stations[station] = {}
 
-# Convert to required JSON format
+# Convert to required JSON format with train counts
 output = []
 for station_name in sorted(stations.keys()):
-    connections = sorted(list(stations[station_name]))
+    connections = []
+    for dest_station, train_count in sorted(stations[station_name].items()):
+        connections.append({
+            "name": dest_station,
+            "count": train_count
+        })
+
+    # Also keep simple list for backward compatibility
+    simple_imports = sorted(stations[station_name].keys())
+
     output.append({
         "name": station_name,
-        "imports": connections
+        "imports": simple_imports,
+        "connections": connections
     })
 
 # Write to JSON file

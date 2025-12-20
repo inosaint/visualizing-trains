@@ -136,8 +136,9 @@ path.arc {
 .link.source, .link.target {
   stroke: #1f77b4;
   stroke-opacity: 1;
-  stroke-width: 2px;
+  stroke-width: 3px;
   animation: pulse 1.5s ease-in-out infinite;
+  filter: drop-shadow(0 0 8px rgba(31, 119, 180, 0.8)) brightness(1.3);
 }
 
 @keyframes pulse {
