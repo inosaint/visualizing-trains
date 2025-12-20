@@ -137,6 +137,13 @@ path.arc {
   }
 }
 
+.connection-dot {
+  fill: #1f77b4;
+  stroke: #ffffff;
+  stroke-width: 1px;
+  filter: drop-shadow(0 0 3px rgba(31, 119, 180, 0.8));
+}
+
 .node.target {
   fill: #1f77b4 !important;
 }
