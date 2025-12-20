@@ -1,0 +1,7064 @@
+[
+  {
+    "name": "Abhanpur Junction",
+    "imports": [
+      "Rajim"
+    ]
+  },
+  {
+    "name": "Abohar",
+    "imports": [
+      "Jodhpur Junction"
+    ]
+  },
+  {
+    "name": "Achalpur",
+    "imports": [
+      "Murtajapur"
+    ]
+  },
+  {
+    "name": "Achhnera Junction",
+    "imports": [
+      "KasGanj"
+    ]
+  },
+  {
+    "name": "Adarsh Nagar",
+    "imports": [
+      "Saharsa Junction"
+    ]
+  },
+  {
+    "name": "Adilabad",
+    "imports": [
+      "Huzur Sahib Nanded",
+      "Parli Vaijnath",
+      "Purna Junction",
+      "Tirupati Main"
+    ]
+  },
+  {
+    "name": "Adra Junction",
+    "imports": [
+      "Asansol Junction",
+      "Barkakana Junction",
+      "Kharagpur Junction",
+      "Kolkata Howrah Junction"
+    ]
+  },
+  {
+    "name": "Agartala",
+    "imports": [
+      "Dharmanagar",
+      "Lumding Junction",
+      "Silchar"
+    ]
+  },
+  {
+    "name": "Agra Cantt.",
+    "imports": [
+      "Gwalior Junction",
+      "Jhansi Junction",
+      "Kolkata Chitpur",
+      "Lucknow Junction",
+      "Mumbai Lokmanya Tilak Terminus",
+      "New Delhi",
+      "Old Delhi"
+    ]
+  },
+  {
+    "name": "Agra Fort",
+    "imports": [
+      "Ahmedabad Junction",
+      "Ajmer Junction",
+      "Bandikui Junction",
+      "KasGanj",
+      "Kota Junction",
+      "Ratlam Junction"
+    ]
+  },
+  {
+    "name": "Ahmedabad Junction",
+    "imports": [
+      "Agra Fort",
+      "Ajmer Junction",
+      "Asansol Junction",
+      "Bangalore City Junction",
+      "Bangalore Yesvantpur Junction",
+      "Chennai Central",
+      "Darbhanga Junction",
+      "Delhi Hazrat Nizamuddin",
+      "Haridwar Junction",
+      "Himmatnagar",
+      "Jammu Tawi",
+      "Jodhpur Junction",
+      "Khed Brahma",
+      "Kolkata Howrah Junction",
+      "Mahesana Junction",
+      "Mumbai Bandra Terminus",
+      "Mumbai Borivali",
+      "Mumbai Central",
+      "Muzaffarpur Junction",
+      "Nagpur Junction",
+      "Nandol Dehegam",
+      "New Delhi",
+      "Okha",
+      "Old Delhi",
+      "Patan",
+      "Patna Junction",
+      "Pune Junction",
+      "Puri",
+      "Ranuj",
+      "Shahu Maharaj Terminus",
+      "Udaipur City",
+      "Udhampur",
+      "Vadodara Junction",
+      "Valsad",
+      "Varanasi Junction",
+      "Veraval"
+    ]
+  },
+  {
+    "name": "Aishbagh",
+    "imports": [
+      "Bareilly MG",
+      "Kasganj Mg",
+      "Lal Kuan",
+      "Mailani",
+      "Palia Kalan",
+      "Pilibhit Junction",
+      "Sitapur",
+      "Tanakpur",
+      "Tikunia"
+    ]
+  },
+  {
+    "name": "Ait",
+    "imports": [
+      "Konch"
+    ]
+  },
+  {
+    "name": "Ajmer Junction",
+    "imports": [
+      "Agra Fort",
+      "Ahmedabad Junction",
+      "Bangalore Yesvantpur Junction",
+      "Beawar",
+      "Chandigarh",
+      "Ernakulam Junction (South)",
+      "Haridwar Junction",
+      "Hyderabad Deccan Nampally",
+      "Jaipur Junction",
+      "Jammu Tawi",
+      "Jodhpur Junction",
+      "KishanGanj",
+      "Kolkata Chitpur",
+      "Kolkata Sealdah",
+      "Mumbai Bandra Terminus",
+      "Mumbai Dadar Western",
+      "Mysore Junction",
+      "New Delhi",
+      "New Jalpaiguri",
+      "Radhikapur",
+      "Rajendra Nagar Bihar",
+      "Ranchi Junction",
+      "Ratlam Junction",
+      "Sultanpur",
+      "Udaipur City"
+    ]
+  },
+  {
+    "name": "Akola Junction",
+    "imports": [
+      "Hyderabad Kacheguda",
+      "Mhow",
+      "Parli Vaijnath",
+      "Purna Junction",
+      "Ratlam Junction"
+    ]
+  },
+  {
+    "name": "Alappuzha",
+    "imports": [
+      "Chennai Central",
+      "Dhanbad Junction",
+      "Ernakulam Junction (South)",
+      "Kannur Main",
+      "Kayamkulam Junction",
+      "Kollam Junction",
+      "Tatanagar Junction"
+    ]
+  },
+  {
+    "name": "Aligarh Junction",
+    "imports": [
+      "Bareilly",
+      "Moradabad"
+    ]
+  },
+  {
+    "name": "Alipur Duar Junction",
+    "imports": [
+      "Guwahati",
+      "Kamakhya",
+      "Kolkata Sealdah",
+      "Lumding Junction",
+      "New Cooch Behar",
+      "New Jalpaiguri",
+      "Old Delhi"
+    ]
+  },
+  {
+    "name": "Allahabad City",
+    "imports": [
+      "Kolkata Howrah Junction",
+      "Manduadih",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Allahabad Junction",
+    "imports": [
+      "Chandigarh",
+      "Chopan",
+      "Chunar",
+      "Dehradun",
+      "Faizabad Junction",
+      "Farrukhabad",
+      "Haridwar Junction",
+      "Itarsi Junction",
+      "Jaunpur Junction",
+      "Jhansi Junction",
+      "Kanpur Central",
+      "Khurja Junction",
+      "Lucknow",
+      "Mathura Junction",
+      "Meerut City",
+      "Mughal Sarai Junction",
+      "Mumbai Lokmanya Tilak Terminus",
+      "New Delhi",
+      "Saharanpur",
+      "Udhampur"
+    ]
+  },
+  {
+    "name": "Aluabari Road",
+    "imports": [
+      "New Jalpaiguri"
+    ]
+  },
+  {
+    "name": "Alwar",
+    "imports": [
+      "Mathura Junction"
+    ]
+  },
+  {
+    "name": "Ambala Cantt. Junction",
+    "imports": [
+      "Bhatinda Junction",
+      "Delhi Hazrat Nizamuddin",
+      "Dhuri Junction",
+      "Kalka",
+      "Meerut City",
+      "Muzaffarpur Junction",
+      "Nangal Dam",
+      "Old Delhi",
+      "Patiala",
+      "Shri Ganganagar"
+    ]
+  },
+  {
+    "name": "Ambikapur",
+    "imports": [
+      "Durg Junction",
+      "Jabalpur Junction",
+      "Manendragarh",
+      "Shahdol"
+    ]
+  },
+  {
+    "name": "Amla Junction",
+    "imports": [
+      "Betul",
+      "Chhindwara Junction",
+      "Nagpur Junction"
+    ]
+  },
+  {
+    "name": "Amravati",
+    "imports": [
+      "Badnera Junction",
+      "Bhusaval Junction",
+      "Jabalpur Junction",
+      "Mumbai CST",
+      "Nagpur Junction",
+      "Surat",
+      "Wardha Junction"
+    ]
+  },
+  {
+    "name": "Amritsar Junction",
+    "imports": [
+      "Attari",
+      "Bilaspur Junction",
+      "Chandigarh",
+      "Chhindwara Junction",
+      "Darbhanga Junction",
+      "Dehradun",
+      "Dibrugarh Town",
+      "Haridwar Junction",
+      "Hisar",
+      "Huzur Sahib Nanded",
+      "Indore Junction BG",
+      "Jaipur Junction",
+      "Jaynagar",
+      "Katihar Junction",
+      "Kolkata Chitpur",
+      "Kolkata Howrah Junction",
+      "Kolkata Sealdah",
+      "Mumbai Bandra Terminus",
+      "Mumbai Central",
+      "Mumbai Dadar Central",
+      "New Delhi",
+      "New Jalpaiguri",
+      "Pathankot",
+      "Saharsa Junction",
+      "Tatanagar Junction",
+      "Trivandrum Kochuveli",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Anand Junction",
+    "imports": [
+      "Godhra Junction",
+      "Vadodara Junction",
+      "Vadtal Swaminarayan"
+    ]
+  },
+  {
+    "name": "Anand Nagar",
+    "imports": [
+      "Gonda Junction"
+    ]
+  },
+  {
+    "name": "Andal Junction",
+    "imports": [
+      "Sitarampur"
+    ]
+  },
+  {
+    "name": "Angul",
+    "imports": [
+      "Puri"
+    ]
+  },
+  {
+    "name": "Anupgarh",
+    "imports": [
+      "Suratgarh Junction"
+    ]
+  },
+  {
+    "name": "Ara",
+    "imports": [
+      "Mughal Sarai Junction",
+      "Patna Junction",
+      "Sasaram"
+    ]
+  },
+  {
+    "name": "Arakkonam Junction",
+    "imports": [
+      "Bangalore City Junction",
+      "Chengalpattu",
+      "Chennai Beach",
+      "Chennai Central",
+      "Jolarpettai Junction",
+      "Katpadi Junction",
+      "Nandalur",
+      "Tiruttani",
+      "Vellore Cantt."
+    ]
+  },
+  {
+    "name": "Arsikere Junction",
+    "imports": [
+      "Bangalore City Junction",
+      "Hubli Junction",
+      "Mysore Junction"
+    ]
+  },
+  {
+    "name": "Arvi",
+    "imports": [
+      "Pulgaon Junction"
+    ]
+  },
+  {
+    "name": "Asansol Junction",
+    "imports": [
+      "Adra Junction",
+      "Ahmedabad Junction",
+      "Barddhaman Junction",
+      "Bokaro Steel City",
+      "Dhanbad Junction",
+      "Digha Flag Station",
+      "Gomoh Junction",
+      "Gonda Junction",
+      "Gorakhpur Junction",
+      "Haldia",
+      "Jasidih Junction",
+      "Jhajha",
+      "Kharagpur Junction",
+      "Kolkata Howrah Junction",
+      "Kolkata Sealdah",
+      "Mumbai CST",
+      "Purulia Junction",
+      "Ranchi Junction",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Attari",
+    "imports": [
+      "Amritsar Junction",
+      "Old Delhi"
+    ]
+  },
+  {
+    "name": "Aunrihar Junction",
+    "imports": [
+      "Jaunpur Junction"
+    ]
+  },
+  {
+    "name": "Aurangabad",
+    "imports": [
+      "Hyderabad Deccan Nampally",
+      "Mumbai CST"
+    ]
+  },
+  {
+    "name": "Avadi",
+    "imports": [
+      "Pattabiram East"
+    ]
+  },
+  {
+    "name": "Ayodhya",
+    "imports": [
+      "Gorakhpur Junction",
+      "Mankapur Junction"
+    ]
+  },
+  {
+    "name": "Azamgarh",
+    "imports": [
+      "Manduadih",
+      "Old Delhi"
+    ]
+  },
+  {
+    "name": "Azimganj Junction",
+    "imports": [
+      "Barharwa Junction",
+      "Bhagalpur",
+      "Katwa",
+      "Kolkata Howrah Junction"
+    ]
+  },
+  {
+    "name": "Badarpur Junction",
+    "imports": [
+      "Bhairabi"
+    ]
+  },
+  {
+    "name": "Badnera Junction",
+    "imports": [
+      "Amravati"
+    ]
+  },
+  {
+    "name": "Bagalkot",
+    "imports": [
+      "Bangalore Yesvantpur Junction",
+      "Gadag Junction",
+      "Solapur Junction"
+    ]
+  },
+  {
+    "name": "Baidyanathdham Deoghar",
+    "imports": [
+      "Asansol Junction",
+      "Jasidih Junction",
+      "Ranchi Junction"
+    ]
+  },
+  {
+    "name": "Baijnath Paprola",
+    "imports": [
+      "Pathankot"
+    ]
+  },
+  {
+    "name": "Bairgania",
+    "imports": [
+      "Darbhanga Junction"
+    ]
+  },
+  {
+    "name": "Balaghat Junction",
+    "imports": [
+      "Jabalpur Junction",
+      "Nainpur Junction"
+    ]
+  },
+  {
+    "name": "Balamu Junction",
+    "imports": [
+      "Kanpur Central",
+      "Lucknow",
+      "Shahjehanpur",
+      "Sitapur Cantt."
+    ]
+  },
+  {
+    "name": "Balangir",
+    "imports": [
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "name": "Balgona",
+    "imports": [
+      "Katwa"
+    ]
+  },
+  {
+    "name": "Balharshah Junction",
+    "imports": [
+      "Bhadrachalam Road",
+      "Gondia Junction",
+      "Mumbai CST",
+      "Secunderabad Junction"
+    ]
+  },
+  {
+    "name": "Ballia",
+    "imports": [
+      "Kolkata Sealdah",
+      "Shahganj Junction",
+      "Varanasi City"
+    ]
+  },
+  {
+    "name": "Balurghat",
+    "imports": [
+      "Kolkata Chitpur",
+      "Kolkata Sealdah",
+      "Malda Town",
+      "New Jalpaiguri"
+    ]
+  },
+  {
+    "name": "Bamanhat",
+    "imports": [
+      "New Jalpaiguri"
+    ]
+  },
+  {
+    "name": "Banda Junction",
+    "imports": [
+      "Jhansi Junction",
+      "Mahoba",
+      "Manikpur Junction"
+    ]
+  },
+  {
+    "name": "Bandikui Junction",
+    "imports": [
+      "Agra Fort",
+      "Bareilly",
+      "Mathura Junction",
+      "Rishikesh"
+    ]
+  },
+  {
+    "name": "Bangalore City Junction",
+    "imports": [
+      "Ahmedabad Junction",
+      "Arakkonam Junction",
+      "Arsikere Junction",
+      "Bangarapet Junction",
+      "Bhubaneswar",
+      "Chennai Central",
+      "Chik Ballapur",
+      "Darbhanga Junction",
+      "Delhi Hazrat Nizamuddin",
+      "Dharwar",
+      "Ernakulam Junction (South)",
+      "Gandhidham Bg",
+      "Gorakhpur Junction",
+      "Guwahati",
+      "Hindupur",
+      "Hospet Junction",
+      "Hubli Junction",
+      "Huzur Sahib Nanded",
+      "Hyderabad Kacheguda",
+      "Jodhpur Junction",
+      "Jolarpettai Junction",
+      "Kakinada Town",
+      "Kanniyakumari",
+      "Marikuppam",
+      "Mumbai CST",
+      "Mysore Junction",
+      "Nagercoil Junction",
+      "New Delhi",
+      "Patna Junction",
+      "Puri",
+      "Salem Junction",
+      "Shahu Maharaj Terminus",
+      "Shimoga Town",
+      "Trivandrum Central",
+      "Trivandrum Kochuveli",
+      "Tumkur"
+    ]
+  },
+  {
+    "name": "Bangalore Yesvantpur Junction",
+    "imports": [
+      "Ahmedabad Junction",
+      "Ajmer Junction",
+      "Bagalkot",
+      "Bhagalpur",
+      "Bhubaneswar",
+      "Bijapur",
+      "Chennai Central",
+      "Coimbatore Main Junction",
+      "Delhi Hazrat Nizamuddin",
+      "Delhi Sarai Rohilla",
+      "Devanhalli",
+      "Dibrugarh",
+      "Gorakhpur Junction",
+      "Hatia",
+      "Hosur",
+      "Hyderabad Kacheguda",
+      "Jodhpur Junction",
+      "Kannur Main",
+      "Karwar",
+      "Kolkata Howrah Junction",
+      "Korba",
+      "Lucknow",
+      "Machilipatnam",
+      "Mumbai Dadar Central",
+      "Muzaffarpur Junction",
+      "Mysore Junction",
+      "Puducherry",
+      "Salem Junction",
+      "Secunderabad Junction",
+      "Solapur Junction",
+      "Tatanagar Junction",
+      "Tirupati Main",
+      "Trivandrum Kochuveli",
+      "Vasco Da Gama",
+      "Vijayawada Junction"
+    ]
+  },
+  {
+    "name": "Bangarapet Junction",
+    "imports": [
+      "Bangalore City Junction",
+      "Marikuppam"
+    ]
+  },
+  {
+    "name": "Banka",
+    "imports": [
+      "Bhagalpur",
+      "Rajendra Nagar Bihar"
+    ]
+  },
+  {
+    "name": "Bankura",
+    "imports": [
+      "Kolkata Shalimar"
+    ]
+  },
+  {
+    "name": "Banmankhi Junction",
+    "imports": [
+      "Bihariganj",
+      "Budhma"
+    ]
+  },
+  {
+    "name": "Banspani",
+    "imports": [
+      "Puri"
+    ]
+  },
+  {
+    "name": "Baramati",
+    "imports": [
+      "Daund Junction",
+      "Pune Junction"
+    ]
+  },
+  {
+    "name": "Barauni Junction",
+    "imports": [
+      "Ernakulam Junction (South)",
+      "Gwalior Junction",
+      "Hajipur Junction",
+      "Jammu Tawi",
+      "Katihar Junction",
+      "Lucknow Junction",
+      "New Delhi",
+      "Saharsa Junction",
+      "Samastipur Junction",
+      "Sonpur Junction"
+    ]
+  },
+  {
+    "name": "Barbil",
+    "imports": [
+      "Kolkata Howrah Junction",
+      "Tatanagar Junction"
+    ]
+  },
+  {
+    "name": "Barddhaman Junction",
+    "imports": [
+      "Asansol Junction",
+      "Barharwa Junction",
+      "Hatia",
+      "Kolkata Howrah Junction",
+      "Malda Town",
+      "Rampur Hat"
+    ]
+  },
+  {
+    "name": "Bareilly",
+    "imports": [
+      "Aligarh Junction",
+      "Barwadih Junction",
+      "Bhuj",
+      "Farrukhabad",
+      "Lal Kuan",
+      "Moradabad",
+      "Mumbai Lokmanya Tilak Terminus",
+      "New Delhi",
+      "Old Delhi",
+      "Prayag",
+      "Roza Junction",
+      "Shakti Nagar",
+      "Singrauli",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Bareilly MG",
+    "imports": [
+      "Aishbagh",
+      "Kasganj Mg",
+      "Lal Kuan",
+      "Mailani",
+      "Pilibhit Junction"
+    ]
+  },
+  {
+    "name": "Barhaj Bazar",
+    "imports": [
+      "Bhatni Junction",
+      "Salempur Junction"
+    ]
+  },
+  {
+    "name": "Barharwa Junction",
+    "imports": [
+      "Azimganj Junction",
+      "Barddhaman Junction",
+      "Rampur Hat",
+      "Sahibganj Junction"
+    ]
+  },
+  {
+    "name": "Bari",
+    "imports": [
+      "Sirmuttra"
+    ]
+  },
+  {
+    "name": "Bari Sadri",
+    "imports": [
+      "Mavli Junction"
+    ]
+  },
+  {
+    "name": "Baripada",
+    "imports": [
+      "Bhubaneswar",
+      "Kolkata Shalimar"
+    ]
+  },
+  {
+    "name": "Barkakana Junction",
+    "imports": [
+      "Adra Junction",
+      "Gomoh Junction",
+      "Patna Junction",
+      "Rajendra Nagar Bihar",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Barmer",
+    "imports": [
+      "Guwahati",
+      "Haridwar Junction",
+      "Jodhpur Junction",
+      "Kalka",
+      "Munabao",
+      "Old Delhi"
+    ]
+  },
+  {
+    "name": "Barsoi Junction",
+    "imports": [
+      "Katihar Junction"
+    ]
+  },
+  {
+    "name": "Barsuan",
+    "imports": [
+      "Biramitrapur"
+    ]
+  },
+  {
+    "name": "Barwadih Junction",
+    "imports": [
+      "Bareilly",
+      "Chunar",
+      "Dehri On Sone",
+      "Gomoh Junction"
+    ]
+  },
+  {
+    "name": "Bathua Bazar",
+    "imports": [
+      "Hajipur Junction"
+    ]
+  },
+  {
+    "name": "Bayana Junction",
+    "imports": [
+      "Jaipur Junction",
+      "Mathura Junction",
+      "Yamuna Bridge Agra"
+    ]
+  },
+  {
+    "name": "Beawar",
+    "imports": [
+      "Ajmer Junction"
+    ]
+  },
+  {
+    "name": "Belgaum",
+    "imports": [
+      "Miraj Junction"
+    ]
+  },
+  {
+    "name": "Bellary Junction",
+    "imports": [
+      "Dharwar",
+      "Guntakal Junction"
+    ]
+  },
+  {
+    "name": "Benoy Badal Dinesh Gardens",
+    "imports": [
+      "Krishnanagar City Junction"
+    ]
+  },
+  {
+    "name": "Berhampore Court",
+    "imports": [
+      "Kolkata Chitpur"
+    ]
+  },
+  {
+    "name": "Betul",
+    "imports": [
+      "Amla Junction"
+    ]
+  },
+  {
+    "name": "Bhadrachalam Road",
+    "imports": [
+      "Dornakal Junction",
+      "Sirpur Town",
+      "Vijayawada Junction"
+    ]
+  },
+  {
+    "name": "Bhadrakh",
+    "imports": [
+      "Cuttack"
+    ]
+  },
+  {
+    "name": "Bhadran",
+    "imports": [
+      "Nadiad Junction"
+    ]
+  },
+  {
+    "name": "Bhagalpur",
+    "imports": [
+      "Azimganj Junction",
+      "Bangalore Yesvantpur Junction",
+      "Banka",
+      "Danapur",
+      "Delhi Anand Vihar Terminus",
+      "Jamalpur Junction",
+      "Malda Town",
+      "Mandar Hill",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Muzaffarpur Junction",
+      "New Delhi",
+      "Ranchi Junction",
+      "Surat"
+    ]
+  },
+  {
+    "name": "Bhagat Ki Kothi",
+    "imports": [
+      "Munabao"
+    ]
+  },
+  {
+    "name": "Bhairabi",
+    "imports": [
+      "Badarpur Junction"
+    ]
+  },
+  {
+    "name": "Bhanvad",
+    "imports": [
+      "Porbandar"
+    ]
+  },
+  {
+    "name": "Bharatpur Junction",
+    "imports": [
+      "KasGanj"
+    ]
+  },
+  {
+    "name": "Bharuch Junction",
+    "imports": [
+      "Kavi",
+      "Surat",
+      "Vadtal Swaminarayan",
+      "Virar"
+    ]
+  },
+  {
+    "name": "Bhatinda Junction",
+    "imports": [
+      "Ambala Cantt. Junction",
+      "Fazilka",
+      "Firozpur Cantt.",
+      "Jammu Tawi",
+      "Lalgarh Junction",
+      "Old Delhi",
+      "Rewari",
+      "Shri Ganganagar",
+      "Suratgarh Junction"
+    ]
+  },
+  {
+    "name": "Bhatni Junction",
+    "imports": [
+      "Barhaj Bazar",
+      "Chhapra Junction",
+      "Manduadih",
+      "Siwan Junction",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Bhavnagar Terminus",
+    "imports": [
+      "Botad Junction",
+      "Kakinada Town",
+      "Mahuva Junction",
+      "Mumbai Bandra Terminus",
+      "Okha",
+      "Palitana",
+      "Surat",
+      "Surendranagar",
+      "Trivandrum Kochuveli"
+    ]
+  },
+  {
+    "name": "Bhikhna Thori",
+    "imports": [
+      "Narkatiaganj Junction"
+    ]
+  },
+  {
+    "name": "Bhilad",
+    "imports": [
+      "Vadodara Junction"
+    ]
+  },
+  {
+    "name": "Bhildi",
+    "imports": [
+      "Jodhpur Junction"
+    ]
+  },
+  {
+    "name": "Bhimavaram Junction",
+    "imports": [
+      "Gudivada Junction",
+      "Rajahmundry"
+    ]
+  },
+  {
+    "name": "Bhind",
+    "imports": [
+      "Gwalior Junction",
+      "Indore Junction BG",
+      "Kota Junction"
+    ]
+  },
+  {
+    "name": "Bhiwani",
+    "imports": [
+      "Kalka",
+      "Kanpur Central",
+      "Mathura Junction",
+      "Old Delhi",
+      "Rewari",
+      "Rohtak Junction"
+    ]
+  },
+  {
+    "name": "Bhojudih Junction",
+    "imports": [
+      "Kolkata Shalimar"
+    ]
+  },
+  {
+    "name": "Bhopal HabibGanj",
+    "imports": [
+      "Dahod",
+      "Delhi Hazrat Nizamuddin",
+      "Indore Junction BG",
+      "Jabalpur Junction",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Rewa"
+    ]
+  },
+  {
+    "name": "Bhopal Junction",
+    "imports": [
+      "Bilaspur Junction",
+      "Bina Junction",
+      "Chirmiri",
+      "Damoh",
+      "Durg Junction",
+      "Gwalior Junction",
+      "Indore Junction BG",
+      "Itarsi Junction",
+      "Jaipur Junction",
+      "Jodhpur Junction",
+      "Kolkata Howrah Junction",
+      "Lucknow Junction",
+      "New Delhi",
+      "Partapgarh Junction",
+      "Ujjain Junction"
+    ]
+  },
+  {
+    "name": "Bhubaneswar",
+    "imports": [
+      "Balangir",
+      "Bangalore City Junction",
+      "Bangalore Yesvantpur Junction",
+      "Baripada",
+      "Chennai Central",
+      "Dhanbad Junction",
+      "Jagdalpur",
+      "Jharsuguda Junction",
+      "Kendujhargarh",
+      "Khurda Road Junction",
+      "Kirandul",
+      "Kolkata Howrah Junction",
+      "Mumbai CST",
+      "Mumbai Lokmanya Tilak Terminus",
+      "New Delhi",
+      "Puducherry",
+      "Pune Junction",
+      "Rameswaram",
+      "Rourkela",
+      "Secunderabad Junction",
+      "Tirupati Main",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Bhuj",
+    "imports": [
+      "Bareilly",
+      "Mumbai Bandra Terminus",
+      "Mumbai Dadar Western",
+      "Pune Junction"
+    ]
+  },
+  {
+    "name": "Bhusaval Junction",
+    "imports": [
+      "Amravati",
+      "Delhi Hazrat Nizamuddin",
+      "Devlali",
+      "Itarsi Junction",
+      "Katni",
+      "Mumbai CST",
+      "Nagpur Junction",
+      "Surat",
+      "Wardha Junction"
+    ]
+  },
+  {
+    "name": "Bihariganj",
+    "imports": [
+      "Banmankhi Junction",
+      "Purnia Junction"
+    ]
+  },
+  {
+    "name": "Bijapur",
+    "imports": [
+      "Bangalore Yesvantpur Junction",
+      "Bolarum",
+      "Hubli Junction",
+      "Mumbai CST",
+      "Raichur",
+      "Solapur Junction"
+    ]
+  },
+  {
+    "name": "Bikaner Junction",
+    "imports": [
+      "Delhi Sarai Rohilla",
+      "Guwahati",
+      "Jaipur Junction",
+      "Jaisalmer",
+      "Kolkata Chitpur",
+      "Kolkata Howrah Junction",
+      "Mumbai Bandra Terminus",
+      "Mumbai Dadar Western",
+      "Secunderabad Junction",
+      "Trivandrum Kochuveli"
+    ]
+  },
+  {
+    "name": "Bilaspur Junction",
+    "imports": [
+      "Amritsar Junction",
+      "Bhopal Junction",
+      "Chennai Central",
+      "Chirmiri",
+      "Ernakulam Junction (South)",
+      "Gevra Road",
+      "Indore Junction BG",
+      "Jharsuguda Junction",
+      "Manmad Junction",
+      "Nagpur Junction",
+      "New Delhi",
+      "Pune Junction",
+      "Raipur Junction",
+      "Rewa",
+      "Tatanagar Junction",
+      "Tirunelveli Junction",
+      "Tirupati Main"
+    ]
+  },
+  {
+    "name": "Bilimora Junction",
+    "imports": [
+      "Waghai"
+    ]
+  },
+  {
+    "name": "Bina Junction",
+    "imports": [
+      "Bhopal Junction",
+      "Damoh",
+      "Guna",
+      "Gwalior Junction",
+      "Jhansi Junction",
+      "Katni",
+      "Kota Junction",
+      "Nagda Junction"
+    ]
+  },
+  {
+    "name": "Bir",
+    "imports": [
+      "Khandwa Junction"
+    ]
+  },
+  {
+    "name": "Biramitrapur",
+    "imports": [
+      "Barsuan"
+    ]
+  },
+  {
+    "name": "Biraul",
+    "imports": [
+      "Darbhanga Junction",
+      "Sakri Junction"
+    ]
+  },
+  {
+    "name": "Birur Junction",
+    "imports": [
+      "Shimoga Town"
+    ]
+  },
+  {
+    "name": "Bitragunta",
+    "imports": [
+      "Chennai Central",
+      "Vijayawada Junction"
+    ]
+  },
+  {
+    "name": "Bodeli",
+    "imports": [
+      "Dabhoi Junction",
+      "Pratapnagar"
+    ]
+  },
+  {
+    "name": "Bodhan",
+    "imports": [
+      "Mahbubnagar",
+      "Nizamabad"
+    ]
+  },
+  {
+    "name": "Bokaro Steel City",
+    "imports": [
+      "Asansol Junction",
+      "Kolkata Howrah Junction"
+    ]
+  },
+  {
+    "name": "Bolarum",
+    "imports": [
+      "Hyderabad Deccan Nampally"
+    ]
+  },
+  {
+    "name": "Bolpur Shantiniketan",
+    "imports": [
+      "Kolkata Howrah Junction"
+    ]
+  },
+  {
+    "name": "Bongaigaon",
+    "imports": [
+      "New Jalpaiguri"
+    ]
+  },
+  {
+    "name": "Botad Junction",
+    "imports": [
+      "Bhavnagar Terminus",
+      "Gandhigram",
+      "Surendranagar"
+    ]
+  },
+  {
+    "name": "Brahmapur",
+    "imports": [
+      "Cuttack"
+    ]
+  },
+  {
+    "name": "Budhma",
+    "imports": [
+      "Banmankhi Junction"
+    ]
+  },
+  {
+    "name": "Bulandshahr",
+    "imports": [
+      "Allahabad Junction",
+      "New Delhi"
+    ]
+  },
+  {
+    "name": "Burhwal",
+    "imports": [
+      "Sitapur Cantt."
+    ]
+  },
+  {
+    "name": "Buxar",
+    "imports": [
+      "Islampur",
+      "Mughal Sarai Junction",
+      "Patna Junction"
+    ]
+  },
+  {
+    "name": "Canning",
+    "imports": [
+      "Kolkata Sealdah"
+    ]
+  },
+  {
+    "name": "Castle Rock",
+    "imports": [
+      "Miraj Junction"
+    ]
+  },
+  {
+    "name": "Chakradharpur",
+    "imports": [
+      "Gomoh Junction",
+      "Kolkata Howrah Junction",
+      "Rourkela",
+      "Tatanagar Junction"
+    ]
+  },
+  {
+    "name": "Chalisgaon Junction",
+    "imports": [
+      "Dhule"
+    ]
+  },
+  {
+    "name": "Chamarajanagar",
+    "imports": [
+      "Mysore Junction",
+      "Tirupati Main"
+    ]
+  },
+  {
+    "name": "Chanda Fort",
+    "imports": [
+      "Gondia Junction"
+    ]
+  },
+  {
+    "name": "Chandausi Junction",
+    "imports": [
+      "Moradabad"
+    ]
+  },
+  {
+    "name": "Chandia Road",
+    "imports": [
+      "Chirmiri"
+    ]
+  },
+  {
+    "name": "Chandigarh",
+    "imports": [
+      "Ajmer Junction",
+      "Allahabad Junction",
+      "Amritsar Junction",
+      "Chennai Central",
+      "Dibrugarh Town",
+      "Lucknow",
+      "Lucknow Junction",
+      "Trivandrum Kochuveli"
+    ]
+  },
+  {
+    "name": "Chandod",
+    "imports": [
+      "Dabhoi Junction",
+      "Miyagam Karjan"
+    ]
+  },
+  {
+    "name": "Chandrapura",
+    "imports": [
+      "Dhanbad Junction"
+    ]
+  },
+  {
+    "name": "Chaparmukh Junction",
+    "imports": [
+      "Guwahati",
+      "Silghat Town"
+    ]
+  },
+  {
+    "name": "Chengalpattu",
+    "imports": [
+      "Arakkonam Junction",
+      "Chennai Beach"
+    ]
+  },
+  {
+    "name": "Chennai Beach",
+    "imports": [
+      "Arakkonam Junction",
+      "Chengalpattu",
+      "Pallavaram",
+      "St Thomas Mount",
+      "Tambaram",
+      "Tirumalpur",
+      "Tiruttani",
+      "Velachery"
+    ]
+  },
+  {
+    "name": "Chennai Central",
+    "imports": [
+      "Ahmedabad Junction",
+      "Alappuzha",
+      "Arakkonam Junction",
+      "Avadi",
+      "Bangalore City Junction",
+      "Bangalore Yesvantpur Junction",
+      "Bhubaneswar",
+      "Bilaspur Junction",
+      "Chhapra Junction",
+      "Coimbatore Main Junction",
+      "Dehradun",
+      "Delhi Hazrat Nizamuddin",
+      "Erode Junction",
+      "Gudur Junction",
+      "Haldia",
+      "Hubli Junction",
+      "Hyderabad Deccan Nampally",
+      "Jaipur Junction",
+      "Jammu Tawi",
+      "Kolkata Howrah Junction",
+      "Kollam Junction",
+      "Lucknow",
+      "Mangalore Central",
+      "Mettupalayam",
+      "Mumbai CST",
+      "Mysore Junction",
+      "Nagercoil Junction",
+      "New Delhi",
+      "New Jalpaiguri",
+      "Sainagar Shirdi",
+      "Sri Satya Sai Prasanthi Nilayam",
+      "Tirupati Main",
+      "Tiruppattur",
+      "Tiruttani",
+      "Tiruvallur",
+      "Trivandrum Central",
+      "Vasco Da Gama",
+      "Vijayawada Junction"
+    ]
+  },
+  {
+    "name": "Chennai Egmore",
+    "imports": [
+      "Dibrugarh",
+      "Gaya Junction",
+      "Guruvayur",
+      "Guwahati",
+      "Hyderabad Kacheguda",
+      "Jodhpur Junction",
+      "Kakinada Port",
+      "Kanniyakumari",
+      "Kumbakonam",
+      "Madurai Junction",
+      "Mangalore Central",
+      "Mannargudi",
+      "Mettur Dam",
+      "Mumbai Dadar Central",
+      "Nagercoil Junction",
+      "Nagore",
+      "Puducherry",
+      "Rameswaram",
+      "Salem Junction",
+      "Sengottai",
+      "Tiruchendur",
+      "Tiruchirappalli Junction",
+      "Tirunelveli Junction",
+      "Trivandrum Central",
+      "Tuticorin"
+    ]
+  },
+  {
+    "name": "Cheruvathur",
+    "imports": [
+      "Mangalore Central"
+    ]
+  },
+  {
+    "name": "Chhapra Junction",
+    "imports": [
+      "Bhatni Junction",
+      "Chennai Central",
+      "Durg Junction",
+      "Gorakhpur Junction",
+      "Kanpur Anwarganj",
+      "Mathura Junction",
+      "Mau Junction",
+      "Mumbai CST",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Siwan Junction",
+      "Sonpur Junction",
+      "Tatanagar Junction",
+      "Thawe Junction",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Chhindwara Junction",
+    "imports": [
+      "Amla Junction",
+      "Amritsar Junction",
+      "Delhi Sarai Rohilla",
+      "Gorakhpur Junction",
+      "Indore Junction BG",
+      "Junnor Deo",
+      "Nagpur Junction",
+      "Nainpur Junction"
+    ]
+  },
+  {
+    "name": "Chhota Udepur",
+    "imports": [
+      "Pratapnagar"
+    ]
+  },
+  {
+    "name": "Chik Ballapur",
+    "imports": [
+      "Bangalore City Junction"
+    ]
+  },
+  {
+    "name": "Chikjajur Junction",
+    "imports": [
+      "Chitradurg",
+      "Guntakal Junction",
+      "Hubli Junction"
+    ]
+  },
+  {
+    "name": "Chirmiri",
+    "imports": [
+      "Bhopal Junction",
+      "Bilaspur Junction",
+      "Chandia Road",
+      "Damoh",
+      "Durg Junction",
+      "Manendragarh",
+      "Rewa"
+    ]
+  },
+  {
+    "name": "Chitradurg",
+    "imports": [
+      "Chikjajur Junction",
+      "Harihar"
+    ]
+  },
+  {
+    "name": "Chitrakoot",
+    "imports": [
+      "Kanpur Central"
+    ]
+  },
+  {
+    "name": "Chittaranjan",
+    "imports": [
+      "Kolkata Chitpur"
+    ]
+  },
+  {
+    "name": "Chittaurgarh",
+    "imports": [
+      "Ratlam Junction",
+      "Udaipur City"
+    ]
+  },
+  {
+    "name": "Chittoor",
+    "imports": [
+      "Hyderabad Kacheguda"
+    ]
+  },
+  {
+    "name": "Chopan",
+    "imports": [
+      "Allahabad Junction",
+      "Gomoh Junction",
+      "Katni",
+      "Ranchi Junction",
+      "Shakti Nagar"
+    ]
+  },
+  {
+    "name": "Choranda Junction",
+    "imports": [
+      "Dabhoi Junction"
+    ]
+  },
+  {
+    "name": "Chunar",
+    "imports": [
+      "Allahabad Junction",
+      "Chopan"
+    ]
+  },
+  {
+    "name": "Churu",
+    "imports": [
+      "Jaipur Junction",
+      "Sikar Junction"
+    ]
+  },
+  {
+    "name": "Coimbatore Main Junction",
+    "imports": [
+      "Bangalore Yesvantpur Junction",
+      "Chennai Central",
+      "Delhi Hazrat Nizamuddin",
+      "Jaipur Junction",
+      "Kannur Main",
+      "Mangalore Central",
+      "Mayiladuturai Junction",
+      "Mettupalayam",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Nagercoil Junction",
+      "Rajkot Junction",
+      "Thrissur City",
+      "Tirupati Main",
+      "Tuticorin"
+    ]
+  },
+  {
+    "name": "Coonoor",
+    "imports": [
+      "Udagamandalam"
+    ]
+  },
+  {
+    "name": "Cuddalore Port Junction",
+    "imports": [
+      "Tiruchirappalli Junction",
+      "Vriddhachalam Junction"
+    ]
+  },
+  {
+    "name": "Cuttack",
+    "imports": [
+      "Bhadrakh",
+      "Brahmapur",
+      "Paradip",
+      "Puri"
+    ]
+  },
+  {
+    "name": "Dabhoi Junction",
+    "imports": [
+      "Chandod",
+      "Choranda Junction",
+      "Malsar",
+      "Miyagam Karjan",
+      "Miyagam Karjan Junction NG"
+    ]
+  },
+  {
+    "name": "Dahanu Road",
+    "imports": [
+      "Mumbai Central",
+      "Virar"
+    ]
+  },
+  {
+    "name": "Dahod",
+    "imports": [
+      "Bhopal HabibGanj",
+      "Valsad"
+    ]
+  },
+  {
+    "name": "Dalli Rajhara",
+    "imports": [
+      "Durg Junction",
+      "Raipur Junction"
+    ]
+  },
+  {
+    "name": "Damoh",
+    "imports": [
+      "Bhopal Junction",
+      "Bina Junction",
+      "Kota Junction"
+    ]
+  },
+  {
+    "name": "Danapur",
+    "imports": [
+      "Bhagalpur",
+      "Durg Junction",
+      "Giridih",
+      "Jaynagar",
+      "Kamakhya",
+      "Kolkata Howrah Junction",
+      "Mokameh Junction",
+      "New Jalpaiguri",
+      "Raghunathpur",
+      "Rajgir",
+      "Saharsa Junction",
+      "Sahibganj Junction",
+      "Tatanagar Junction"
+    ]
+  },
+  {
+    "name": "Dankuni",
+    "imports": [
+      "Kolkata Sealdah"
+    ]
+  },
+  {
+    "name": "Darbhanga Junction",
+    "imports": [
+      "Ahmedabad Junction",
+      "Amritsar Junction",
+      "Bairgania",
+      "Bangalore City Junction",
+      "Biraul",
+      "Guwahati",
+      "Hyderabad Deccan Nampally",
+      "Jaynagar",
+      "Katihar Junction",
+      "Kolkata Chitpur",
+      "Kolkata Howrah Junction",
+      "Mumbai Lokmanya Tilak Terminus",
+      "New Delhi",
+      "New Jalpaiguri",
+      "Patna Junction",
+      "Pune Junction",
+      "Puri",
+      "Samastipur Junction",
+      "Sitamarhi"
+    ]
+  },
+  {
+    "name": "Darjeeling",
+    "imports": [
+      "Kurseong",
+      "To Darjeeling"
+    ]
+  },
+  {
+    "name": "Daund Junction",
+    "imports": [
+      "Baramati",
+      "Huzur Sahib Nanded",
+      "Pune Junction"
+    ]
+  },
+  {
+    "name": "Dauram Madhepura",
+    "imports": [
+      "Saharsa Junction",
+      "Samastipur Junction"
+    ]
+  },
+  {
+    "name": "Degana Junction",
+    "imports": [
+      "Merta Road Junction",
+      "Rewari"
+    ]
+  },
+  {
+    "name": "Dehradun",
+    "imports": [
+      "Allahabad Junction",
+      "Amritsar Junction",
+      "Chennai Central",
+      "Delhi Sarai Rohilla",
+      "Gorakhpur Junction",
+      "Indore Junction BG",
+      "Kathgodam",
+      "Kolkata Howrah Junction",
+      "Mumbai Bandra Terminus",
+      "Muzaffarpur Junction",
+      "New Delhi",
+      "Okha",
+      "Saharanpur",
+      "Trivandrum Kochuveli",
+      "Ujjain Junction",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Dehri On Sone",
+    "imports": [
+      "Barkakana Junction",
+      "Barwadih Junction",
+      "Gaya Junction",
+      "Mughal Sarai Junction",
+      "Patna Junction"
+    ]
+  },
+  {
+    "name": "Delhi Anand Vihar Terminus",
+    "imports": [
+      "Bhagalpur",
+      "Guwahati",
+      "Hatia",
+      "Jammu Tawi",
+      "Jaynagar",
+      "Jogbani",
+      "Kathgodam",
+      "Muzaffarpur Junction",
+      "Rajendra Nagar Bihar",
+      "Sasaram",
+      "Sitamarhi",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Delhi Hazrat Nizamuddin",
+    "imports": [
+      "Ahmedabad Junction",
+      "Ambala Cantt. Junction",
+      "Bangalore City Junction",
+      "Bangalore Yesvantpur Junction",
+      "Bhopal HabibGanj",
+      "Bhusaval Junction",
+      "Chennai Central",
+      "Coimbatore Main Junction",
+      "Durg Junction",
+      "Ernakulam Junction (South)",
+      "Hyderabad Deccan Nampally",
+      "Indore Junction BG",
+      "Jabalpur Junction",
+      "Jhansi Junction",
+      "Kanniyakumari",
+      "Khajuraho",
+      "Kosi Kalan",
+      "Kota Junction",
+      "Lajpat Nagar",
+      "Madgaon Junction",
+      "Madurai Junction",
+      "Manikpur Junction",
+      "Mumbai Bandra Terminus",
+      "Mumbai Central",
+      "Mysore Junction",
+      "Pragati Maidan",
+      "Pune Junction",
+      "Raigarh",
+      "Sainagar Shirdi",
+      "Secunderabad Junction",
+      "Shahu Maharaj Terminus",
+      "Shakurbasti",
+      "Tirupati Main",
+      "Trivandrum Central",
+      "Udaipur City",
+      "Vasco Da Gama",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Delhi Sarai Rohilla",
+    "imports": [
+      "Bangalore Yesvantpur Junction",
+      "Bikaner Junction",
+      "Chhindwara Junction",
+      "Dehradun",
+      "Jaipur Junction",
+      "Jammu Tawi",
+      "Jodhpur Junction",
+      "Kalka",
+      "Kotdwara",
+      "Mumbai Bandra Terminus",
+      "Porbandar",
+      "Rewari",
+      "Sadulpur Junction",
+      "Shri Ganganagar",
+      "Udaipur City"
+    ]
+  },
+  {
+    "name": "Delvada",
+    "imports": [
+      "Junagadh Junction",
+      "Veraval"
+    ]
+  },
+  {
+    "name": "Devanhalli",
+    "imports": [
+      "Bangalore Yesvantpur Junction"
+    ]
+  },
+  {
+    "name": "Devlali",
+    "imports": [
+      "Bhusaval Junction"
+    ]
+  },
+  {
+    "name": "Dhaca Cantt.",
+    "imports": [
+      "Kolkata Chitpur"
+    ]
+  },
+  {
+    "name": "Dhamtari",
+    "imports": [
+      "Telibandha"
+    ]
+  },
+  {
+    "name": "Dhanbad Junction",
+    "imports": [
+      "Alappuzha",
+      "Asansol Junction",
+      "Bhubaneswar",
+      "Chandrapura",
+      "Firozpur Cantt.",
+      "Gaya Junction",
+      "Hazaribagh Road",
+      "Kharagpur Junction",
+      "Kolkata Howrah Junction",
+      "Muri",
+      "Patna Junction",
+      "Ranchi Junction",
+      "Shahu Maharaj Terminus",
+      "Sindri Town",
+      "Tatanagar Junction"
+    ]
+  },
+  {
+    "name": "Dharmabad",
+    "imports": [
+      "Manmad Junction"
+    ]
+  },
+  {
+    "name": "Dharmanagar",
+    "imports": [
+      "Agartala",
+      "Silchar"
+    ]
+  },
+  {
+    "name": "Dharwar",
+    "imports": [
+      "Bangalore City Junction",
+      "Hubli Junction",
+      "Mysore Junction",
+      "Solapur Junction"
+    ]
+  },
+  {
+    "name": "Dhasa Junction",
+    "imports": [
+      "Jetalsar Junction",
+      "Veraval"
+    ]
+  },
+  {
+    "name": "Dhaulpur",
+    "imports": [
+      "Sirmuttra",
+      "Tantpur"
+    ]
+  },
+  {
+    "name": "Dhola Junction",
+    "imports": [
+      "Mahuva Junction"
+    ]
+  },
+  {
+    "name": "Dhone Junction",
+    "imports": [
+      "Gooty Junction",
+      "Guntur Junction",
+      "Kurnool Town"
+    ]
+  },
+  {
+    "name": "Dhubri",
+    "imports": [
+      "Kamakhya"
+    ]
+  },
+  {
+    "name": "Dhule",
+    "imports": [
+      "Chalisgaon Junction",
+      "Mumbai Dadar Central"
+    ]
+  },
+  {
+    "name": "Dhuri Junction",
+    "imports": [
+      "Bhatinda Junction",
+      "Hisar"
+    ]
+  },
+  {
+    "name": "Diamond Harbour",
+    "imports": [
+      "Kolkata Sealdah"
+    ]
+  },
+  {
+    "name": "Dibrugarh",
+    "imports": [
+      "Amritsar Junction",
+      "Bangalore Yesvantpur Junction",
+      "Chandigarh",
+      "Chennai Egmore",
+      "Jhajha",
+      "Kamakhya",
+      "Kanniyakumari",
+      "Kolkata Howrah Junction",
+      "New Delhi",
+      "Old Delhi"
+    ]
+  },
+  {
+    "name": "Dibrugarh Town",
+    "imports": [
+      "Guwahati",
+      "Ledo",
+      "New Delhi"
+    ]
+  },
+  {
+    "name": "Digha Flag Station",
+    "imports": [
+      "Kolkata Howrah Junction",
+      "New Jalpaiguri",
+      "Puri"
+    ]
+  },
+  {
+    "name": "Dildarnagar Junction",
+    "imports": [
+      "Mughal Sarai Junction",
+      "Tarighat"
+    ]
+  },
+  {
+    "name": "Dimapur",
+    "imports": [
+      "Guwahati",
+      "Kamakhya"
+    ]
+  },
+  {
+    "name": "Dindigul Junction",
+    "imports": [
+      "Madurai Junction",
+      "Mayiladuturai Junction",
+      "Tiruchirappalli Junction"
+    ]
+  },
+  {
+    "name": "Diva",
+    "imports": [
+      "Panvel",
+      "Sawantwadi Road"
+    ]
+  },
+  {
+    "name": "Dornakal Junction",
+    "imports": [
+      "Bhadrachalam Road",
+      "Manuguru"
+    ]
+  },
+  {
+    "name": "Dullabcherra",
+    "imports": [
+      "Karimganj Junction"
+    ]
+  },
+  {
+    "name": "Dumka",
+    "imports": [
+      "Jasidih Junction"
+    ]
+  },
+  {
+    "name": "Durg Junction",
+    "imports": [
+      "Ambikapur",
+      "Bhopal Junction",
+      "Chhapra Junction",
+      "Chirmiri",
+      "Dalli Rajhara",
+      "Danapur",
+      "Delhi Hazrat Nizamuddin",
+      "Jaipur Junction",
+      "Jammu Tawi",
+      "Kanpur Central",
+      "Nautanwa",
+      "Puri",
+      "Raipur Junction",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Dwarka",
+    "imports": [
+      "Madurai Junction"
+    ]
+  },
+  {
+    "name": "Ernakulam Junction (South)",
+    "imports": [
+      "Ajmer Junction",
+      "Alappuzha",
+      "Bangalore City Junction",
+      "Barauni Junction",
+      "Bilaspur Junction",
+      "Delhi Hazrat Nizamuddin",
+      "Guruvayur",
+      "Guwahati",
+      "Kannur Main",
+      "Kayamkulam Junction",
+      "Kollam Junction",
+      "Kottayam",
+      "Madgaon Junction",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Nagore",
+      "Okha",
+      "Patna Junction",
+      "Pune Junction",
+      "Shoranur Junction",
+      "Trivandrum Central"
+    ]
+  },
+  {
+    "name": "Erode Junction",
+    "imports": [
+      "Chennai Central",
+      "Jolarpettai Junction",
+      "Mettur Dam",
+      "Tiruchirappalli Junction",
+      "Tirunelveli Junction"
+    ]
+  },
+  {
+    "name": "Etah",
+    "imports": [
+      "Tundla Junction"
+    ]
+  },
+  {
+    "name": "Faizabad Junction",
+    "imports": [
+      "Allahabad Junction",
+      "Lucknow",
+      "Mankapur Junction",
+      "Mughal Sarai Junction",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Old Delhi",
+      "Prayag"
+    ]
+  },
+  {
+    "name": "Fakiragram Junction",
+    "imports": [
+      "Kamakhya"
+    ]
+  },
+  {
+    "name": "Falaknuma",
+    "imports": [
+      "Gulbarga",
+      "Hyderabad Deccan Nampally",
+      "Lingampalli",
+      "Secunderabad Junction"
+    ]
+  },
+  {
+    "name": "Farrukhabad",
+    "imports": [
+      "Allahabad Junction",
+      "Bareilly",
+      "Kanpur Anwarganj",
+      "Kanpur Central",
+      "KasGanj"
+    ]
+  },
+  {
+    "name": "Farukhnagar",
+    "imports": [
+      "Old Delhi",
+      "Saharanpur"
+    ]
+  },
+  {
+    "name": "Fatehabad Chowk Junction",
+    "imports": [
+      "Mhow",
+      "Ujjain Junction"
+    ]
+  },
+  {
+    "name": "Fatehpur",
+    "imports": [
+      "Kanpur Central"
+    ]
+  },
+  {
+    "name": "Fazilka",
+    "imports": [
+      "Bhatinda Junction",
+      "Firozpur Cantt.",
+      "Rewari"
+    ]
+  },
+  {
+    "name": "Firozpur Cantt.",
+    "imports": [
+      "Bhatinda Junction",
+      "Dhanbad Junction",
+      "Fazilka",
+      "Jalandhar City",
+      "Jind Junction",
+      "Ludhiana Junction",
+      "Mumbai CST",
+      "Mumbai Central",
+      "Old Delhi"
+    ]
+  },
+  {
+    "name": "Forbesganj",
+    "imports": [
+      "Saharsa Junction"
+    ]
+  },
+  {
+    "name": "Furkating Junction",
+    "imports": [
+      "Mariani Junction"
+    ]
+  },
+  {
+    "name": "Gadag Junction",
+    "imports": [
+      "Bagalkot"
+    ]
+  },
+  {
+    "name": "Gajraula Junction",
+    "imports": [
+      "Moradabad",
+      "Najibabad Junction"
+    ]
+  },
+  {
+    "name": "Gandhidham Bg",
+    "imports": [
+      "Bangalore City Junction",
+      "Jodhpur Junction",
+      "Kamakhya",
+      "Kolkata Howrah Junction",
+      "Nagercoil Junction",
+      "Palanpur Junction",
+      "Puri"
+    ]
+  },
+  {
+    "name": "Gandhigram",
+    "imports": [
+      "Botad Junction"
+    ]
+  },
+  {
+    "name": "Gandhinagar Capital",
+    "imports": [
+      "Indore Junction BG"
+    ]
+  },
+  {
+    "name": "Garhbeta",
+    "imports": [
+      "Ranchi Junction"
+    ]
+  },
+  {
+    "name": "Garwa Road",
+    "imports": [
+      "Singrauli"
+    ]
+  },
+  {
+    "name": "Gaya Junction",
+    "imports": [
+      "Chennai Egmore",
+      "Dehri On Sone",
+      "Dhanbad Junction",
+      "Jamalpur Junction",
+      "Jhajha",
+      "Kamakhya",
+      "Kiul Junction",
+      "Koderma",
+      "Kolkata Howrah Junction",
+      "Mughal Sarai Junction",
+      "New Delhi",
+      "Patna Junction"
+    ]
+  },
+  {
+    "name": "Gede",
+    "imports": [
+      "Kolkata Sealdah"
+    ]
+  },
+  {
+    "name": "Gevra Road",
+    "imports": [
+      "Bilaspur Junction",
+      "Nagpur Junction",
+      "Raipur Junction"
+    ]
+  },
+  {
+    "name": "Ghaziabad",
+    "imports": [
+      "Hapur",
+      "New Delhi"
+    ]
+  },
+  {
+    "name": "Giridih",
+    "imports": [
+      "Danapur",
+      "Kolkata Chitpur",
+      "Madhupur Junction"
+    ]
+  },
+  {
+    "name": "Godhra Junction",
+    "imports": [
+      "Anand Junction"
+    ]
+  },
+  {
+    "name": "Gomoh Junction",
+    "imports": [
+      "Asansol Junction",
+      "Barkakana Junction",
+      "Barwadih Junction",
+      "Chakradharpur",
+      "Chopan",
+      "Sindri Town"
+    ]
+  },
+  {
+    "name": "Gonda Junction",
+    "imports": [
+      "Anand Nagar",
+      "Asansol Junction",
+      "Bareilly MG",
+      "Gorakhpur Junction",
+      "KasGanj",
+      "Lucknow Junction",
+      "Mailani",
+      "Nepalganj Road",
+      "Sitapur Cantt.",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Gondia Junction",
+    "imports": [
+      "Balharshah Junction",
+      "Chanda Fort",
+      "Jharsuguda Junction",
+      "Mumbai CST",
+      "Raigarh",
+      "Raipur Junction",
+      "Shahu Maharaj Terminus",
+      "Solapur Junction",
+      "Wadsa"
+    ]
+  },
+  {
+    "name": "Gooty Junction",
+    "imports": [
+      "Dhone Junction"
+    ]
+  },
+  {
+    "name": "Gorakhpur Junction",
+    "imports": [
+      "Asansol Junction",
+      "Ayodhya",
+      "Bangalore City Junction",
+      "Bangalore Yesvantpur Junction",
+      "Chhapra Junction",
+      "Dehradun",
+      "Gonda Junction",
+      "Hatia",
+      "Hisar",
+      "Jammu Tawi",
+      "Kanpur Anwarganj",
+      "Kolkata Chitpur",
+      "Kolkata Shalimar",
+      "Lucknow Junction",
+      "Manduadih",
+      "Mumbai Bandra Terminus",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Muzaffarpur Junction",
+      "Narkatiaganj Junction",
+      "Nautanwa",
+      "Okha",
+      "Pune Junction",
+      "Secunderabad Junction",
+      "Shahu Maharaj Terminus",
+      "Siwan Junction",
+      "Sonpur Junction",
+      "Trivandrum Central",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Gua",
+    "imports": [
+      "Tatanagar Junction"
+    ]
+  },
+  {
+    "name": "Gudivada Junction",
+    "imports": [
+      "Narasapur"
+    ]
+  },
+  {
+    "name": "Gudur Junction",
+    "imports": [
+      "Secunderabad Junction",
+      "Tirupati Main",
+      "Vijayawada Junction"
+    ]
+  },
+  {
+    "name": "Gulbarga",
+    "imports": [
+      "Solapur Junction",
+      "Wadi Junction"
+    ]
+  },
+  {
+    "name": "Guna",
+    "imports": [
+      "Bina Junction"
+    ]
+  },
+  {
+    "name": "Guntakal Junction",
+    "imports": [
+      "Bellary Junction",
+      "Chikjajur Junction",
+      "Dhone Junction",
+      "Gulbarga",
+      "Hindupur",
+      "Kurnool Town",
+      "Raichur",
+      "Secunderabad Junction",
+      "Tirupati Main"
+    ]
+  },
+  {
+    "name": "Guntur Junction",
+    "imports": [
+      "Dhone Junction",
+      "Hyderabad Kacheguda",
+      "Macherla",
+      "Narasapur",
+      "Secunderabad Junction",
+      "Tenali Junction",
+      "Tirupati Main",
+      "Vikarabad Junction",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Gunupur",
+    "imports": [
+      "Puri"
+    ]
+  },
+  {
+    "name": "Guruvayur",
+    "imports": [
+      "Chennai Egmore",
+      "Ernakulam Junction (South)",
+      "Thrissur City",
+      "Trivandrum Central"
+    ]
+  },
+  {
+    "name": "Guwahati",
+    "imports": [
+      "Alipur Duar Junction",
+      "Bangalore City Junction",
+      "Barmer",
+      "Bikaner Junction",
+      "Chaparmukh Junction",
+      "Chennai Egmore",
+      "Darbhanga Junction",
+      "Delhi Anand Vihar Terminus",
+      "Dibrugarh Town",
+      "Dimapur",
+      "Ernakulam Junction (South)",
+      "Jammu Tawi",
+      "Jorhat Town",
+      "Kolkata Chitpur",
+      "Kolkata Howrah Junction",
+      "Kolkata Sealdah",
+      "Lalgarh Junction",
+      "Ledo",
+      "Lumding Junction",
+      "Mairabari",
+      "Mariani Junction",
+      "Mumbai Lokmanya Tilak Terminus",
+      "New Bongaigaon",
+      "New Delhi",
+      "Okha",
+      "Puri",
+      "Secunderabad Junction",
+      "Silghat Town",
+      "Trivandrum Central"
+    ]
+  },
+  {
+    "name": "Gwalior Junction",
+    "imports": [
+      "Agra Cantt.",
+      "Barauni Junction",
+      "Bhind",
+      "Bhopal Junction",
+      "Bina Junction",
+      "Indore Junction BG",
+      "Kolkata Howrah Junction",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Sabalgarh",
+      "Udaipur City",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Gwalior NG",
+    "imports": [
+      "Sheopur Kalan"
+    ]
+  },
+  {
+    "name": "Hajipur Junction",
+    "imports": [
+      "Barauni Junction",
+      "Katihar Junction",
+      "Raxaul Junction",
+      "Siwan Junction",
+      "Thawe Junction"
+    ]
+  },
+  {
+    "name": "Haldia",
+    "imports": [
+      "Asansol Junction",
+      "Chennai Central"
+    ]
+  },
+  {
+    "name": "Haldibari",
+    "imports": [
+      "Kolkata Chitpur",
+      "Kolkata Sealdah",
+      "New Jalpaiguri",
+      "Siliguri Junction"
+    ]
+  },
+  {
+    "name": "Hanumangarh Junction",
+    "imports": [
+      "Kota Junction"
+    ]
+  },
+  {
+    "name": "Hapa",
+    "imports": [
+      "Jammu Tawi",
+      "Surat",
+      "Tirunelveli Junction"
+    ]
+  },
+  {
+    "name": "Hapur",
+    "imports": [
+      "Ghaziabad",
+      "Moradabad"
+    ]
+  },
+  {
+    "name": "Haridwar Junction",
+    "imports": [
+      "Ahmedabad Junction",
+      "Ajmer Junction",
+      "Allahabad Junction",
+      "Amritsar Junction",
+      "Barmer",
+      "Kolkata Howrah Junction",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Old Delhi",
+      "Puri",
+      "Rishikesh",
+      "Shri Ganganagar",
+      "Una Himachal",
+      "Valsad"
+    ]
+  },
+  {
+    "name": "Harihar",
+    "imports": [
+      "Chitradurg"
+    ]
+  },
+  {
+    "name": "Hasanabad",
+    "imports": [
+      "Kolkata Sealdah"
+    ]
+  },
+  {
+    "name": "Hathras Junction",
+    "imports": [
+      "Hathras Kila"
+    ]
+  },
+  {
+    "name": "Hathras Kila",
+    "imports": [
+      "Hathras Junction"
+    ]
+  },
+  {
+    "name": "Hatia",
+    "imports": [
+      "Bangalore Yesvantpur Junction",
+      "Barddhaman Junction",
+      "Delhi Anand Vihar Terminus",
+      "Gorakhpur Junction",
+      "Jharsuguda Junction",
+      "Kharagpur Junction",
+      "Kolkata Howrah Junction",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Patna Junction",
+      "Pune Junction",
+      "Puri",
+      "Rajendra Nagar Bihar",
+      "Tatanagar Junction"
+    ]
+  },
+  {
+    "name": "Hazaribagh Road",
+    "imports": [
+      "Gaya Junction"
+    ]
+  },
+  {
+    "name": "Himmatnagar",
+    "imports": [
+      "Ahmedabad Junction"
+    ]
+  },
+  {
+    "name": "Hindupur",
+    "imports": [
+      "Bangalore City Junction",
+      "Guntakal Junction"
+    ]
+  },
+  {
+    "name": "Hisar",
+    "imports": [
+      "Amritsar Junction",
+      "Dhuri Junction",
+      "Gorakhpur Junction",
+      "Jaipur Junction",
+      "Jodhpur Junction",
+      "Ludhiana Junction",
+      "Rewari",
+      "Sirsa"
+    ]
+  },
+  {
+    "name": "Hoshiarpur",
+    "imports": [
+      "Jalandhar City",
+      "Old Delhi"
+    ]
+  },
+  {
+    "name": "Hospet Junction",
+    "imports": [
+      "Bangalore City Junction"
+    ]
+  },
+  {
+    "name": "Hosur",
+    "imports": [
+      "Bangalore Yesvantpur Junction"
+    ]
+  },
+  {
+    "name": "Hubli Junction",
+    "imports": [
+      "Arsikere Junction",
+      "Bangalore City Junction",
+      "Bellary Junction",
+      "Bijapur",
+      "Chennai Central",
+      "Chikjajur Junction",
+      "Delhi Hazrat Nizamuddin",
+      "Dharwar",
+      "Hyderabad Kacheguda",
+      "Miraj Junction",
+      "Solapur Junction",
+      "Tirupati Main",
+      "Trivandrum Kochuveli",
+      "Vasco Da Gama",
+      "Vijayawada Junction"
+    ]
+  },
+  {
+    "name": "Huzur Sahib Nanded",
+    "imports": [
+      "Adilabad",
+      "Amritsar Junction",
+      "Bangalore City Junction",
+      "Daund Junction",
+      "Hyderabad Deccan Nampally",
+      "Hyderabad Kacheguda",
+      "Manmad Junction",
+      "Mumbai CST",
+      "Nizamabad",
+      "Pune Junction",
+      "Sambalpur Junction",
+      "Shri Ganganagar",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Hyderabad Deccan Nampally",
+    "imports": [
+      "Ajmer Junction",
+      "Aurangabad",
+      "Bijapur",
+      "Chennai Central",
+      "Darbhanga Junction",
+      "Delhi Hazrat Nizamuddin",
+      "Falaknuma",
+      "Gulbarga",
+      "Kolkata Howrah Junction",
+      "Korba",
+      "Lingampalli",
+      "Mumbai CST",
+      "Narasapur",
+      "New Delhi",
+      "Parbhani Junction",
+      "Pune Junction",
+      "Purna Junction",
+      "Shahu Maharaj Terminus",
+      "Tandur",
+      "Tirupati Main",
+      "Trivandrum Central",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Hyderabad Kacheguda",
+    "imports": [
+      "Akola Junction",
+      "Bangalore City Junction",
+      "Bangalore Yesvantpur Junction",
+      "Chennai Egmore",
+      "Chittoor",
+      "Guntakal Junction",
+      "Guntur Junction",
+      "Hubli Junction",
+      "Huzur Sahib Nanded",
+      "Kamareddi",
+      "Kurnool Town",
+      "Manmad Junction",
+      "Repalle",
+      "Vasco Da Gama"
+    ]
+  },
+  {
+    "name": "Igatpuri",
+    "imports": [
+      "Manmad Junction"
+    ]
+  },
+  {
+    "name": "Indore Junction BG",
+    "imports": [
+      "Amritsar Junction",
+      "Bhind",
+      "Bhopal HabibGanj",
+      "Bhopal Junction",
+      "Bilaspur Junction",
+      "Chhindwara Junction",
+      "Dehradun",
+      "Delhi Hazrat Nizamuddin",
+      "Gandhinagar Capital",
+      "Gwalior Junction",
+      "Jabalpur Junction",
+      "Jaipur Junction",
+      "Jammu Tawi",
+      "Jodhpur Junction",
+      "Kolkata Howrah Junction",
+      "Kota Junction",
+      "Maksi",
+      "Mhow",
+      "Mumbai Central",
+      "Nagda Junction",
+      "Nagpur Junction",
+      "Patna Junction",
+      "Pune Junction",
+      "Rajendra Nagar Bihar",
+      "Trivandrum Central",
+      "Udaipur City"
+    ]
+  },
+  {
+    "name": "Indore Junction MG",
+    "imports": [
+      "Mhow"
+    ]
+  },
+  {
+    "name": "Islampur",
+    "imports": [
+      "Buxar",
+      "New Delhi",
+      "Rajendra Nagar Bihar"
+    ]
+  },
+  {
+    "name": "Itarsi Junction",
+    "imports": [
+      "Allahabad Junction",
+      "Bhopal Junction",
+      "Bhusaval Junction",
+      "Jhansi Junction",
+      "Katni",
+      "Nagpur Junction",
+      "Satna"
+    ]
+  },
+  {
+    "name": "Itwari",
+    "imports": [
+      "Nagbhir Junction",
+      "Raipur Junction",
+      "Ramtek",
+      "Tatanagar Junction",
+      "Tirodi"
+    ]
+  },
+  {
+    "name": "Jabalpur Junction",
+    "imports": [
+      "Ambikapur",
+      "Amravati",
+      "Balaghat Junction",
+      "Bhopal HabibGanj",
+      "Delhi Hazrat Nizamuddin",
+      "Indore Junction BG",
+      "Jaipur Junction",
+      "Jammu Tawi",
+      "Kolkata Howrah Junction",
+      "Lucknow Junction",
+      "Mumbai CST",
+      "Nagpur Junction",
+      "Nainpur Junction",
+      "New Delhi",
+      "Rewa",
+      "Somnath"
+    ]
+  },
+  {
+    "name": "Jagdalpur",
+    "imports": [
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "name": "Jaijon Doaba",
+    "imports": [
+      "Jalandhar City"
+    ]
+  },
+  {
+    "name": "Jaipur Junction",
+    "imports": [
+      "Ajmer Junction",
+      "Amritsar Junction",
+      "Bayana Junction",
+      "Bhopal Junction",
+      "Bikaner Junction",
+      "Chennai Central",
+      "Churu",
+      "Coimbatore Main Junction",
+      "Delhi Sarai Rohilla",
+      "Durg Junction",
+      "Hisar",
+      "Indore Junction BG",
+      "Jabalpur Junction",
+      "Kamakhya",
+      "Loharu",
+      "Mumbai Bandra Terminus",
+      "Mumbai Central",
+      "Mysore Junction",
+      "Nagda Junction",
+      "Phulera Junction",
+      "Pune Junction",
+      "Sabarmati Junction",
+      "Secunderabad Junction",
+      "Solapur Junction",
+      "Suratgarh Junction"
+    ]
+  },
+  {
+    "name": "Jaisalmer",
+    "imports": [
+      "Bikaner Junction",
+      "Jodhpur Junction",
+      "Lalgarh Junction",
+      "Old Delhi"
+    ]
+  },
+  {
+    "name": "Jajpur Keonjhar Road",
+    "imports": [
+      "Kharagpur Junction"
+    ]
+  },
+  {
+    "name": "Jakhal Junction",
+    "imports": [
+      "Ludhiana Junction",
+      "Old Delhi"
+    ]
+  },
+  {
+    "name": "Jalandhar City",
+    "imports": [
+      "Firozpur Cantt.",
+      "Hoshiarpur",
+      "New Delhi",
+      "Pathankot"
+    ]
+  },
+  {
+    "name": "Jamalpur Junction",
+    "imports": [
+      "Bhagalpur",
+      "Gaya Junction",
+      "Kiul Junction",
+      "Kolkata Howrah Junction",
+      "Munger",
+      "Sahibganj Junction"
+    ]
+  },
+  {
+    "name": "Jambusar Junction",
+    "imports": [
+      "Pratapnagar"
+    ]
+  },
+  {
+    "name": "Jammu Tawi",
+    "imports": [
+      "Ahmedabad Junction",
+      "Ajmer Junction",
+      "Barauni Junction",
+      "Bhatinda Junction",
+      "Chennai Central",
+      "Delhi Anand Vihar Terminus",
+      "Delhi Sarai Rohilla",
+      "Durg Junction",
+      "Gorakhpur Junction",
+      "Guwahati",
+      "Hapa",
+      "Indore Junction BG",
+      "Jabalpur Junction",
+      "Jamnagar",
+      "Kanniyakumari",
+      "Kanpur Central",
+      "Kathgodam",
+      "Kolkata Chitpur",
+      "Kolkata Howrah Junction",
+      "Mangalore Central",
+      "Mumbai Bandra Terminus",
+      "Muzaffarpur Junction",
+      "New Delhi",
+      "Old Delhi",
+      "Pune Junction",
+      "Rajendra Nagar Bihar",
+      "Rishikesh",
+      "Rourkela",
+      "Tatanagar Junction",
+      "Tirunelveli Junction",
+      "Udhampur",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Jamnagar",
+    "imports": [
+      "Jammu Tawi",
+      "Mumbai Bandra Terminus",
+      "Surat"
+    ]
+  },
+  {
+    "name": "Jamner",
+    "imports": [
+      "Pachora Junction"
+    ]
+  },
+  {
+    "name": "Jasidih Junction",
+    "imports": [
+      "Andal Junction",
+      "Asansol Junction",
+      "Baidyanathdham Deoghar",
+      "Dumka"
+    ]
+  },
+  {
+    "name": "Jaunpur Junction",
+    "imports": [
+      "Allahabad Junction",
+      "Aunrihar Junction",
+      "Prayag",
+      "Rae Bareli Junction",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Jaynagar",
+    "imports": [
+      "Amritsar Junction",
+      "Danapur",
+      "Darbhanga Junction",
+      "Delhi Anand Vihar Terminus",
+      "Kolkata Howrah Junction",
+      "Kolkata Sealdah",
+      "Ranchi Junction",
+      "Saharsa Junction",
+      "Samastipur Junction"
+    ]
+  },
+  {
+    "name": "Jetalsar Junction",
+    "imports": [
+      "Dhasa Junction"
+    ]
+  },
+  {
+    "name": "Jhajha",
+    "imports": [
+      "Asansol Junction",
+      "Dibrugarh",
+      "Gaya Junction",
+      "Jasidih Junction",
+      "Patna Junction"
+    ]
+  },
+  {
+    "name": "Jhanjharpur",
+    "imports": [
+      "Laukaha Bazar",
+      "Sakri Junction"
+    ]
+  },
+  {
+    "name": "Jhansi Junction",
+    "imports": [
+      "Agra Cantt.",
+      "Allahabad Junction",
+      "Banda Junction",
+      "Bina Junction",
+      "Delhi Hazrat Nizamuddin",
+      "Itarsi Junction",
+      "Kanpur Central",
+      "Khajuraho",
+      "Kolkata Chitpur",
+      "Lucknow"
+    ]
+  },
+  {
+    "name": "Jhargram",
+    "imports": [
+      "Kharagpur Junction",
+      "Purulia Junction"
+    ]
+  },
+  {
+    "name": "Jharsuguda Junction",
+    "imports": [
+      "Bhubaneswar",
+      "Bilaspur Junction",
+      "Gondia Junction",
+      "Hatia",
+      "Rourkela",
+      "Sambalpur Junction",
+      "Titlagarh"
+    ]
+  },
+  {
+    "name": "Jind Junction",
+    "imports": [
+      "Firozpur Cantt.",
+      "Kurukshetra Junction",
+      "Old Delhi",
+      "Rohtak Junction",
+      "Sirsa"
+    ]
+  },
+  {
+    "name": "Jiribam",
+    "imports": [
+      "Silchar"
+    ]
+  },
+  {
+    "name": "Jodhpur Junction",
+    "imports": [
+      "Ahmedabad Junction",
+      "Ajmer Junction",
+      "Bangalore City Junction",
+      "Bangalore Yesvantpur Junction",
+      "Barmer",
+      "Bhatinda Junction",
+      "Bhildi",
+      "Bhopal Junction",
+      "Chennai Egmore",
+      "Delhi Sarai Rohilla",
+      "Gandhidham Bg",
+      "Hisar",
+      "Indore Junction BG",
+      "Jaisalmer",
+      "Kolkata Howrah Junction",
+      "Mumbai Bandra Terminus",
+      "Old Delhi",
+      "Pipar Road Junction",
+      "Pune Junction",
+      "Puri",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Jogbani",
+    "imports": [
+      "Delhi Anand Vihar Terminus",
+      "Katihar Junction",
+      "Kolkata Chitpur"
+    ]
+  },
+  {
+    "name": "Joginder Nagar",
+    "imports": [
+      "Pathankot"
+    ]
+  },
+  {
+    "name": "Jolarpettai Junction",
+    "imports": [
+      "Arakkonam Junction",
+      "Bangalore City Junction",
+      "Erode Junction"
+    ]
+  },
+  {
+    "name": "Jorhat Town",
+    "imports": [
+      "Guwahati",
+      "Tinsukia Junction"
+    ]
+  },
+  {
+    "name": "Junagadh Junction",
+    "imports": [
+      "Delvada",
+      "Khijadiya Junction"
+    ]
+  },
+  {
+    "name": "Junnor Deo",
+    "imports": [
+      "Chhindwara Junction"
+    ]
+  },
+  {
+    "name": "Jwalamukhi Road",
+    "imports": [
+      "Pathankot"
+    ]
+  },
+  {
+    "name": "Kabakaputtur",
+    "imports": [
+      "Mangalore Central"
+    ]
+  },
+  {
+    "name": "Kakinada Port",
+    "imports": [
+      "Chennai Egmore",
+      "Secunderabad Junction",
+      "Tirupati Main",
+      "Vijayawada Junction"
+    ]
+  },
+  {
+    "name": "Kakinada Town",
+    "imports": [
+      "Bangalore City Junction",
+      "Bhavnagar Terminus",
+      "Sainagar Shirdi"
+    ]
+  },
+  {
+    "name": "Kalka",
+    "imports": [
+      "Ambala Cantt. Junction",
+      "Barmer",
+      "Bhiwani",
+      "Delhi Sarai Rohilla",
+      "Kolkata Howrah Junction",
+      "Mumbai Bandra Terminus",
+      "New Delhi",
+      "Old Delhi",
+      "Shimla",
+      "Shri Ganganagar"
+    ]
+  },
+  {
+    "name": "Kamakhya",
+    "imports": [
+      "Alipur Duar Junction",
+      "Danapur",
+      "Dhubri",
+      "Dibrugarh",
+      "Dimapur",
+      "Fakiragram Junction",
+      "Gandhidham Bg",
+      "Gaya Junction",
+      "Jaipur Junction",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Puri",
+      "Ranchi Junction"
+    ]
+  },
+  {
+    "name": "Kamareddi",
+    "imports": [
+      "Hyderabad Kacheguda",
+      "Nizamabad"
+    ]
+  },
+  {
+    "name": "Kanalas Junction",
+    "imports": [
+      "Porbandar"
+    ]
+  },
+  {
+    "name": "Kanniyakumari",
+    "imports": [
+      "Bangalore City Junction",
+      "Chennai Egmore",
+      "Delhi Hazrat Nizamuddin",
+      "Dibrugarh",
+      "Jammu Tawi",
+      "Kolkata Howrah Junction",
+      "Mumbai CST",
+      "Nagercoil Junction",
+      "Rameswaram",
+      "Tirunelveli Junction"
+    ]
+  },
+  {
+    "name": "Kannur Main",
+    "imports": [
+      "Alappuzha",
+      "Bangalore Yesvantpur Junction",
+      "Cheruvathur",
+      "Coimbatore Main Junction",
+      "Ernakulam Junction (South)",
+      "Kozhikode Main",
+      "Mangalore Central",
+      "Shoranur Junction"
+    ]
+  },
+  {
+    "name": "Kanpur Anwarganj",
+    "imports": [
+      "Chhapra Junction",
+      "Farrukhabad",
+      "Gorakhpur Junction"
+    ]
+  },
+  {
+    "name": "Kanpur Central",
+    "imports": [
+      "Allahabad Junction",
+      "Balamu Junction",
+      "Bhiwani",
+      "Chitrakoot",
+      "Durg Junction",
+      "Farrukhabad",
+      "Fatehpur",
+      "Jammu Tawi",
+      "Jhansi Junction",
+      "KasGanj",
+      "Kathgodam",
+      "Mahoba",
+      "Manikpur Junction",
+      "New Delhi",
+      "Partapgarh Junction",
+      "Rae Bareli Junction",
+      "Sitapur Cantt.",
+      "Tundla Junction",
+      "Valsad",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Karaikkudi Junction",
+    "imports": [
+      "Manamadurai Junction",
+      "Thiruvarur Junction",
+      "Tiruchirappalli Junction",
+      "Tiruturaipudi Junction"
+    ]
+  },
+  {
+    "name": "Karimganj Junction",
+    "imports": [
+      "Dullabcherra"
+    ]
+  },
+  {
+    "name": "Karjat",
+    "imports": [
+      "Pune Junction"
+    ]
+  },
+  {
+    "name": "Karwar",
+    "imports": [
+      "Bangalore Yesvantpur Junction"
+    ]
+  },
+  {
+    "name": "KasGanj",
+    "imports": [
+      "Agra Fort",
+      "Bharatpur Junction",
+      "Farrukhabad",
+      "Gonda Junction",
+      "Kanpur Central",
+      "Lucknow Junction",
+      "Mathura Junction",
+      "Shikohabad Junction"
+    ]
+  },
+  {
+    "name": "Kasganj Mg",
+    "imports": [
+      "Aishbagh",
+      "Bareilly MG",
+      "Lal Kuan",
+      "Pilibhit Junction",
+      "Tanakpur"
+    ]
+  },
+  {
+    "name": "Kashipur",
+    "imports": [
+      "Lal Kuan",
+      "Moradabad",
+      "Ramnagar"
+    ]
+  },
+  {
+    "name": "Kathana",
+    "imports": [
+      "Vadodara Junction"
+    ]
+  },
+  {
+    "name": "Kathgodam",
+    "imports": [
+      "Dehradun",
+      "Delhi Anand Vihar Terminus",
+      "Jammu Tawi",
+      "Kanpur Central",
+      "Kolkata Howrah Junction",
+      "Moradabad",
+      "Old Delhi"
+    ]
+  },
+  {
+    "name": "Katihar Junction",
+    "imports": [
+      "Amritsar Junction",
+      "Barauni Junction",
+      "Barsoi Junction",
+      "Darbhanga Junction",
+      "Hajipur Junction",
+      "Jogbani",
+      "Manihari",
+      "Patna Junction",
+      "Radhikapur",
+      "Samastipur Junction",
+      "Siliguri Junction",
+      "Tatanagar Junction"
+    ]
+  },
+  {
+    "name": "Katni",
+    "imports": [
+      "Bhusaval Junction",
+      "Bina Junction",
+      "Chirmiri",
+      "Chopan",
+      "Itarsi Junction",
+      "Satna"
+    ]
+  },
+  {
+    "name": "Katpadi Junction",
+    "imports": [
+      "Arakkonam Junction"
+    ]
+  },
+  {
+    "name": "Katwa",
+    "imports": [
+      "Azimganj Junction",
+      "Balgona",
+      "Rampur Hat"
+    ]
+  },
+  {
+    "name": "Kayamkulam Junction",
+    "imports": [
+      "Alappuzha",
+      "Ernakulam Junction (South)"
+    ]
+  },
+  {
+    "name": "Kazipet Junction",
+    "imports": [
+      "Balharshah Junction",
+      "Manuguru",
+      "Nagpur Junction",
+      "Vijayawada Junction",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Kendujhargarh",
+    "imports": [
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "name": "Kesinga",
+    "imports": [
+      "Raipur Junction"
+    ]
+  },
+  {
+    "name": "Khagaria Junction",
+    "imports": [
+      "Samastipur Junction"
+    ]
+  },
+  {
+    "name": "Khajuraho",
+    "imports": [
+      "Delhi Hazrat Nizamuddin",
+      "Jhansi Junction",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Khandwa Junction",
+    "imports": [
+      "Bir",
+      "Ujjain Junction"
+    ]
+  },
+  {
+    "name": "Kharagpur Junction",
+    "imports": [
+      "Adra Junction",
+      "Asansol Junction",
+      "Bhadrakh",
+      "Dhanbad Junction",
+      "Hatia",
+      "Jajpur Keonjhar Road",
+      "Jhargram",
+      "Khurda Road Junction",
+      "Purulia Junction",
+      "Tatanagar Junction"
+    ]
+  },
+  {
+    "name": "Khed Brahma",
+    "imports": [
+      "Ahmedabad Junction"
+    ]
+  },
+  {
+    "name": "Khijadiya Junction",
+    "imports": [
+      "Junagadh Junction"
+    ]
+  },
+  {
+    "name": "Khurda Road Junction",
+    "imports": [
+      "Bhubaneswar",
+      "Kharagpur Junction",
+      "Puri"
+    ]
+  },
+  {
+    "name": "Khurja Junction",
+    "imports": [
+      "Meerut City"
+    ]
+  },
+  {
+    "name": "KishanGanj",
+    "imports": [
+      "Ajmer Junction"
+    ]
+  },
+  {
+    "name": "Kiul Junction",
+    "imports": [
+      "Gaya Junction",
+      "Jamalpur Junction",
+      "Jasidih Junction"
+    ]
+  },
+  {
+    "name": "Koderma",
+    "imports": [
+      "Dhanbad Junction"
+    ]
+  },
+  {
+    "name": "Kodinar",
+    "imports": [
+      "Veraval"
+    ]
+  },
+  {
+    "name": "Kolaghat Goods",
+    "imports": [
+      "Kolkata Howrah Junction"
+    ]
+  },
+  {
+    "name": "Kolkata Chitpur",
+    "imports": [
+      "Agra Cantt.",
+      "Ajmer Junction",
+      "Amritsar Junction",
+      "Balurghat",
+      "Berhampore Court",
+      "Bikaner Junction",
+      "Chittaranjan",
+      "Darbhanga Junction",
+      "Dhaca Cantt.",
+      "Giridih",
+      "Gorakhpur Junction",
+      "Guwahati",
+      "Haldibari",
+      "Jammu Tawi",
+      "Jhansi Junction",
+      "Jogbani",
+      "Lalgola",
+      "Muzaffarpur Junction",
+      "Nangal Dam",
+      "Old Delhi",
+      "Patna Junction",
+      "Radhikapur"
+    ]
+  },
+  {
+    "name": "Kolkata Howrah Junction",
+    "imports": [
+      "Adra Junction",
+      "Ahmedabad Junction",
+      "Allahabad City",
+      "Amritsar Junction",
+      "Asansol Junction",
+      "Azimganj Junction",
+      "Bangalore Yesvantpur Junction",
+      "Barbil",
+      "Barddhaman Junction",
+      "Bhadrakh",
+      "Bhogpur",
+      "Bhopal Junction",
+      "Bhubaneswar",
+      "Bolpur Shantiniketan",
+      "Chakradharpur",
+      "Chennai Central",
+      "Danapur",
+      "Darbhanga Junction",
+      "Dehradun",
+      "Dhanbad Junction",
+      "Dibrugarh",
+      "Digha Flag Station",
+      "Gandhidham Bg",
+      "Gaya Junction",
+      "Guwahati",
+      "Gwalior Junction",
+      "Haridwar Junction",
+      "Hatia",
+      "Hyderabad Deccan Nampally",
+      "Indore Junction BG",
+      "Jabalpur Junction",
+      "Jamalpur Junction",
+      "Jammu Tawi",
+      "Jaynagar",
+      "Jodhpur Junction",
+      "Kalka",
+      "Kanniyakumari",
+      "Kathgodam",
+      "Kharagpur Junction",
+      "Kolaghat Goods",
+      "Koraput",
+      "Kotdwara",
+      "Malda Town",
+      "Mathura Junction",
+      "Memari",
+      "Mokameh Junction",
+      "Mumbai CST",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Muzaffarpur Junction",
+      "Mysore Junction",
+      "New Delhi",
+      "Okha",
+      "Panskura",
+      "Patna Junction",
+      "Porbandar",
+      "Puducherry",
+      "Pune Junction",
+      "Puri",
+      "Purulia Junction",
+      "Rajgir",
+      "Rampur Hat",
+      "Ranchi Junction",
+      "Raxaul Junction",
+      "Sainagar Shirdi",
+      "Sambalpur Junction",
+      "Secunderabad Junction",
+      "Shri Ganganagar",
+      "Singur",
+      "Siuri",
+      "Sri Satya Sai Prasanthi Nilayam",
+      "Tarakeswar",
+      "Tatanagar Junction",
+      "Tiruchirappalli Junction",
+      "Titlagarh",
+      "Vasco Da Gama"
+    ]
+  },
+  {
+    "name": "Kolkata Santragachi Junction",
+    "imports": [
+      "Porbandar",
+      "Tirupati Main"
+    ]
+  },
+  {
+    "name": "Kolkata Sealdah",
+    "imports": [
+      "Ajmer Junction",
+      "Alipur Duar Junction",
+      "Amritsar Junction",
+      "Asansol Junction",
+      "Ballia",
+      "Balurghat",
+      "Barasat",
+      "Budge Budge",
+      "Canning",
+      "Dankuni",
+      "Diamond Harbour",
+      "Gede",
+      "Guwahati",
+      "Haldibari",
+      "Jaynagar",
+      "Kalyani",
+      "Krishnanagar City Junction",
+      "Lalgola",
+      "Malda Town",
+      "Muzaffarpur Junction",
+      "Namkhana",
+      "New Alipurduar",
+      "New Cooch Behar",
+      "New Delhi",
+      "New Jalpaiguri",
+      "Old Delhi",
+      "Rampur Hat",
+      "Saharsa Junction",
+      "Shantipur",
+      "Sonarpur Junction",
+      "Udaipur City",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Kolkata Shalimar",
+    "imports": [
+      "Bankura",
+      "Baripada",
+      "Bhojudih Junction",
+      "Gorakhpur Junction",
+      "Haridwar Junction",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Nagercoil Junction",
+      "Puri",
+      "Tirupati Main",
+      "Trivandrum Central",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Kollam Junction",
+    "imports": [
+      "Alappuzha",
+      "Chennai Central",
+      "Ernakulam Junction (South)",
+      "Kottayam",
+      "Madurai Junction",
+      "Punalur",
+      "Trivandrum Central"
+    ]
+  },
+  {
+    "name": "Konch",
+    "imports": [
+      "Ait"
+    ]
+  },
+  {
+    "name": "Koraput",
+    "imports": [
+      "Kolkata Howrah Junction",
+      "Rayagada",
+      "Rourkela"
+    ]
+  },
+  {
+    "name": "Korba",
+    "imports": [
+      "Bangalore Yesvantpur Junction",
+      "Hyderabad Deccan Nampally",
+      "Trivandrum Central",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Kosamba Junction",
+    "imports": [
+      "Umarpada"
+    ]
+  },
+  {
+    "name": "Kosi Kalan",
+    "imports": [
+      "Delhi Hazrat Nizamuddin"
+    ]
+  },
+  {
+    "name": "Kota Junction",
+    "imports": [
+      "Bhind",
+      "Bina Junction",
+      "Damoh",
+      "Delhi Hazrat Nizamuddin",
+      "Hanumangarh Junction",
+      "Indore Junction BG",
+      "Jaipur Junction",
+      "Nimach",
+      "Vadodara Junction",
+      "Yamuna Bridge Agra"
+    ]
+  },
+  {
+    "name": "Kotdwara",
+    "imports": [
+      "Delhi Sarai Rohilla",
+      "Kolkata Howrah Junction",
+      "Najibabad Junction",
+      "Old Delhi"
+    ]
+  },
+  {
+    "name": "Kottayam",
+    "imports": [
+      "Ernakulam Junction (South)",
+      "Kollam Junction"
+    ]
+  },
+  {
+    "name": "Kozhikode Main",
+    "imports": [
+      "Kannur Main",
+      "Shoranur Junction",
+      "Trivandrum Central"
+    ]
+  },
+  {
+    "name": "Kulem",
+    "imports": [
+      "Vasco Da Gama"
+    ]
+  },
+  {
+    "name": "Kumbakonam",
+    "imports": [
+      "Chennai Egmore",
+      "Thanjavur Junction"
+    ]
+  },
+  {
+    "name": "Kurnool Town",
+    "imports": [
+      "Guntakal Junction",
+      "Secunderabad Junction"
+    ]
+  },
+  {
+    "name": "Kurseong",
+    "imports": [
+      "Darjeeling"
+    ]
+  },
+  {
+    "name": "Kurukshetra Junction",
+    "imports": [
+      "Jind Junction"
+    ]
+  },
+  {
+    "name": "Lakhimpur",
+    "imports": [
+      "Pilibhit Junction"
+    ]
+  },
+  {
+    "name": "Lakho",
+    "imports": [
+      "Mokameh Junction"
+    ]
+  },
+  {
+    "name": "Lal Kuan",
+    "imports": [
+      "Aishbagh",
+      "Bareilly MG",
+      "Kasganj Mg",
+      "Kashipur"
+    ]
+  },
+  {
+    "name": "Lalgarh Junction",
+    "imports": [
+      "Abohar",
+      "Guwahati",
+      "Jaisalmer"
+    ]
+  },
+  {
+    "name": "Lalgola",
+    "imports": [
+      "Kolkata Chitpur",
+      "Kolkata Sealdah",
+      "Ranaghat Junction"
+    ]
+  },
+  {
+    "name": "Latur",
+    "imports": [
+      "Mumbai CST"
+    ]
+  },
+  {
+    "name": "Laukaha Bazar",
+    "imports": [
+      "Jhanjharpur"
+    ]
+  },
+  {
+    "name": "Ledo",
+    "imports": [
+      "Dibrugarh Town",
+      "Guwahati"
+    ]
+  },
+  {
+    "name": "Lingampalli",
+    "imports": [
+      "Falaknuma",
+      "Hyderabad Deccan Nampally",
+      "Secunderabad Junction"
+    ]
+  },
+  {
+    "name": "Lohardaga",
+    "imports": [
+      "Ranchi Junction"
+    ]
+  },
+  {
+    "name": "Loharu",
+    "imports": [
+      "Jaipur Junction"
+    ]
+  },
+  {
+    "name": "Lohian Khas Junction",
+    "imports": [
+      "Ludhiana Junction"
+    ]
+  },
+  {
+    "name": "Londa Junction",
+    "imports": [
+      "Miraj Junction"
+    ]
+  },
+  {
+    "name": "Lower Haflong",
+    "imports": [
+      "Lumding Junction"
+    ]
+  },
+  {
+    "name": "Lucknow",
+    "imports": [
+      "Allahabad Junction",
+      "Balamu Junction",
+      "Bangalore Yesvantpur Junction",
+      "Chandigarh",
+      "Faizabad Junction",
+      "Jhansi Junction",
+      "New Delhi",
+      "Partapgarh Junction",
+      "Prayag",
+      "Saharanpur",
+      "Sultanpur",
+      "Varanasi Junction",
+      "Vindhyachal"
+    ]
+  },
+  {
+    "name": "Lucknow Junction",
+    "imports": [
+      "Agra Cantt.",
+      "Barauni Junction",
+      "Bhopal Junction",
+      "Chandigarh",
+      "Chennai Central",
+      "Gonda Junction",
+      "Gorakhpur Junction",
+      "Jabalpur Junction",
+      "KasGanj",
+      "Manduadih",
+      "Mumbai CST",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Pune Junction",
+      "Raipur Junction"
+    ]
+  },
+  {
+    "name": "Ludhiana Junction",
+    "imports": [
+      "Firozpur Cantt.",
+      "Hisar",
+      "Jakhal Junction",
+      "Lohian Khas Junction",
+      "New Delhi"
+    ]
+  },
+  {
+    "name": "Lumding Junction",
+    "imports": [
+      "Agartala",
+      "Alipur Duar Junction",
+      "Guwahati",
+      "Lower Haflong",
+      "Silchar",
+      "Tinsukia Junction"
+    ]
+  },
+  {
+    "name": "Macherla",
+    "imports": [
+      "Bhimavaram Junction",
+      "Guntur Junction",
+      "Nadikudi Junction"
+    ]
+  },
+  {
+    "name": "Machilipatnam",
+    "imports": [
+      "Bangalore Yesvantpur Junction",
+      "Secunderabad Junction",
+      "Tirupati Main",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Madgaon Junction",
+    "imports": [
+      "Delhi Hazrat Nizamuddin",
+      "Ernakulam Junction (South)",
+      "Karwar",
+      "Mumbai CST",
+      "Sawantwadi Road"
+    ]
+  },
+  {
+    "name": "Madhupur Junction",
+    "imports": [
+      "Giridih"
+    ]
+  },
+  {
+    "name": "Madurai Junction",
+    "imports": [
+      "Chennai Egmore",
+      "Delhi Hazrat Nizamuddin",
+      "Dindigul Junction",
+      "Dwarka",
+      "Kollam Junction",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Rameswaram",
+      "Sengottai",
+      "Tirupati Main",
+      "Villupuram Junction"
+    ]
+  },
+  {
+    "name": "Mahbubnagar",
+    "imports": [
+      "Hyderabad Kacheguda",
+      "Secunderabad Junction"
+    ]
+  },
+  {
+    "name": "Mahesana Junction",
+    "imports": [
+      "Ahmedabad Junction",
+      "Patan",
+      "Viramgam Junction"
+    ]
+  },
+  {
+    "name": "Mahoba",
+    "imports": [
+      "Banda Junction",
+      "Kanpur Central"
+    ]
+  },
+  {
+    "name": "Mahuva Junction",
+    "imports": [
+      "Bhavnagar Para",
+      "Dhola Junction",
+      "Rajula City",
+      "Surat"
+    ]
+  },
+  {
+    "name": "Mailani",
+    "imports": [
+      "Aishbagh",
+      "Bareilly MG",
+      "Gonda Junction",
+      "Palia Kalan",
+      "Pilibhit Junction",
+      "Sitapur"
+    ]
+  },
+  {
+    "name": "Mairabari",
+    "imports": [
+      "Guwahati"
+    ]
+  },
+  {
+    "name": "Maksi",
+    "imports": [
+      "Indore Junction BG"
+    ]
+  },
+  {
+    "name": "Malda Town",
+    "imports": [
+      "Balurghat",
+      "Barddhaman Junction",
+      "Bhagalpur",
+      "Kolkata Howrah Junction",
+      "Kolkata Sealdah",
+      "Nabadwip Dham",
+      "New Jalpaiguri",
+      "Old Delhi",
+      "Patna Junction",
+      "Sahibganj Junction"
+    ]
+  },
+  {
+    "name": "Malsar",
+    "imports": [
+      "Dabhoi Junction"
+    ]
+  },
+  {
+    "name": "Manamadurai Junction",
+    "imports": [
+      "Karaikkudi Junction"
+    ]
+  },
+  {
+    "name": "Mancherial",
+    "imports": [
+      "Secunderabad Junction"
+    ]
+  },
+  {
+    "name": "Mandar Hill",
+    "imports": [
+      "Bhagalpur"
+    ]
+  },
+  {
+    "name": "Mandla Fort",
+    "imports": [
+      "Nainpur Junction"
+    ]
+  },
+  {
+    "name": "Manduadih",
+    "imports": [
+      "Allahabad City",
+      "Azamgarh",
+      "Ballia",
+      "Bhatni Junction",
+      "Chhapra Junction",
+      "Gorakhpur Junction",
+      "Lucknow Junction",
+      "Motihari",
+      "Pune Junction"
+    ]
+  },
+  {
+    "name": "Manendragarh",
+    "imports": [
+      "Ambikapur",
+      "Chirmiri"
+    ]
+  },
+  {
+    "name": "Mangalore Central",
+    "imports": [
+      "Chennai Central",
+      "Chennai Egmore",
+      "Coimbatore Main Junction",
+      "Jammu Tawi",
+      "Kabakaputtur",
+      "Kannur Main",
+      "Kozhikode Main",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Nagercoil Junction",
+      "Palakkad Junction",
+      "Puducherry",
+      "Subrahmanya Road",
+      "Tiruchirappalli Junction",
+      "Trivandrum Central",
+      "Verna"
+    ]
+  },
+  {
+    "name": "Mangalore Junction",
+    "imports": [
+      "Mumbai CST",
+      "Nagercoil Junction"
+    ]
+  },
+  {
+    "name": "Manihari",
+    "imports": [
+      "Katihar Junction"
+    ]
+  },
+  {
+    "name": "Manikpur Junction",
+    "imports": [
+      "Banda Junction",
+      "Delhi Hazrat Nizamuddin",
+      "Kanpur Central",
+      "Satna"
+    ]
+  },
+  {
+    "name": "Mankapur Junction",
+    "imports": [
+      "Ayodhya",
+      "Faizabad Junction"
+    ]
+  },
+  {
+    "name": "Manmad Junction",
+    "imports": [
+      "Dharmabad",
+      "Hyderabad Kacheguda",
+      "Igatpuri",
+      "Mumbai CST",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Pune Junction",
+      "Secunderabad Junction"
+    ]
+  },
+  {
+    "name": "Mannargudi",
+    "imports": [
+      "Chennai Egmore"
+    ]
+  },
+  {
+    "name": "Manuguru",
+    "imports": [
+      "Kazipet Junction",
+      "Secunderabad Junction"
+    ]
+  },
+  {
+    "name": "Mariani Junction",
+    "imports": [
+      "Furkating Junction",
+      "Guwahati"
+    ]
+  },
+  {
+    "name": "Marikuppam",
+    "imports": [
+      "Bangalore City Junction",
+      "Bangarapet Junction"
+    ]
+  },
+  {
+    "name": "Markapur Road",
+    "imports": [
+      "Guntur Junction"
+    ]
+  },
+  {
+    "name": "Marwar Junction",
+    "imports": [
+      "Mavli Junction"
+    ]
+  },
+  {
+    "name": "Matheran",
+    "imports": [
+      "Neral Junction"
+    ]
+  },
+  {
+    "name": "Mathura Junction",
+    "imports": [
+      "Allahabad Junction",
+      "Alwar",
+      "Bandikui Junction",
+      "Bhiwani",
+      "Chhapra Junction",
+      "KasGanj",
+      "Kolkata Howrah Junction",
+      "Patna Junction",
+      "Ratlam Junction",
+      "Sawai Madhopur Junction"
+    ]
+  },
+  {
+    "name": "Mau Junction",
+    "imports": [
+      "Chhapra Junction"
+    ]
+  },
+  {
+    "name": "Mavli Junction",
+    "imports": [
+      "Bari Sadri",
+      "Marwar Junction"
+    ]
+  },
+  {
+    "name": "Mayiladuturai Junction",
+    "imports": [
+      "Coimbatore Main Junction",
+      "Mysore Junction",
+      "Tiruchirappalli Junction",
+      "Tirunelveli Junction",
+      "Villupuram Junction"
+    ]
+  },
+  {
+    "name": "Medchal",
+    "imports": [
+      "Secunderabad Junction"
+    ]
+  },
+  {
+    "name": "Meerut Cantt.",
+    "imports": [
+      "Rewari"
+    ]
+  },
+  {
+    "name": "Meerut City",
+    "imports": [
+      "Allahabad Junction",
+      "Ambala Cantt. Junction",
+      "Khurja Junction",
+      "Nimach"
+    ]
+  },
+  {
+    "name": "Memari",
+    "imports": [
+      "Kolkata Howrah Junction"
+    ]
+  },
+  {
+    "name": "Merta Road Junction",
+    "imports": [
+      "Bikaner Junction",
+      "Degana Junction"
+    ]
+  },
+  {
+    "name": "Mettupalayam",
+    "imports": [
+      "Chennai Central",
+      "Coimbatore Main Junction",
+      "Udagamandalam"
+    ]
+  },
+  {
+    "name": "Mettur Dam",
+    "imports": [
+      "Chennai Egmore",
+      "Salem Junction"
+    ]
+  },
+  {
+    "name": "Mhow",
+    "imports": [
+      "Akola Junction",
+      "Fatehabad Chowk Junction",
+      "Indore Junction BG",
+      "Indore Junction MG",
+      "Ratlam Junction",
+      "Ujjain Junction"
+    ]
+  },
+  {
+    "name": "Miraj Junction",
+    "imports": [
+      "Belgaum",
+      "Castle Rock",
+      "Hubli Junction",
+      "Londa Junction",
+      "Pandharpur",
+      "Parli Vaijnath",
+      "Shahu Maharaj Terminus"
+    ]
+  },
+  {
+    "name": "Mirzapali",
+    "imports": [
+      "Secunderabad Junction"
+    ]
+  },
+  {
+    "name": "Miyagam Karjan",
+    "imports": [
+      "Dabhoi Junction",
+      "Moti Koral"
+    ]
+  },
+  {
+    "name": "Miyagam Karjan Junction NG",
+    "imports": [
+      "Chandod",
+      "Dabhoi Junction"
+    ]
+  },
+  {
+    "name": "Modasa",
+    "imports": [
+      "Nadiad Junction"
+    ]
+  },
+  {
+    "name": "Mokameh Junction",
+    "imports": [
+      "Begu Sarai",
+      "Danapur",
+      "Kolkata Howrah Junction"
+    ]
+  },
+  {
+    "name": "Moradabad",
+    "imports": [
+      "Aligarh Junction",
+      "Bareilly",
+      "Chandausi Junction",
+      "Gajraula Junction",
+      "Hapur",
+      "Kashipur",
+      "Kathgodam",
+      "Najibabad Junction",
+      "Old Delhi",
+      "Ramnagar",
+      "Saharanpur",
+      "Sambhal Hatim Sarai"
+    ]
+  },
+  {
+    "name": "Moti Koral",
+    "imports": [
+      "Miyagam Karjan"
+    ]
+  },
+  {
+    "name": "Motihari",
+    "imports": [
+      "Manduadih"
+    ]
+  },
+  {
+    "name": "Mughal Sarai Junction",
+    "imports": [
+      "Allahabad Junction",
+      "Ara",
+      "Buxar",
+      "Dehri On Sone",
+      "Dildarnagar Junction",
+      "Faizabad Junction",
+      "Gaya Junction",
+      "Jaunpur Junction",
+      "Kolkata Howrah Junction",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Mumbai Bandra Terminus",
+    "imports": [
+      "Ahmedabad Junction",
+      "Ajmer Junction",
+      "Amritsar Junction",
+      "Bhavnagar Terminus",
+      "Bhuj",
+      "Bikaner Junction",
+      "Dehradun",
+      "Delhi Hazrat Nizamuddin",
+      "Delhi Sarai Rohilla",
+      "Gorakhpur Junction",
+      "Jaipur Junction",
+      "Jammu Tawi",
+      "Jamnagar",
+      "Jodhpur Junction",
+      "Muzaffarpur Junction",
+      "Okha",
+      "Patna Junction",
+      "Surat",
+      "Udaipur City",
+      "Vapi"
+    ]
+  },
+  {
+    "name": "Mumbai Borivali",
+    "imports": [
+      "Dahanu Road"
+    ]
+  },
+  {
+    "name": "Mumbai CST",
+    "imports": [
+      "Amravati",
+      "Asansol Junction",
+      "Aurangabad",
+      "Bangalore City Junction",
+      "Bhubaneswar",
+      "Bhusaval Junction",
+      "Bijapur",
+      "Chennai Central",
+      "Chhapra Junction",
+      "Daund Junction",
+      "Firozpur Cantt.",
+      "Gondia Junction",
+      "Huzur Sahib Nanded",
+      "Hyderabad Deccan Nampally",
+      "Jabalpur Junction",
+      "Kanniyakumari",
+      "Kolkata Howrah Junction",
+      "Latur",
+      "Lucknow Junction",
+      "Madgaon Junction",
+      "Mangalore Junction",
+      "Manmad Junction",
+      "Nagercoil Junction",
+      "Nagpur Junction",
+      "Pandharpur",
+      "Pune Junction",
+      "Rajendra Nagar Bihar",
+      "Sainagar Shirdi",
+      "Secunderabad Junction",
+      "Shahu Maharaj Terminus",
+      "Solapur Junction",
+      "Trivandrum Central",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Mumbai Central",
+    "imports": [
+      "Ahmedabad Junction",
+      "Amritsar Junction",
+      "Delhi Hazrat Nizamuddin",
+      "Firozpur Cantt.",
+      "Indore Junction BG",
+      "Jaipur Junction",
+      "Nandurbar",
+      "New Delhi",
+      "Okha",
+      "Porbandar",
+      "Surat",
+      "Vadodara Junction",
+      "Valsad",
+      "Veraval"
+    ]
+  },
+  {
+    "name": "Mumbai Dadar Central",
+    "imports": [
+      "Amritsar Junction",
+      "Bangalore Yesvantpur Junction",
+      "Chennai Egmore",
+      "Dhule",
+      "Mysore Junction",
+      "Ratnagiri",
+      "Sainagar Shirdi",
+      "Sawantwadi Road",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Mumbai Dadar Western",
+    "imports": [
+      "Ajmer Junction",
+      "Bhuj",
+      "Bikaner Junction"
+    ]
+  },
+  {
+    "name": "Mumbai Lokmanya Tilak Terminus",
+    "imports": [
+      "Agra Cantt.",
+      "Allahabad Junction",
+      "Bareilly",
+      "Bhagalpur",
+      "Bhopal HabibGanj",
+      "Bhubaneswar",
+      "Chhapra Junction",
+      "Coimbatore Main Junction",
+      "Darbhanga Junction",
+      "Ernakulam Junction (South)",
+      "Faizabad Junction",
+      "Gorakhpur Junction",
+      "Guwahati",
+      "Gwalior Junction",
+      "Haridwar Junction",
+      "Hatia",
+      "Kamakhya",
+      "Kolkata Howrah Junction",
+      "Kolkata Shalimar",
+      "Lucknow Junction",
+      "Madurai Junction",
+      "Mangalore Central",
+      "Manmad Junction",
+      "Muzaffarpur Junction",
+      "Partapgarh Junction",
+      "Puri",
+      "Rae Bareli Junction",
+      "Rajendra Nagar Bihar",
+      "Ranchi Junction",
+      "Raxaul Junction",
+      "Secunderabad Junction",
+      "Sultanpur",
+      "Trivandrum Central",
+      "Trivandrum Kochuveli",
+      "Varanasi Junction",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Munabao",
+    "imports": [
+      "Barmer",
+      "Bhagat Ki Kothi"
+    ]
+  },
+  {
+    "name": "Muri",
+    "imports": [
+      "Dhanbad Junction",
+      "Hatia"
+    ]
+  },
+  {
+    "name": "Murliganj",
+    "imports": [
+      "Purnia Junction"
+    ]
+  },
+  {
+    "name": "Murtajapur",
+    "imports": [
+      "Achalpur",
+      "Yavatmal"
+    ]
+  },
+  {
+    "name": "Muzaffarpur Junction",
+    "imports": [
+      "Ahmedabad Junction",
+      "Ambala Cantt. Junction",
+      "Bangalore Yesvantpur Junction",
+      "Bhagalpur",
+      "Dehradun",
+      "Delhi Anand Vihar Terminus",
+      "Gorakhpur Junction",
+      "Jammu Tawi",
+      "Kolkata Chitpur",
+      "Kolkata Howrah Junction",
+      "Kolkata Sealdah",
+      "Mumbai Bandra Terminus",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Narkatiaganj Junction",
+      "Old Delhi",
+      "Porbandar",
+      "Raxaul Junction",
+      "Samastipur Junction",
+      "Surat"
+    ]
+  },
+  {
+    "name": "Mysore Junction",
+    "imports": [
+      "Ajmer Junction",
+      "Arsikere Junction",
+      "Bangalore City Junction",
+      "Bangalore Yesvantpur Junction",
+      "Chamarajanagar",
+      "Chennai Central",
+      "Delhi Hazrat Nizamuddin",
+      "Dharwar",
+      "Jaipur Junction",
+      "Kolkata Howrah Junction",
+      "Mayiladuturai Junction",
+      "Mumbai Dadar Central",
+      "Nanjangud Town",
+      "Sainagar Shirdi",
+      "Shimoga Town",
+      "Talguppa",
+      "Tuticorin"
+    ]
+  },
+  {
+    "name": "Nabadwip Dham",
+    "imports": [
+      "Malda Town"
+    ]
+  },
+  {
+    "name": "Nadiad Junction",
+    "imports": [
+      "Bhadran",
+      "Modasa"
+    ]
+  },
+  {
+    "name": "Nadikudi Junction",
+    "imports": [
+      "Macherla"
+    ]
+  },
+  {
+    "name": "Nagarsol",
+    "imports": [
+      "Huzur Sahib Nanded",
+      "Narasapur"
+    ]
+  },
+  {
+    "name": "Nagbhir Junction",
+    "imports": [
+      "Itwari",
+      "Nagpur Junction"
+    ]
+  },
+  {
+    "name": "Nagda Junction",
+    "imports": [
+      "Bina Junction",
+      "Indore Junction BG",
+      "Kota Junction",
+      "Ratlam Junction",
+      "Ujjain Junction"
+    ]
+  },
+  {
+    "name": "Nagercoil Junction",
+    "imports": [
+      "Bangalore City Junction",
+      "Chennai Central",
+      "Chennai Egmore",
+      "Coimbatore Main Junction",
+      "Gandhidham Bg",
+      "Kanniyakumari",
+      "Kolkata Shalimar",
+      "Kottayam",
+      "Mangalore Central",
+      "Mangalore Junction",
+      "Mumbai CST",
+      "Trivandrum Central",
+      "Trivandrum Kochuveli"
+    ]
+  },
+  {
+    "name": "Nagore",
+    "imports": [
+      "Chennai Egmore",
+      "Ernakulam Junction (South)",
+      "Tiruchirappalli Junction"
+    ]
+  },
+  {
+    "name": "Nagpur Junction",
+    "imports": [
+      "Ahmedabad Junction",
+      "Amla Junction",
+      "Amravati",
+      "Bhusaval Junction",
+      "Bilaspur Junction",
+      "Chhindwara Junction",
+      "Indore Junction BG",
+      "Itarsi Junction",
+      "Jabalpur Junction",
+      "Kazipet Junction",
+      "Mumbai CST",
+      "Nagbhir Junction",
+      "Pune Junction",
+      "Ramakona",
+      "Ramtek",
+      "Shahu Maharaj Terminus",
+      "Wardha Junction"
+    ]
+  },
+  {
+    "name": "Nainpur Junction",
+    "imports": [
+      "Balaghat Junction",
+      "Chhindwara Junction",
+      "Mandla Fort"
+    ]
+  },
+  {
+    "name": "Najibabad Junction",
+    "imports": [
+      "Gajraula Junction",
+      "Kotdwara",
+      "Moradabad"
+    ]
+  },
+  {
+    "name": "Namkhana",
+    "imports": [
+      "Kolkata Sealdah"
+    ]
+  },
+  {
+    "name": "Nandalur",
+    "imports": [
+      "Arakkonam Junction"
+    ]
+  },
+  {
+    "name": "Nandol Dehegam",
+    "imports": [
+      "Ahmedabad Junction"
+    ]
+  },
+  {
+    "name": "Nandurbar",
+    "imports": [
+      "Mumbai Central",
+      "Surat"
+    ]
+  },
+  {
+    "name": "Nangal Dam",
+    "imports": [
+      "Ambala Cantt. Junction",
+      "Kolkata Chitpur",
+      "Una Himachal"
+    ]
+  },
+  {
+    "name": "Nanjangud Town",
+    "imports": [
+      "Mysore Junction"
+    ]
+  },
+  {
+    "name": "Narasapur",
+    "imports": [
+      "Guntur Junction",
+      "Hyderabad Deccan Nampally",
+      "Nagarsol",
+      "Nidadavolu Junction",
+      "Tirupati Main",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Narkatiaganj Junction",
+    "imports": [
+      "Bhikhna Thori",
+      "Gorakhpur Junction",
+      "Muzaffarpur Junction",
+      "Raxaul Junction",
+      "Sonpur Junction",
+      "Sugauli"
+    ]
+  },
+  {
+    "name": "Nautanwa",
+    "imports": [
+      "Durg Junction",
+      "Gorakhpur Junction"
+    ]
+  },
+  {
+    "name": "Nepalganj Road",
+    "imports": [
+      "Gonda Junction"
+    ]
+  },
+  {
+    "name": "Neral Junction",
+    "imports": [
+      "Matheran"
+    ]
+  },
+  {
+    "name": "New Alipurduar",
+    "imports": [
+      "Kolkata Sealdah"
+    ]
+  },
+  {
+    "name": "New Bongaigaon",
+    "imports": [
+      "Guwahati"
+    ]
+  },
+  {
+    "name": "New Cooch Behar",
+    "imports": [
+      "Alipur Duar Junction",
+      "Kolkata Sealdah"
+    ]
+  },
+  {
+    "name": "New Delhi",
+    "imports": [
+      "Agra Cantt.",
+      "Ahmedabad Junction",
+      "Ajmer Junction",
+      "Allahabad Junction",
+      "Amritsar Junction",
+      "Bangalore City Junction",
+      "Barauni Junction",
+      "Bareilly",
+      "Bhagalpur",
+      "Bhopal Junction",
+      "Bhubaneswar",
+      "Bilaspur Junction",
+      "Chennai Central",
+      "Darbhanga Junction",
+      "Dehradun",
+      "Dibrugarh",
+      "Dibrugarh Town",
+      "Gaya Junction",
+      "Ghaziabad",
+      "Guwahati",
+      "Hyderabad Deccan Nampally",
+      "Islampur",
+      "Jabalpur Junction",
+      "Jalandhar City",
+      "Jammu Tawi",
+      "Kalka",
+      "Kanpur Central",
+      "Kolkata Howrah Junction",
+      "Kolkata Sealdah",
+      "Lucknow",
+      "Ludhiana Junction",
+      "Mumbai Central",
+      "New Farakka Junction",
+      "New Jalpaiguri",
+      "Palwal",
+      "Puducherry",
+      "Puri",
+      "Rajendra Nagar Bihar",
+      "Rajgir",
+      "Ranchi Junction",
+      "Rewa",
+      "Rohtak Junction",
+      "Shakurbasti",
+      "Trivandrum Central",
+      "Udhampur",
+      "Una Himachal",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "New Farakka Junction",
+    "imports": [
+      "New Delhi"
+    ]
+  },
+  {
+    "name": "New Jalpaiguri",
+    "imports": [
+      "Ajmer Junction",
+      "Alipur Duar Junction",
+      "Aluabari Road",
+      "Amritsar Junction",
+      "Balurghat",
+      "Bongaigaon",
+      "Chennai Central",
+      "Danapur",
+      "Darbhanga Junction",
+      "Darjeeling",
+      "Digha Flag Station",
+      "Haldibari",
+      "Kolkata Sealdah",
+      "Malda Town",
+      "New Cooch Behar",
+      "New Delhi"
+    ]
+  },
+  {
+    "name": "Nidadavolu Junction",
+    "imports": [
+      "Bhimavaram Junction",
+      "Narasapur"
+    ]
+  },
+  {
+    "name": "Nilambur Road",
+    "imports": [
+      "Palakkad Junction",
+      "Shoranur Junction",
+      "Trivandrum Central"
+    ]
+  },
+  {
+    "name": "Nimach",
+    "imports": [
+      "Kota Junction",
+      "Meerut City",
+      "Udaipur City"
+    ]
+  },
+  {
+    "name": "Nirmali",
+    "imports": [
+      "Sakri Junction"
+    ]
+  },
+  {
+    "name": "Nizamabad",
+    "imports": [
+      "Bodhan",
+      "Huzur Sahib Nanded",
+      "Kamareddi",
+      "Pandharpur",
+      "Pune Junction"
+    ]
+  },
+  {
+    "name": "Okha",
+    "imports": [
+      "Ahmedabad Junction",
+      "Bhavnagar Terminus",
+      "Dehradun",
+      "Ernakulam Junction (South)",
+      "Gorakhpur Junction",
+      "Guwahati",
+      "Kolkata Howrah Junction",
+      "Mumbai Bandra Terminus",
+      "Mumbai Central",
+      "Puri",
+      "Rameswaram",
+      "Varanasi Junction",
+      "Viramgam Junction"
+    ]
+  },
+  {
+    "name": "Old Delhi",
+    "imports": [
+      "Agra Cantt.",
+      "Ahmedabad Junction",
+      "Alipur Duar Junction",
+      "Ambala Cantt. Junction",
+      "Attari",
+      "Azamgarh",
+      "Bareilly",
+      "Barmer",
+      "Bhatinda Junction",
+      "Bhiwani",
+      "Dibrugarh",
+      "Faizabad Junction",
+      "Farukhnagar",
+      "Firozpur Cantt.",
+      "Gaya Junction",
+      "Haridwar Junction",
+      "Hoshiarpur",
+      "Jaisalmer",
+      "Jakhal Junction",
+      "Jammu Tawi",
+      "Jind Junction",
+      "Jodhpur Junction",
+      "Kalka",
+      "Kathgodam",
+      "Kolkata Chitpur",
+      "Kolkata Howrah Junction",
+      "Kolkata Sealdah",
+      "Kotdwara",
+      "Malda Town",
+      "Moradabad",
+      "Muzaffarpur Junction",
+      "Panipat Junction",
+      "Partapgarh Junction",
+      "Pathankot",
+      "Ramnagar",
+      "Raxaul Junction",
+      "Rewari",
+      "Rishikesh",
+      "Rohtak Junction",
+      "Saharanpur",
+      "Shamli",
+      "Shri Ganganagar",
+      "Sitapur City",
+      "Sultanpur",
+      "Udhampur",
+      "Una Himachal",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Pachora Junction",
+    "imports": [
+      "Jamner"
+    ]
+  },
+  {
+    "name": "Palakkad Junction",
+    "imports": [
+      "Mangalore Central",
+      "Nilambur Road"
+    ]
+  },
+  {
+    "name": "Palakkad Town",
+    "imports": [
+      "Tiruchirappalli Junction",
+      "Trivandrum Central"
+    ]
+  },
+  {
+    "name": "Palanpur Junction",
+    "imports": [
+      "Gandhidham Bg"
+    ]
+  },
+  {
+    "name": "Palasa",
+    "imports": [
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Palia Kalan",
+    "imports": [
+      "Aishbagh",
+      "Mailani"
+    ]
+  },
+  {
+    "name": "Palitana",
+    "imports": [
+      "Bhavnagar Terminus"
+    ]
+  },
+  {
+    "name": "Palwal",
+    "imports": [
+      "New Delhi"
+    ]
+  },
+  {
+    "name": "Pandharpur",
+    "imports": [
+      "Miraj Junction",
+      "Mumbai CST",
+      "Nizamabad"
+    ]
+  },
+  {
+    "name": "Panipat Junction",
+    "imports": [
+      "Old Delhi"
+    ]
+  },
+  {
+    "name": "Panskura",
+    "imports": [
+      "Kolkata Howrah Junction"
+    ]
+  },
+  {
+    "name": "Panvel",
+    "imports": [
+      "Diva"
+    ]
+  },
+  {
+    "name": "Paradip",
+    "imports": [
+      "Cuttack",
+      "Puri"
+    ]
+  },
+  {
+    "name": "Parbhani Junction",
+    "imports": [
+      "Huzur Sahib Nanded"
+    ]
+  },
+  {
+    "name": "Parli Vaijnath",
+    "imports": [
+      "Adilabad",
+      "Akola Junction",
+      "Miraj Junction"
+    ]
+  },
+  {
+    "name": "Partapgarh Junction",
+    "imports": [
+      "Bhopal Junction",
+      "Kanpur Central",
+      "Lucknow",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Old Delhi",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Patan",
+    "imports": [
+      "Ahmedabad Junction",
+      "Mahesana Junction"
+    ]
+  },
+  {
+    "name": "Pathankot",
+    "imports": [
+      "Amritsar Junction",
+      "Baijnath Paprola",
+      "Jalandhar City",
+      "Joginder Nagar",
+      "Jwalamukhi Road",
+      "Old Delhi"
+    ]
+  },
+  {
+    "name": "Patiala",
+    "imports": [
+      "Ambala Cantt. Junction"
+    ]
+  },
+  {
+    "name": "Patna Junction",
+    "imports": [
+      "Ahmedabad Junction",
+      "Ara",
+      "Bangalore City Junction",
+      "Barkakana Junction",
+      "Buxar",
+      "Darbhanga Junction",
+      "Dehri On Sone",
+      "Dhanbad Junction",
+      "Ernakulam Junction (South)",
+      "Gaya Junction",
+      "Hatia",
+      "Jhajha",
+      "Katihar Junction",
+      "Kolkata Chitpur",
+      "Kolkata Howrah Junction",
+      "Malda Town",
+      "Mathura Junction",
+      "Mumbai Bandra Terminus",
+      "Pune Junction",
+      "Puri",
+      "Purna Junction",
+      "Ranchi Junction",
+      "Saharsa Junction",
+      "Sasaram",
+      "Secunderabad Junction",
+      "Singrauli",
+      "Vasco Da Gama"
+    ]
+  },
+  {
+    "name": "Pattabiram East",
+    "imports": [
+      "Avadi"
+    ]
+  },
+  {
+    "name": "Phulera Junction",
+    "imports": [
+      "Jaipur Junction",
+      "Rewari"
+    ]
+  },
+  {
+    "name": "Pilibhit Junction",
+    "imports": [
+      "Aishbagh",
+      "Bareilly MG",
+      "Kasganj Mg",
+      "Lakhimpur",
+      "Mailani",
+      "Shahjahanpur",
+      "Tanakpur"
+    ]
+  },
+  {
+    "name": "Pipar Road Junction",
+    "imports": [
+      "Jodhpur Junction"
+    ]
+  },
+  {
+    "name": "Ponneri",
+    "imports": [
+      "Tiruvallur"
+    ]
+  },
+  {
+    "name": "Porbandar",
+    "imports": [
+      "Bhanvad",
+      "Delhi Sarai Rohilla",
+      "Kanalas Junction",
+      "Kolkata Howrah Junction",
+      "Kolkata Santragachi Junction",
+      "Mumbai Central",
+      "Muzaffarpur Junction",
+      "Rajkot Junction",
+      "Secunderabad Junction",
+      "Veraval"
+    ]
+  },
+  {
+    "name": "Pratapnagar",
+    "imports": [
+      "Bodeli",
+      "Chhota Udepur",
+      "Jambusar Junction"
+    ]
+  },
+  {
+    "name": "Prayag",
+    "imports": [
+      "Bareilly",
+      "Faizabad Junction",
+      "Jaunpur Junction",
+      "Lucknow"
+    ]
+  },
+  {
+    "name": "Puducherry",
+    "imports": [
+      "Bangalore Yesvantpur Junction",
+      "Bhubaneswar",
+      "Chennai Egmore",
+      "Kolkata Howrah Junction",
+      "Mangalore Central",
+      "New Delhi",
+      "Tirupati Main",
+      "Villupuram Junction"
+    ]
+  },
+  {
+    "name": "Pulgaon Junction",
+    "imports": [
+      "Arvi"
+    ]
+  },
+  {
+    "name": "Punalur",
+    "imports": [
+      "Kollam Junction"
+    ]
+  },
+  {
+    "name": "Pune Junction",
+    "imports": [
+      "Ahmedabad Junction",
+      "Baramati",
+      "Bhubaneswar",
+      "Bhuj",
+      "Bilaspur Junction",
+      "Darbhanga Junction",
+      "Daund Junction",
+      "Delhi Hazrat Nizamuddin",
+      "Ernakulam Junction (South)",
+      "Gorakhpur Junction",
+      "Hatia",
+      "Huzur Sahib Nanded",
+      "Hyderabad Deccan Nampally",
+      "Indore Junction BG",
+      "Jaipur Junction",
+      "Jammu Tawi",
+      "Jodhpur Junction",
+      "Karjat",
+      "Kolkata Howrah Junction",
+      "Lucknow Junction",
+      "Manduadih",
+      "Manmad Junction",
+      "Mumbai CST",
+      "Nagpur Junction",
+      "Nizamabad",
+      "Patna Junction",
+      "Satara",
+      "Secunderabad Junction",
+      "Shahu Maharaj Terminus",
+      "Solapur Junction",
+      "Veraval"
+    ]
+  },
+  {
+    "name": "Puri",
+    "imports": [
+      "Ahmedabad Junction",
+      "Angul",
+      "Bangalore City Junction",
+      "Banspani",
+      "Cuttack",
+      "Darbhanga Junction",
+      "Digha Flag Station",
+      "Durg Junction",
+      "Gandhidham Bg",
+      "Gunupur",
+      "Guwahati",
+      "Haridwar Junction",
+      "Hatia",
+      "Jodhpur Junction",
+      "Kamakhya",
+      "Kharagpur Junction",
+      "Khurda Road Junction",
+      "Kolkata Howrah Junction",
+      "Kolkata Santragachi Junction",
+      "Kolkata Shalimar",
+      "Mumbai Lokmanya Tilak Terminus",
+      "New Delhi",
+      "Okha",
+      "Paradip",
+      "Patna Junction",
+      "Rayagada",
+      "Rourkela",
+      "Sainagar Shirdi",
+      "Sambalpur Junction",
+      "Surat",
+      "Talcher",
+      "Tirupati Main",
+      "Valsad"
+    ]
+  },
+  {
+    "name": "Purna Junction",
+    "imports": [
+      "Adilabad",
+      "Akola Junction",
+      "Hyderabad Deccan Nampally",
+      "Patna Junction"
+    ]
+  },
+  {
+    "name": "Purnia Junction",
+    "imports": [
+      "Murliganj"
+    ]
+  },
+  {
+    "name": "Purulia Junction",
+    "imports": [
+      "Asansol Junction",
+      "Jhargram",
+      "Kharagpur Junction",
+      "Kolkata Howrah Junction"
+    ]
+  },
+  {
+    "name": "Radhikapur",
+    "imports": [
+      "Katihar Junction",
+      "Kolkata Chitpur",
+      "Old Delhi"
+    ]
+  },
+  {
+    "name": "Rae Bareli Junction",
+    "imports": [
+      "Jaunpur Junction",
+      "Kanpur Central",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Raghuraj Singh",
+      "Unchahar Junction"
+    ]
+  },
+  {
+    "name": "Raghunathpur",
+    "imports": [
+      "Patna Junction"
+    ]
+  },
+  {
+    "name": "Raghuraj Singh",
+    "imports": [
+      "Rae Bareli Junction"
+    ]
+  },
+  {
+    "name": "Raichur",
+    "imports": [
+      "Bijapur",
+      "Guntakal Junction"
+    ]
+  },
+  {
+    "name": "Raigarh",
+    "imports": [
+      "Delhi Hazrat Nizamuddin",
+      "Gondia Junction"
+    ]
+  },
+  {
+    "name": "Raipur Junction",
+    "imports": [
+      "Bilaspur Junction",
+      "Dalli Rajhara",
+      "Durg Junction",
+      "Gevra Road",
+      "Gondia Junction",
+      "Itwari",
+      "Kesinga",
+      "Lucknow Junction",
+      "Titlagarh",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Rajahmundry",
+    "imports": [
+      "Narasapur",
+      "Vijayawada Junction",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Rajendra Nagar Bihar",
+    "imports": [
+      "Ajmer Junction",
+      "Banka",
+      "Barkakana Junction",
+      "Delhi Anand Vihar Terminus",
+      "Hatia",
+      "Indore Junction BG",
+      "Islampur",
+      "Jammu Tawi",
+      "Mumbai CST",
+      "Mumbai Lokmanya Tilak Terminus",
+      "New Delhi",
+      "Tatanagar Junction"
+    ]
+  },
+  {
+    "name": "Rajgir",
+    "imports": [
+      "Danapur",
+      "Kolkata Howrah Junction",
+      "New Delhi",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Rajim",
+    "imports": [
+      "Abhanpur Junction",
+      "Telibandha"
+    ]
+  },
+  {
+    "name": "Rajkot Junction",
+    "imports": [
+      "Coimbatore Main Junction",
+      "Porbandar",
+      "Secunderabad Junction",
+      "Somnath",
+      "Veraval"
+    ]
+  },
+  {
+    "name": "Rajmahal",
+    "imports": [
+      "Tinpahar Junction"
+    ]
+  },
+  {
+    "name": "Rajula City",
+    "imports": [
+      "Mahuva Junction"
+    ]
+  },
+  {
+    "name": "Ramakona",
+    "imports": [
+      "Nagpur Junction"
+    ]
+  },
+  {
+    "name": "Rameswaram",
+    "imports": [
+      "Bhubaneswar",
+      "Chennai Egmore",
+      "Kanniyakumari",
+      "Madurai Junction",
+      "Okha",
+      "Tiruchirappalli Junction",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Ramnagar",
+    "imports": [
+      "Kashipur",
+      "Moradabad",
+      "Old Delhi",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Rampur Hat",
+    "imports": [
+      "Barddhaman Junction",
+      "Barharwa Junction",
+      "Gaya Junction",
+      "Katwa",
+      "Kolkata Howrah Junction",
+      "Kolkata Sealdah",
+      "Sahibganj Junction"
+    ]
+  },
+  {
+    "name": "Ramtek",
+    "imports": [
+      "Itwari",
+      "Nagpur Junction"
+    ]
+  },
+  {
+    "name": "Ranaghat Junction",
+    "imports": [
+      "Lalgola"
+    ]
+  },
+  {
+    "name": "Ranchi Junction",
+    "imports": [
+      "Ajmer Junction",
+      "Asansol Junction",
+      "Baidyanathdham Deoghar",
+      "Bhagalpur",
+      "Chopan",
+      "Dhanbad Junction",
+      "Garhbeta",
+      "Jaynagar",
+      "Kamakhya",
+      "Kolkata Howrah Junction",
+      "Lohardaga",
+      "Mumbai Lokmanya Tilak Terminus",
+      "New Delhi",
+      "Patna Junction",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Ranuj",
+    "imports": [
+      "Ahmedabad Junction"
+    ]
+  },
+  {
+    "name": "Ratangarh Junction",
+    "imports": [
+      "Sardarshahr"
+    ]
+  },
+  {
+    "name": "Rathopur",
+    "imports": [
+      "Saharsa Junction"
+    ]
+  },
+  {
+    "name": "Ratlam Junction",
+    "imports": [
+      "Agra Fort",
+      "Ajmer Junction",
+      "Akola Junction",
+      "Bhopal Junction",
+      "Chittaurgarh",
+      "Mathura Junction",
+      "Mhow",
+      "Nagda Junction"
+    ]
+  },
+  {
+    "name": "Ratnagiri",
+    "imports": [
+      "Mumbai Dadar Central"
+    ]
+  },
+  {
+    "name": "Raxaul Junction",
+    "imports": [
+      "Hajipur Junction",
+      "Kolkata Howrah Junction",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Muzaffarpur Junction",
+      "Narkatiaganj Junction",
+      "Old Delhi",
+      "Samastipur Junction",
+      "Sugauli"
+    ]
+  },
+  {
+    "name": "Rayagada",
+    "imports": [
+      "Koraput",
+      "Puri",
+      "Sambalpur Junction",
+      "Vijayawada Junction",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Repalle",
+    "imports": [
+      "Secunderabad Junction",
+      "Tenali Junction"
+    ]
+  },
+  {
+    "name": "Rewa",
+    "imports": [
+      "Bhopal HabibGanj",
+      "Bilaspur Junction",
+      "Chirmiri",
+      "Jabalpur Junction",
+      "New Delhi"
+    ]
+  },
+  {
+    "name": "Rewari",
+    "imports": [
+      "Bhatinda Junction",
+      "Bhiwani",
+      "Degana Junction",
+      "Delhi Sarai Rohilla",
+      "Fazilka",
+      "Hisar",
+      "Meerut Cantt.",
+      "Old Delhi",
+      "Phulera Junction",
+      "Shri Ganganagar",
+      "Tilak Bridge"
+    ]
+  },
+  {
+    "name": "Rishikesh",
+    "imports": [
+      "Bandikui Junction",
+      "Haridwar Junction",
+      "Jammu Tawi",
+      "Old Delhi"
+    ]
+  },
+  {
+    "name": "Rohtak Junction",
+    "imports": [
+      "Bhiwani",
+      "Jind Junction",
+      "New Delhi",
+      "Old Delhi",
+      "Tilak Bridge"
+    ]
+  },
+  {
+    "name": "Rourkela",
+    "imports": [
+      "Bhubaneswar",
+      "Chakradharpur",
+      "Jammu Tawi",
+      "Jharsuguda Junction",
+      "Koraput",
+      "Puri",
+      "Tatanagar Junction"
+    ]
+  },
+  {
+    "name": "Roza Junction",
+    "imports": [
+      "Bareilly"
+    ]
+  },
+  {
+    "name": "Runnisaidpur",
+    "imports": [
+      "Samastipur Junction"
+    ]
+  },
+  {
+    "name": "Sabalgarh",
+    "imports": [
+      "Gwalior Junction",
+      "Sheopur Kalan"
+    ]
+  },
+  {
+    "name": "Sabarmati Junction",
+    "imports": [
+      "Jaipur Junction"
+    ]
+  },
+  {
+    "name": "Sadulpur Junction",
+    "imports": [
+      "Delhi Sarai Rohilla",
+      "Shri Ganganagar",
+      "Suratgarh Junction"
+    ]
+  },
+  {
+    "name": "Saharanpur",
+    "imports": [
+      "Allahabad Junction",
+      "Dehradun",
+      "Farukhnagar",
+      "Lucknow",
+      "Moradabad",
+      "Old Delhi",
+      "Shamli"
+    ]
+  },
+  {
+    "name": "Saharsa Junction",
+    "imports": [
+      "Adarsh Nagar",
+      "Amritsar Junction",
+      "Barauni Junction",
+      "Danapur",
+      "Dauram Madhepura",
+      "Forbesganj",
+      "Jaynagar",
+      "Kolkata Sealdah",
+      "Patna Junction",
+      "Rathopur",
+      "Samastipur Junction"
+    ]
+  },
+  {
+    "name": "Sahibganj Junction",
+    "imports": [
+      "Barharwa Junction",
+      "Danapur",
+      "Jamalpur Junction",
+      "Malda Town",
+      "Rampur Hat"
+    ]
+  },
+  {
+    "name": "Sainagar Shirdi",
+    "imports": [
+      "Chennai Central",
+      "Delhi Hazrat Nizamuddin",
+      "Kakinada Town",
+      "Kolkata Howrah Junction",
+      "Mumbai CST",
+      "Mumbai Dadar Central",
+      "Mysore Junction",
+      "Secunderabad Junction",
+      "Vijayawada Junction",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Sakri Junction",
+    "imports": [
+      "Biraul",
+      "Jhanjharpur",
+      "Nirmali"
+    ]
+  },
+  {
+    "name": "Salem Junction",
+    "imports": [
+      "Bangalore City Junction",
+      "Bangalore Yesvantpur Junction",
+      "Chennai Egmore",
+      "Mettur Dam",
+      "Vriddhachalam Junction"
+    ]
+  },
+  {
+    "name": "Salempur Junction",
+    "imports": [
+      "Barhaj Bazar"
+    ]
+  },
+  {
+    "name": "Samastipur Junction",
+    "imports": [
+      "Barauni Junction",
+      "Darbhanga Junction",
+      "Dauram Madhepura",
+      "Jaynagar",
+      "Katihar Junction",
+      "Khagaria Junction",
+      "Muzaffarpur Junction",
+      "Raxaul Junction",
+      "Saharsa Junction",
+      "Siwan Junction",
+      "Sonpur Junction"
+    ]
+  },
+  {
+    "name": "Sambalpur Junction",
+    "imports": [
+      "Huzur Sahib Nanded",
+      "Jharsuguda Junction",
+      "Kolkata Howrah Junction",
+      "Puri",
+      "Rayagada",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Sambhal Hatim Sarai",
+    "imports": [
+      "Moradabad"
+    ]
+  },
+  {
+    "name": "Sangli",
+    "imports": [
+      "Shahu Maharaj Terminus"
+    ]
+  },
+  {
+    "name": "Sardarshahr",
+    "imports": [
+      "Ratangarh Junction"
+    ]
+  },
+  {
+    "name": "Sasaram",
+    "imports": [
+      "Ara",
+      "Delhi Anand Vihar Terminus",
+      "Patna Junction"
+    ]
+  },
+  {
+    "name": "Satara",
+    "imports": [
+      "Pune Junction",
+      "Shahu Maharaj Terminus"
+    ]
+  },
+  {
+    "name": "Satna",
+    "imports": [
+      "Itarsi Junction",
+      "Katni",
+      "Manikpur Junction"
+    ]
+  },
+  {
+    "name": "Saugor",
+    "imports": [
+      "Katni"
+    ]
+  },
+  {
+    "name": "Sawantwadi Road",
+    "imports": [
+      "Diva",
+      "Madgaon Junction",
+      "Mumbai Dadar Central"
+    ]
+  },
+  {
+    "name": "Secunderabad Junction",
+    "imports": [
+      "Balharshah Junction",
+      "Bangalore Yesvantpur Junction",
+      "Bhubaneswar",
+      "Bikaner Junction",
+      "Bodhan",
+      "Delhi Hazrat Nizamuddin",
+      "Falaknuma",
+      "Gorakhpur Junction",
+      "Gudur Junction",
+      "Guntur Junction",
+      "Guwahati",
+      "Hyderabad Deccan Nampally",
+      "Jaipur Junction",
+      "Kakinada Port",
+      "Kolkata Howrah Junction",
+      "Kurnool Town",
+      "Machilipatnam",
+      "Mahbubnagar",
+      "Mancherial",
+      "Manmad Junction",
+      "Manuguru",
+      "Medchal",
+      "Mirzapali",
+      "Mumbai CST",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Patna Junction",
+      "Porbandar",
+      "Pune Junction",
+      "Rajkot Junction",
+      "Repalle",
+      "Sainagar Shirdi",
+      "Sirpur Kagaznagar",
+      "Tirupati Main",
+      "Vijayawada Junction",
+      "Vikarabad Junction",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Sengottai",
+    "imports": [
+      "Chennai Egmore",
+      "Madurai Junction"
+    ]
+  },
+  {
+    "name": "Shahdol",
+    "imports": [
+      "Ambikapur"
+    ]
+  },
+  {
+    "name": "Shahganj Junction",
+    "imports": [
+      "Ballia"
+    ]
+  },
+  {
+    "name": "Shahjahanpur",
+    "imports": [
+      "Pilibhit Junction",
+      "Tanakpur"
+    ]
+  },
+  {
+    "name": "Shahjehanpur",
+    "imports": [
+      "Balamu Junction",
+      "Gonda Junction",
+      "Sitapur Cantt."
+    ]
+  },
+  {
+    "name": "Shahu Maharaj Terminus",
+    "imports": [
+      "Ahmedabad Junction",
+      "Bangalore City Junction",
+      "Delhi Hazrat Nizamuddin",
+      "Dhanbad Junction",
+      "Gondia Junction",
+      "Gorakhpur Junction",
+      "Hyderabad Deccan Nampally",
+      "Miraj Junction",
+      "Mumbai CST",
+      "Nagpur Junction",
+      "Pune Junction",
+      "Sangli",
+      "Satara",
+      "Solapur Junction",
+      "Tirupati Main"
+    ]
+  },
+  {
+    "name": "Shakti Nagar",
+    "imports": [
+      "Bareilly",
+      "Chopan"
+    ]
+  },
+  {
+    "name": "Shakurbasti",
+    "imports": [
+      "Delhi Hazrat Nizamuddin"
+    ]
+  },
+  {
+    "name": "Shamli",
+    "imports": [
+      "Old Delhi",
+      "Saharanpur"
+    ]
+  },
+  {
+    "name": "Sheopur Kalan",
+    "imports": [
+      "Gwalior Junction",
+      "Sabalgarh"
+    ]
+  },
+  {
+    "name": "Shikohabad Junction",
+    "imports": [
+      "KasGanj"
+    ]
+  },
+  {
+    "name": "Shimla",
+    "imports": [
+      "Kalka"
+    ]
+  },
+  {
+    "name": "Shimoga Town",
+    "imports": [
+      "Bangalore City Junction",
+      "Birur Junction",
+      "Mysore Junction"
+    ]
+  },
+  {
+    "name": "Shoranur Junction",
+    "imports": [
+      "Coimbatore Main Junction",
+      "Ernakulam Junction (South)",
+      "Kozhikode Main",
+      "Nilambur Road",
+      "Trivandrum Central"
+    ]
+  },
+  {
+    "name": "Shri Ganganagar",
+    "imports": [
+      "Ambala Cantt. Junction",
+      "Bhatinda Junction",
+      "Delhi Sarai Rohilla",
+      "Haridwar Junction",
+      "Huzur Sahib Nanded",
+      "Kalka",
+      "Old Delhi",
+      "Rewari",
+      "Sadulpur Junction"
+    ]
+  },
+  {
+    "name": "Sikar Junction",
+    "imports": [
+      "Churu"
+    ]
+  },
+  {
+    "name": "Silchar",
+    "imports": [
+      "Agartala",
+      "Dharmanagar",
+      "Jiribam",
+      "Lumding Junction"
+    ]
+  },
+  {
+    "name": "Silghat Town",
+    "imports": [
+      "Chaparmukh Junction",
+      "Guwahati"
+    ]
+  },
+  {
+    "name": "Siliguri Junction",
+    "imports": [
+      "Haldibari",
+      "Katihar Junction"
+    ]
+  },
+  {
+    "name": "Sindri Town",
+    "imports": [
+      "Dhanbad Junction",
+      "Gomoh Junction"
+    ]
+  },
+  {
+    "name": "Singrauli",
+    "imports": [
+      "Bareilly",
+      "Patna Junction",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Singur",
+    "imports": [
+      "Kolkata Howrah Junction"
+    ]
+  },
+  {
+    "name": "Sirmuttra",
+    "imports": [
+      "Dhaulpur"
+    ]
+  },
+  {
+    "name": "Sirpur Kagaznagar",
+    "imports": [
+      "Secunderabad Junction"
+    ]
+  },
+  {
+    "name": "Sirpur Town",
+    "imports": [
+      "Kazipet Junction"
+    ]
+  },
+  {
+    "name": "Sirsa",
+    "imports": [
+      "Hisar",
+      "Jind Junction",
+      "Tilak Bridge"
+    ]
+  },
+  {
+    "name": "Sitamarhi",
+    "imports": [
+      "Darbhanga Junction",
+      "Delhi Anand Vihar Terminus"
+    ]
+  },
+  {
+    "name": "Sitapur",
+    "imports": [
+      "Aishbagh",
+      "Mailani"
+    ]
+  },
+  {
+    "name": "Sitapur Cantt.",
+    "imports": [
+      "Balamu Junction",
+      "Burhwal",
+      "Kanpur Central",
+      "Shahjehanpur"
+    ]
+  },
+  {
+    "name": "Sitapur City",
+    "imports": [
+      "Gonda Junction",
+      "Old Delhi",
+      "Shahjehanpur"
+    ]
+  },
+  {
+    "name": "Siuri",
+    "imports": [
+      "Kolkata Howrah Junction"
+    ]
+  },
+  {
+    "name": "Siwan Junction",
+    "imports": [
+      "Bhatni Junction",
+      "Chhapra Junction",
+      "Gorakhpur Junction",
+      "Samastipur Junction",
+      "Thawe Junction"
+    ]
+  },
+  {
+    "name": "Solapur Junction",
+    "imports": [
+      "Bagalkot",
+      "Bangalore Yesvantpur Junction",
+      "Bijapur",
+      "Dharwar",
+      "Falaknuma",
+      "Gondia Junction",
+      "Hubli Junction",
+      "Jaipur Junction",
+      "Mumbai CST",
+      "Pune Junction",
+      "Raichur",
+      "Shahu Maharaj Terminus"
+    ]
+  },
+  {
+    "name": "Somnath",
+    "imports": [
+      "Ahmedabad Junction",
+      "Jabalpur Junction",
+      "Rajkot Junction"
+    ]
+  },
+  {
+    "name": "Sonarpur Junction",
+    "imports": [
+      "Kolkata Sealdah"
+    ]
+  },
+  {
+    "name": "Sonpur Junction",
+    "imports": [
+      "Barauni Junction",
+      "Chhapra Junction",
+      "Gorakhpur Junction",
+      "Narkatiaganj Junction",
+      "Samastipur Junction",
+      "Valsad"
+    ]
+  },
+  {
+    "name": "Sri Satya Sai Prasanthi Nilayam",
+    "imports": [
+      "Chennai Central",
+      "Kolkata Howrah Junction"
+    ]
+  },
+  {
+    "name": "Subrahmanya Road",
+    "imports": [
+      "Mangalore Central"
+    ]
+  },
+  {
+    "name": "Sugauli",
+    "imports": [
+      "Narkatiaganj Junction",
+      "Raxaul Junction"
+    ]
+  },
+  {
+    "name": "Sullurupeta",
+    "imports": [
+      "Chennai Beach",
+      "Chennai Central",
+      "Gummidipundi"
+    ]
+  },
+  {
+    "name": "Sultanpur",
+    "imports": [
+      "Ajmer Junction",
+      "Lucknow",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Old Delhi",
+      "Varanasi Junction"
+    ]
+  },
+  {
+    "name": "Surat",
+    "imports": [
+      "Amravati",
+      "Bhagalpur",
+      "Bharuch Junction",
+      "Bhavnagar Terminus",
+      "Bhusaval Junction",
+      "Hapa",
+      "Jamnagar",
+      "Mahuva Junction",
+      "Mumbai Bandra Terminus",
+      "Mumbai Central",
+      "Muzaffarpur Junction",
+      "Nandurbar",
+      "Puri",
+      "Varanasi Junction",
+      "Virar"
+    ]
+  },
+  {
+    "name": "Suratgarh Junction",
+    "imports": [
+      "Anupgarh",
+      "Bhatinda Junction",
+      "Jaipur Junction"
+    ]
+  },
+  {
+    "name": "Surendranagar",
+    "imports": [
+      "Bhavnagar Terminus",
+      "Botad Junction"
+    ]
+  },
+  {
+    "name": "Talcher",
+    "imports": [
+      "Puri"
+    ]
+  },
+  {
+    "name": "Talguppa",
+    "imports": [
+      "Mysore Junction"
+    ]
+  },
+  {
+    "name": "Tambaram",
+    "imports": [
+      "Villupuram Junction"
+    ]
+  },
+  {
+    "name": "Tanakpur",
+    "imports": [
+      "Aishbagh",
+      "Kasganj Mg",
+      "Pilibhit Junction",
+      "Shahjahanpur"
+    ]
+  },
+  {
+    "name": "Tandur",
+    "imports": [
+      "Bolarum"
+    ]
+  },
+  {
+    "name": "Tantpur",
+    "imports": [
+      "Bari"
+    ]
+  },
+  {
+    "name": "Tarakeswar",
+    "imports": [
+      "Kolkata Howrah Junction"
+    ]
+  },
+  {
+    "name": "Tarighat",
+    "imports": [
+      "Dildarnagar Junction"
+    ]
+  },
+  {
+    "name": "Tatanagar Junction",
+    "imports": [
+      "Alappuzha",
+      "Amritsar Junction",
+      "Badampahar",
+      "Bangalore Yesvantpur Junction",
+      "Barbil",
+      "Barkakana Junction",
+      "Bilaspur Junction",
+      "Chakradharpur",
+      "Chhapra Junction",
+      "Danapur",
+      "Dhanbad Junction",
+      "Gua",
+      "Hatia",
+      "Itwari",
+      "Jammu Tawi",
+      "Katihar Junction",
+      "Kharagpur Junction",
+      "Kolkata Howrah Junction",
+      "Rajendra Nagar Bihar"
+    ]
+  },
+  {
+    "name": "Telibandha",
+    "imports": [
+      "Dhamtari",
+      "Rajim"
+    ]
+  },
+  {
+    "name": "Tenali Junction",
+    "imports": [
+      "Guntur Junction",
+      "Markapur Road",
+      "Repalle"
+    ]
+  },
+  {
+    "name": "Thanjavur Junction",
+    "imports": [
+      "Kumbakonam"
+    ]
+  },
+  {
+    "name": "Thawe Junction",
+    "imports": [
+      "Chhapra Junction",
+      "Siwan Junction",
+      "Sonpur Junction"
+    ]
+  },
+  {
+    "name": "Thiruvarur Junction",
+    "imports": [
+      "Karaikkudi Junction",
+      "Tiruturaipudi Junction"
+    ]
+  },
+  {
+    "name": "Thrissur City",
+    "imports": [
+      "Guruvayur",
+      "Kannur Main"
+    ]
+  },
+  {
+    "name": "Tikunia",
+    "imports": [
+      "Aishbagh"
+    ]
+  },
+  {
+    "name": "Tilak Bridge",
+    "imports": [
+      "Bulandshahr",
+      "Rewari",
+      "Rohtak Junction",
+      "Sirsa"
+    ]
+  },
+  {
+    "name": "Tinpahar Junction",
+    "imports": [
+      "Rajmahal"
+    ]
+  },
+  {
+    "name": "Tinsukia Junction",
+    "imports": [
+      "Jorhat Town",
+      "Lumding Junction"
+    ]
+  },
+  {
+    "name": "Tirodi",
+    "imports": [
+      "Itwari",
+      "Tumsar Road"
+    ]
+  },
+  {
+    "name": "Tiruchendur",
+    "imports": [
+      "Chennai Egmore",
+      "Tirunelveli Junction",
+      "Tuticorin"
+    ]
+  },
+  {
+    "name": "Tiruchirappalli Junction",
+    "imports": [
+      "Chennai Egmore",
+      "Cuddalore Port Junction",
+      "Dindigul Junction",
+      "Erode Junction",
+      "Karaikkudi Junction",
+      "Kolkata Howrah Junction",
+      "Mangalore Central",
+      "Mayiladuturai Junction",
+      "Nagore",
+      "Palakkad Town",
+      "Rameswaram",
+      "Vriddhachalam Junction"
+    ]
+  },
+  {
+    "name": "Tirumalpur",
+    "imports": [
+      "Chennai Beach"
+    ]
+  },
+  {
+    "name": "Tirunelveli Junction",
+    "imports": [
+      "Bilaspur Junction",
+      "Chennai Egmore",
+      "Erode Junction",
+      "Hapa",
+      "Jammu Tawi",
+      "Nagercoil Junction",
+      "Tiruchendur",
+      "Tuticorin"
+    ]
+  },
+  {
+    "name": "Tirupati Main",
+    "imports": [
+      "Adilabad",
+      "Bangalore Yesvantpur Junction",
+      "Bhubaneswar",
+      "Bilaspur Junction",
+      "Chamarajanagar",
+      "Chennai Central",
+      "Coimbatore Main Junction",
+      "Delhi Hazrat Nizamuddin",
+      "Gudur Junction",
+      "Guntakal Junction",
+      "Guntur Junction",
+      "Hubli Junction",
+      "Hyderabad Deccan Nampally",
+      "Kakinada Port",
+      "Kolkata Santragachi Junction",
+      "Kolkata Shalimar",
+      "Machilipatnam",
+      "Madurai Junction",
+      "Narasapur",
+      "Puducherry",
+      "Puri",
+      "Secunderabad Junction",
+      "Shahu Maharaj Terminus",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Tiruppattur",
+    "imports": [
+      "Chennai Central"
+    ]
+  },
+  {
+    "name": "Tiruttani",
+    "imports": [
+      "Arakkonam Junction",
+      "Chennai Central"
+    ]
+  },
+  {
+    "name": "Tiruturaipudi Junction",
+    "imports": [
+      "Karaikkudi Junction",
+      "Thiruvarur Junction"
+    ]
+  },
+  {
+    "name": "Tiruvallur",
+    "imports": [
+      "Chennai Central",
+      "Kadambattur"
+    ]
+  },
+  {
+    "name": "Titlagarh",
+    "imports": [
+      "Jharsuguda Junction",
+      "Kolkata Howrah Junction",
+      "Raipur Junction"
+    ]
+  },
+  {
+    "name": "Trivandrum Central",
+    "imports": [
+      "Bangalore City Junction",
+      "Chennai Central",
+      "Chennai Egmore",
+      "Delhi Hazrat Nizamuddin",
+      "Ernakulam Junction (South)",
+      "Gorakhpur Junction",
+      "Guruvayur",
+      "Guwahati",
+      "Hyderabad Deccan Nampally",
+      "Indore Junction BG",
+      "Kolkata Shalimar",
+      "Kollam Junction",
+      "Korba",
+      "Kozhikode Main",
+      "Mangalore Central",
+      "Mumbai CST",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Nagercoil Junction",
+      "New Delhi",
+      "Nilambur Road",
+      "Palakkad Town",
+      "Shoranur Junction",
+      "Veraval"
+    ]
+  },
+  {
+    "name": "Trivandrum Kochuveli",
+    "imports": [
+      "Amritsar Junction",
+      "Bangalore City Junction",
+      "Bangalore Yesvantpur Junction",
+      "Bhavnagar Terminus",
+      "Bikaner Junction",
+      "Chandigarh",
+      "Dehradun",
+      "Hubli Junction",
+      "Mumbai Lokmanya Tilak Terminus",
+      "Nagercoil Junction"
+    ]
+  },
+  {
+    "name": "Tumkur",
+    "imports": [
+      "Bangalore City Junction"
+    ]
+  },
+  {
+    "name": "Tumsar Road",
+    "imports": [
+      "Tirodi"
+    ]
+  },
+  {
+    "name": "Tundla Junction",
+    "imports": [
+      "Etah",
+      "Kanpur Central"
+    ]
+  },
+  {
+    "name": "Tuticorin",
+    "imports": [
+      "Chennai Egmore",
+      "Coimbatore Main Junction",
+      "Mysore Junction",
+      "Tiruchendur",
+      "Tirunelveli Junction"
+    ]
+  },
+  {
+    "name": "Udagamandalam",
+    "imports": [
+      "Coonoor",
+      "Mettupalayam"
+    ]
+  },
+  {
+    "name": "Udaipur City",
+    "imports": [
+      "Ahmedabad Junction",
+      "Ajmer Junction",
+      "Chittaurgarh",
+      "Delhi Hazrat Nizamuddin",
+      "Delhi Sarai Rohilla",
+      "Gwalior Junction",
+      "Indore Junction BG",
+      "Kolkata Sealdah",
+      "Mumbai Bandra Terminus",
+      "Nimach"
+    ]
+  },
+  {
+    "name": "Udhampur",
+    "imports": [
+      "Ahmedabad Junction",
+      "Allahabad Junction",
+      "Jammu Tawi",
+      "New Delhi",
+      "Old Delhi"
+    ]
+  },
+  {
+    "name": "Ujjain Junction",
+    "imports": [
+      "Bhopal Junction",
+      "Dehradun",
+      "Fatehabad Chowk Junction",
+      "Indore Junction BG",
+      "Khandwa Junction",
+      "Mhow",
+      "Nagda Junction"
+    ]
+  },
+  {
+    "name": "Umarpada",
+    "imports": [
+      "Kosamba Junction"
+    ]
+  },
+  {
+    "name": "Una",
+    "imports": [
+      "Nangal Dam"
+    ]
+  },
+  {
+    "name": "Una Himachal",
+    "imports": [
+      "Haridwar Junction",
+      "New Delhi",
+      "Old Delhi"
+    ]
+  },
+  {
+    "name": "Unchahar Junction",
+    "imports": [
+      "Rae Bareli Junction"
+    ]
+  },
+  {
+    "name": "Vadodara Junction",
+    "imports": [
+      "Ahmedabad Junction",
+      "Anand Junction",
+      "Bhilad",
+      "Kathana",
+      "Kota Junction",
+      "Mumbai Central"
+    ]
+  },
+  {
+    "name": "Vadtal Swaminarayan",
+    "imports": [
+      "Anand Junction",
+      "Bharuch Junction"
+    ]
+  },
+  {
+    "name": "Valsad",
+    "imports": [
+      "Ahmedabad Junction",
+      "Dahod",
+      "Haridwar Junction",
+      "Kanpur Central",
+      "Mumbai Bandra Terminus",
+      "Mumbai Central",
+      "Puri",
+      "Sonpur Junction",
+      "Varanasi Junction",
+      "Viramgam Junction"
+    ]
+  },
+  {
+    "name": "Vapi",
+    "imports": [
+      "Virar"
+    ]
+  },
+  {
+    "name": "Varanasi City",
+    "imports": [
+      "Bhatni Junction"
+    ]
+  },
+  {
+    "name": "Varanasi Junction",
+    "imports": [
+      "Ahmedabad Junction",
+      "Allahabad City",
+      "Asansol Junction",
+      "Bareilly",
+      "Barkakana Junction",
+      "Dehradun",
+      "Delhi Anand Vihar Terminus",
+      "Gonda Junction",
+      "Gorakhpur Junction",
+      "Gwalior Junction",
+      "Jammu Tawi",
+      "Jodhpur Junction",
+      "Kanpur Central",
+      "Khajuraho",
+      "Kolkata Sealdah",
+      "Lucknow",
+      "Mughal Sarai Junction",
+      "Mumbai CST",
+      "Mumbai Dadar Central",
+      "Mumbai Lokmanya Tilak Terminus",
+      "New Delhi",
+      "Okha",
+      "Old Delhi",
+      "Partapgarh Junction",
+      "Rajgir",
+      "Rameswaram",
+      "Ramnagar",
+      "Ranchi Junction",
+      "Sambalpur Junction",
+      "Singrauli",
+      "Sultanpur",
+      "Surat"
+    ]
+  },
+  {
+    "name": "Vasco Da Gama",
+    "imports": [
+      "Bangalore City Junction",
+      "Bangalore Yesvantpur Junction",
+      "Chennai Central",
+      "Delhi Hazrat Nizamuddin",
+      "Hyderabad Kacheguda",
+      "Kolkata Howrah Junction",
+      "Kulem",
+      "Patna Junction",
+      "Velankanni"
+    ]
+  },
+  {
+    "name": "Velachery",
+    "imports": [
+      "Chennai Beach"
+    ]
+  },
+  {
+    "name": "Velankanni",
+    "imports": [
+      "Vasco Da Gama"
+    ]
+  },
+  {
+    "name": "Vellore Cantt.",
+    "imports": [
+      "Arakkonam Junction"
+    ]
+  },
+  {
+    "name": "Veraval",
+    "imports": [
+      "Ahmedabad Junction",
+      "Delvada",
+      "Dhasa Junction",
+      "Kodinar",
+      "Mumbai Central",
+      "Porbandar",
+      "Pune Junction",
+      "Rajkot Junction",
+      "Trivandrum Central"
+    ]
+  },
+  {
+    "name": "Verna",
+    "imports": [
+      "Mangalore Central"
+    ]
+  },
+  {
+    "name": "Vijayawada Junction",
+    "imports": [
+      "Bangalore Yesvantpur Junction",
+      "Bhadrachalam Road",
+      "Bitragunta",
+      "Chennai Central",
+      "Gudur Junction",
+      "Hubli Junction",
+      "Kakinada Port",
+      "Kazipet Junction",
+      "Rajahmundry",
+      "Rayagada",
+      "Sainagar Shirdi",
+      "Secunderabad Junction",
+      "Visakhapatnam Junction"
+    ]
+  },
+  {
+    "name": "Vikarabad Junction",
+    "imports": [
+      "Guntur Junction",
+      "Secunderabad Junction"
+    ]
+  },
+  {
+    "name": "Villupuram Junction",
+    "imports": [
+      "Madurai Junction",
+      "Mayiladuturai Junction",
+      "Puducherry",
+      "Tambaram"
+    ]
+  },
+  {
+    "name": "Vindhyachal",
+    "imports": [
+      "Lucknow"
+    ]
+  },
+  {
+    "name": "Viramgam Junction",
+    "imports": [
+      "Mahesana Junction",
+      "Okha",
+      "Valsad"
+    ]
+  },
+  {
+    "name": "Virar",
+    "imports": [
+      "Bharuch Junction",
+      "Dahanu Road",
+      "Surat",
+      "Valsad"
+    ]
+  },
+  {
+    "name": "Visakhapatnam Junction",
+    "imports": [
+      "Amritsar Junction",
+      "Bhubaneswar",
+      "Delhi Hazrat Nizamuddin",
+      "Durg Junction",
+      "Guntur Junction",
+      "Huzur Sahib Nanded",
+      "Hyderabad Deccan Nampally",
+      "Kakinada Port",
+      "Kirandul",
+      "Kolkata Shalimar",
+      "Kollam Junction",
+      "Korba",
+      "Machilipatnam",
+      "Narasapur",
+      "Raipur Junction",
+      "Rajahmundry",
+      "Rayagada",
+      "Sainagar Shirdi",
+      "Secunderabad Junction",
+      "Tirupati Main",
+      "Vijayawada Junction"
+    ]
+  },
+  {
+    "name": "Vriddhachalam Junction",
+    "imports": [
+      "Cuddalore Port Junction",
+      "Salem Junction",
+      "Tiruchirappalli Junction"
+    ]
+  },
+  {
+    "name": "Wadi Junction",
+    "imports": [
+      "Hyderabad Deccan Nampally",
+      "Solapur Junction"
+    ]
+  },
+  {
+    "name": "Wadsa",
+    "imports": [
+      "Chanda Fort"
+    ]
+  },
+  {
+    "name": "Waghai",
+    "imports": [
+      "Bilimora Junction"
+    ]
+  },
+  {
+    "name": "Wardha Junction",
+    "imports": [
+      "Amravati",
+      "Balharshah Junction",
+      "Bhusaval Junction",
+      "Nagpur Junction"
+    ]
+  },
+  {
+    "name": "Yamuna Bridge Agra",
+    "imports": [
+      "Bayana Junction"
+    ]
+  },
+  {
+    "name": "Yavatmal",
+    "imports": [
+      "Murtajapur"
+    ]
+  }
+]
