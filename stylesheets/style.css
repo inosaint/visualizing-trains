@@ -116,11 +116,13 @@ path.arc {
 
 .node:hover text {
   fill-opacity: 1;
+  fill: #2d3748;
 }
 
 .node.source text,
 .node.target text {
   fill-opacity: 1;
+  fill: #2d3748;
 }
 
 .link {
