@@ -78,8 +78,8 @@
       }
 
       .stations span {
-        color: #667eea;
-        font-weight: 500;
+        color: #4a5568;
+        font-weight: 400;
       }
 
       .legend {
@@ -112,17 +112,18 @@
         border-radius: 2px;
       }
 
-      .legend-color.outgoing {
-        background: #d62728;
-      }
-
-      .legend-color.incoming {
-        background: #2ca02c;
-      }
-
       .legend-color.default {
         background: #1f77b4;
         opacity: 0.4;
+      }
+
+      @keyframes pulse {
+        0%, 100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.4;
+        }
       }
 
       /* Smooth transitions for interactions */
@@ -142,18 +143,14 @@
         <h4>How to Use</h4>
         <div class="legend-item">
           <div class="legend-color default"></div>
-          <span>Hover over stations to see connections</span>
+          <span>All train route connections</span>
         </div>
         <div class="legend-item">
-          <div class="legend-color outgoing"></div>
-          <span>Outgoing connections (from station)</span>
-        </div>
-        <div class="legend-item">
-          <div class="legend-color incoming"></div>
-          <span>Incoming connections (to station)</span>
+          <div class="legend-color default" style="opacity: 1; animation: pulse 1.5s ease-in-out infinite;"></div>
+          <span>Active connections (pulsing)</span>
         </div>
         <div style="margin-top: 12px; font-size: 11px; color: #718096;">
-          💡 Click and drag to rotate the visualization
+          💡 Hover over station names to see their connections
         </div>
       </div>
     </div>
@@ -166,8 +163,6 @@ var w = 1280,
     h = 740,
     rx = w / 2,
     ry = h / 2,
-    m0,
-    rotate = 0,
     toStations = "";
 
 var cluster = d3.layout.cluster()
@@ -200,8 +195,7 @@ var svg = div.append("svg")
 
 svg.append("path")
     .attr("class", "arc")
-    .attr("d", d3.svg.arc().outerRadius(ry - 120).innerRadius(0).startAngle(0).endAngle(2 * Math.PI))
-    .on("mousedown", mousedown);
+    .attr("d", d3.svg.arc().outerRadius(ry - 120).innerRadius(0).startAngle(0).endAngle(2 * Math.PI));
 
 d3.json("train-stations.json", function(classes) {
   var nodes = cluster.nodes(packages.root(classes)),
@@ -234,51 +228,6 @@ d3.json("train-stations.json", function(classes) {
     path.attr("d", function(d, i) { return line(splines[i]); });
   });
 });
-
-d3.select(window)
-    .on("mousemove", mousemove)
-    .on("mouseup", mouseup);
-
-function mouse(e) {
-  return [e.pageX - rx, e.pageY - ry];
-}
-
-function mousedown() {
-  m0 = mouse(d3.event);
-  d3.event.preventDefault();
-}
-
-function mousemove() {
-  if (m0) {
-    var m1 = mouse(d3.event),
-        dm = Math.atan2(cross(m0, m1), dot(m0, m1)) * 180 / Math.PI;
-    var transform = "translateY(" + (ry - rx) + "px)rotateZ(" + dm + "deg)translateY(" + (rx - ry) + "px)";
-    div.style("-webkit-transform", transform);
-    div.style("transform", transform);
-  }
-}
-
-function mouseup() {
-  if (m0) {
-    var m1 = mouse(d3.event),
-        dm = Math.atan2(cross(m0, m1), dot(m0, m1)) * 180 / Math.PI;
-
-    rotate += dm;
-    if (rotate > 360) rotate -= 360;
-    else if (rotate < 0) rotate += 360;
-    m0 = null;
-
-    div.style("-webkit-transform", null);
-    div.style("transform", null);
-
-    svg
-        .attr("transform", "translate(" + rx + "," + ry + ")rotate(" + rotate + ")")
-      .selectAll("g.node text")
-        .attr("dx", function(d) { return (d.x + rotate) % 360 < 180 ? 8 : -8; })
-        .attr("text-anchor", function(d) { return (d.x + rotate) % 360 < 180 ? "start" : "end"; })
-        .attr("transform", function(d) { return (d.x + rotate) % 360 < 180 ? null : "rotate(180)"; });
-  }
-}
 
 function mouseover(d) {
   svg.selectAll("path.link.target-" + d.key)
