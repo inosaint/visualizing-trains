@@ -76,6 +76,8 @@
       /* Tooltip */
       .hover-tooltip {
         position: fixed;
+        top: 334px;
+        right: 30px;
         background: white;
         padding: 12px 16px;
         border-radius: 8px;
@@ -107,8 +109,8 @@
       /* Search Box */
       .search-box {
         position: fixed;
-        top: 30px;
-        left: 30px;
+        top: 90px;
+        right: 30px;
         background: white;
         padding: 12px 16px;
         border-radius: 8px;
@@ -346,8 +348,8 @@
         }
 
         .search-box {
-          top: 20px;
-          left: 20px;
+          top: 70px;
+          right: 20px;
         }
 
         .search-box input {
@@ -368,6 +370,8 @@
         }
 
         .hover-tooltip {
+          top: 270px;
+          right: 20px;
           max-width: 200px;
           font-size: 12px;
         }
@@ -472,8 +476,7 @@ d3.json("trains-full.json", function(classes) {
       .attr("class", function(d) { return "link source-" + d.source.key + " target-" + d.target.key; })
       .attr("d", function(d, i) { return line(splines[i]); })
       .on("mouseover", function(d) { lineMouseover(d, this); })
-      .on("mouseout", lineMouseout)
-      .on("mousemove", updateTooltipPosition);
+      .on("mouseout", lineMouseout);
 
   svg.selectAll("g.node")
       .data(nodes.filter(function(n) { return !n.children; }))
@@ -499,8 +502,7 @@ d3.json("trains-full.json", function(classes) {
       })
       .text(function(d) { var str = d.key; str = str.replace(/-/g, ' '); return str; })
       .on("mouseover", mouseover)
-      .on("mouseout", mouseout)
-      .on("mousemove", updateTooltipPosition);
+      .on("mouseout", mouseout);
 
   d3.select("input[type=range]").on("change", function() {
     line.tension(this.value / 100);
