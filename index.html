@@ -3,24 +3,172 @@
   <head>
     <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
     <link type="text/css" rel="stylesheet" href="./stylesheets/style.css"/>
-    <title>Connecting India</title>
-    </head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <title>Visualizing the Indian Train Network</title>
+    <style>
+      body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        margin: 0;
+        padding: 20px;
+        overflow-x: hidden;
+      }
+
+      .info-panel {
+        float: right;
+        margin-left: 100px;
+        margin-right: 40px;
+        width: 320px;
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+      }
+
+      .info-panel h2 {
+        font-size: 32px;
+        font-weight: 700;
+        color: #1a202c;
+        margin: 0 0 20px 0;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      .info-panel p {
+        font-size: 14px;
+        line-height: 1.7;
+        color: #4a5568;
+        margin-bottom: 16px;
+      }
+
+      .info-panel a {
+        color: #667eea;
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.2s;
+      }
+
+      .info-panel a:hover {
+        color: #764ba2;
+      }
+
+      .stations {
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 2px solid #e2e8f0;
+      }
+
+      .stations h4 {
+        font-size: 18px;
+        font-weight: 600;
+        color: #2d3748;
+        margin: 0 0 16px 0;
+      }
+
+      .stations p {
+        font-size: 13px;
+        margin-bottom: 12px;
+      }
+
+      .stations strong {
+        color: #2d3748;
+        font-weight: 600;
+      }
+
+      .stations span {
+        color: #667eea;
+        font-weight: 500;
+      }
+
+      .legend {
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        margin-top: 20px;
+      }
+
+      .legend h4 {
+        font-size: 14px;
+        font-weight: 600;
+        color: #2d3748;
+        margin: 0 0 12px 0;
+      }
+
+      .legend-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 8px;
+        font-size: 12px;
+        color: #4a5568;
+      }
+
+      .legend-color {
+        width: 20px;
+        height: 3px;
+        margin-right: 10px;
+        border-radius: 2px;
+      }
+
+      .legend-color.outgoing {
+        background: #d62728;
+      }
+
+      .legend-color.incoming {
+        background: #2ca02c;
+      }
+
+      .legend-color.default {
+        background: #1f77b4;
+        opacity: 0.4;
+      }
+
+      /* Smooth transitions for interactions */
+      .node text {
+        transition: fill 0.2s ease;
+      }
+
+      .link {
+        transition: stroke 0.2s ease, stroke-opacity 0.2s ease;
+      }
+    </style>
+  </head>
   <body>
-    <h2>
-      Connecting<br>
-      India
-    </h2>
-    <div style="position:absolute;bottom:0;font-size:18px;"> 
+
+    <div style="position:absolute;bottom:20px;left:20px;font-size:18px;">
+      <div class="legend">
+        <h4>How to Use</h4>
+        <div class="legend-item">
+          <div class="legend-color default"></div>
+          <span>Hover over stations to see connections</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-color outgoing"></div>
+          <span>Outgoing connections (from station)</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-color incoming"></div>
+          <span>Incoming connections (to station)</span>
+        </div>
+        <div style="margin-top: 12px; font-size: 11px; color: #718096;">
+          💡 Click and drag to rotate the visualization
+        </div>
+      </div>
+    </div>
+
     <script src="./d3/d3.v3.min.js"></script>
-   
+
     <script type="text/javascript">
 
 var w = 1280,
-    h = 800,
+    h = 740,
     rx = w / 2,
     ry = h / 2,
     m0,
-    rotate = 0;
+    rotate = 0,
+    toStations = "";
 
 var cluster = d3.layout.cluster()
     .size([360, ry - 120])
@@ -34,19 +182,19 @@ var line = d3.svg.line.radial()
     .radius(function(d) { return d.y; })
     .angle(function(d) { return d.x / 180 * Math.PI; });
 
-// Chrome 15 bug: <http://code.google.com/p/chromium/issues/detail?id=98951>
-var div = d3.select("body").insert("div", "h2")
+var div = d3.select("body").insert("div", ".info-panel")
     .style("top", "-80px")
     .style("left", "-160px")
     .style("width", w + "px")
-    .style("height", w + "px")
+    .style("height", h + "px")
     .style("position", "absolute")
     .style("-webkit-backface-visibility", "hidden")
-    .style("backface-visibility", "hidden");
+    .style("backface-visibility", "hidden")
+    .style("margin-top", "40px");
 
 var svg = div.append("svg")
     .attr("width", w)
-    .attr("height", w)
+    .attr("height", h)
   .append("g")
     .attr("transform", "translate(" + rx + "," + ry + ")");
 
@@ -140,6 +288,16 @@ function mouseover(d) {
   svg.selectAll("path.link.source-" + d.key)
       .classed("source", true)
       .each(updateNodes("target", true));
+
+  document.getElementById('from').innerHTML = d.name;
+
+  for(var i = 0; i < d.imports.length; i++) {
+    toStations += d.imports[i];
+    toStations += "<br>";
+  }
+  document.getElementById('to').innerHTML = toStations;
+
+  toStations = "";
 }
 
 function mouseout(d) {
@@ -151,7 +309,7 @@ function mouseout(d) {
       .classed("target", false)
       .each(updateNodes("source", false));
 }
-  
+
 function updateNodes(name, value) {
   return function(d) {
     if (value) this.parentNode.appendChild(this);
@@ -180,11 +338,9 @@ var packages = {
         node = map[name] = data || {name: name, children: []};
 
         if (name.length) {
-
           node.parent = find(name.substring(0, i = name.lastIndexOf(".")));
           node.parent.children.push(node);
           node.key = name.substring(i + 1);
-          
         }
       }
       return node;
@@ -209,18 +365,33 @@ var packages = {
 
     // For each import, construct a link from the source to target node.
     nodes.forEach(function(d) {
-      
       if (d.imports) d.imports.forEach(function(i) {
         imports.push({source: map[d.name], target: map[i]});
       });
-
     });
 
     return imports;
   }
 };
 
-
     </script>
+
+    <div class="info-panel">
+      <h2>Connecting India</h2>
+
+      <p>Indian Railways is a state-owned enterprise, owned and operated by the Government of India through the Ministry of Railways. It is one of the world's largest railway networks comprising 115,000 km (71,000 mi) of track over a route of 65,000 km (40,000 mi) and 7,500 stations.</p>
+
+      <p>This visualization is a humble attempt to visualize the total number of trains that make up this humongous network. The visualization is currently a prototype with around 40 stations on it.</p>
+
+      <p>The full dataset can be found <a href="./data/trains-full.csv">here</a>.</p>
+
+      <p>Concept by <a href="http://twitter.com/kenneth">Kenneth</a> and <a href="http://in.linkedin.com/pub/shweta-humnabadkar-cua/7/997/457">Shweta</a>, students of Information and Interface Design, at National Institute of Design, R & D Campus Bangalore.</p>
+
+      <div class="stations">
+        <h4>Stations</h4>
+        <p><strong>From:</strong> <br><span id="from">Hover over a station</span></p>
+        <p><strong>To:</strong> <br><span id="to">—</span></p>
+      </div>
+    </div>
   </body>
 </html>
