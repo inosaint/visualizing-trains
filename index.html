@@ -10,76 +10,12 @@
         font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
         background: #f5f7fa;
         margin: 0;
-        padding: 20px;
-        overflow-x: hidden;
-      }
-
-      .info-panel {
-        float: right;
-        margin-left: 100px;
-        margin-right: 40px;
-        width: 320px;
-        background: white;
-        padding: 30px;
-        border-radius: 12px;
-        box-shadow: 0 8px 30px rgba(0,0,0,0.12);
-      }
-
-      .info-panel h2 {
-        font-size: 32px;
-        font-weight: 700;
-        color: #1a202c;
-        margin: 0 0 20px 0;
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        background-clip: text;
-      }
-
-      .info-panel p {
-        font-size: 14px;
-        line-height: 1.7;
-        color: #4a5568;
-        margin-bottom: 16px;
-      }
-
-      .info-panel a {
-        color: #667eea;
-        text-decoration: none;
-        font-weight: 500;
-        transition: color 0.2s;
-      }
-
-      .info-panel a:hover {
-        color: #764ba2;
-      }
-
-      .stations {
-        margin-top: 30px;
-        padding-top: 20px;
-        border-top: 2px solid #e2e8f0;
-      }
-
-      .stations h4 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #2d3748;
-        margin: 0 0 16px 0;
-      }
-
-      .stations p {
-        font-size: 13px;
-        margin-bottom: 12px;
-      }
-
-      .stations strong {
-        color: #2d3748;
-        font-weight: 600;
-      }
-
-      .stations span {
-        color: #4a5568;
-        font-weight: 400;
+        padding: 0;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
       }
 
       .legend {
@@ -165,6 +101,156 @@
         font-size: 13px;
         line-height: 1.5;
       }
+
+      /* Info Icon */
+      .info-icon {
+        position: fixed;
+        bottom: 30px;
+        left: 30px;
+        width: 48px;
+        height: 48px;
+        background: white;
+        border-radius: 50%;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 1001;
+        transition: all 0.3s ease;
+      }
+
+      .info-icon:hover {
+        transform: scale(1.1);
+        box-shadow: 0 6px 25px rgba(0,0,0,0.2);
+      }
+
+      .info-icon svg {
+        width: 24px;
+        height: 24px;
+        fill: #667eea;
+      }
+
+      /* Modal Overlay */
+      .modal-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.5);
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s ease, visibility 0.3s ease;
+        z-index: 1002;
+      }
+
+      .modal-overlay.active {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      /* Info Modal */
+      .info-modal {
+        position: fixed;
+        top: 0;
+        right: -500px;
+        width: 450px;
+        height: 100vh;
+        background: white;
+        box-shadow: -4px 0 20px rgba(0,0,0,0.15);
+        transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: 1003;
+        overflow-y: auto;
+        padding: 40px;
+      }
+
+      .info-modal.active {
+        right: 0;
+      }
+
+      .info-modal .close-btn {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        width: 32px;
+        height: 32px;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform 0.2s ease;
+      }
+
+      .info-modal .close-btn:hover {
+        transform: rotate(90deg);
+      }
+
+      .info-modal .close-btn svg {
+        width: 24px;
+        height: 24px;
+        fill: #4a5568;
+      }
+
+      .info-modal h2 {
+        font-size: 32px;
+        font-weight: 700;
+        color: #1a202c;
+        margin: 0 0 20px 0;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      .info-modal p {
+        font-size: 14px;
+        line-height: 1.7;
+        color: #4a5568;
+        margin-bottom: 16px;
+      }
+
+      .info-modal a {
+        color: #667eea;
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.2s;
+      }
+
+      .info-modal a:hover {
+        color: #764ba2;
+      }
+
+      .info-modal .stations {
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 2px solid #e2e8f0;
+      }
+
+      .info-modal .stations h4 {
+        font-size: 18px;
+        font-weight: 600;
+        color: #2d3748;
+        margin: 0 0 16px 0;
+      }
+
+      .info-modal .stations p {
+        font-size: 13px;
+        margin-bottom: 12px;
+      }
+
+      .info-modal .stations strong {
+        color: #2d3748;
+        font-weight: 600;
+      }
+
+      .info-modal .stations span {
+        color: #4a5568;
+        font-weight: 400;
+      }
     </style>
   </head>
   <body>
@@ -174,12 +260,47 @@
       <div class="connections" id="tooltip-content"></div>
     </div>
 
+    <!-- Info Icon -->
+    <div class="info-icon" id="infoIcon">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+      </svg>
+    </div>
+
+    <!-- Modal Overlay -->
+    <div class="modal-overlay" id="modalOverlay"></div>
+
+    <!-- Info Modal -->
+    <div class="info-modal" id="infoModal">
+      <button class="close-btn" id="closeModal">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+        </svg>
+      </button>
+
+      <h2>Connecting India</h2>
+
+      <p>Indian Railways is a state-owned enterprise, owned and operated by the Government of India through the Ministry of Railways. It is one of the world's largest railway networks comprising 115,000 km (71,000 mi) of track over a route of 65,000 km (40,000 mi) and 7,500 stations.</p>
+
+      <p>This visualization is a humble attempt to visualize the total number of trains that make up this humongous network. The visualization currently displays 735 stations with their connections.</p>
+
+      <p>The full dataset can be found <a href="./data/trains-full.csv">here</a>.</p>
+
+      <p>Concept by <a href="http://twitter.com/kenneth">Kenneth</a> and <a href="http://in.linkedin.com/pub/shweta-humnabadkar-cua/7/997/457">Shweta</a>, students of Information and Interface Design, at National Institute of Design, R & D Campus Bangalore.</p>
+
+      <div class="stations">
+        <h4>Live Connections</h4>
+        <p><strong>From:</strong> <br><span id="from">Hover over a station</span></p>
+        <p><strong>To:</strong> <br><span id="to">—</span></p>
+      </div>
+    </div>
+
     <script src="./d3/d3.v3.min.js"></script>
 
     <script type="text/javascript">
 
-var w = 1280,
-    h = 740,
+var w = 2560,
+    h = 1480,
     rx = w / 2,
     ry = h / 2,
     toStations = "";
@@ -196,7 +317,7 @@ var line = d3.svg.line.radial()
     .radius(function(d) { return d.y; })
     .angle(function(d) { return d.x / 180 * Math.PI; });
 
-var div = d3.select("body").insert("div", ".info-panel")
+var div = d3.select("body").insert("div", "script")
     .style("top", "20px")
     .style("left", "-160px")
     .style("width", w + "px")
@@ -442,22 +563,26 @@ var packages = {
 
     </script>
 
-    <div class="info-panel">
-      <h2>Connecting India</h2>
+    <script>
+      // Modal functionality
+      var infoIcon = document.getElementById('infoIcon');
+      var infoModal = document.getElementById('infoModal');
+      var modalOverlay = document.getElementById('modalOverlay');
+      var closeModal = document.getElementById('closeModal');
 
-      <p>Indian Railways is a state-owned enterprise, owned and operated by the Government of India through the Ministry of Railways. It is one of the world's largest railway networks comprising 115,000 km (71,000 mi) of track over a route of 65,000 km (40,000 mi) and 7,500 stations.</p>
+      function openModal() {
+        infoModal.classList.add('active');
+        modalOverlay.classList.add('active');
+      }
 
-      <p>This visualization is a humble attempt to visualize the total number of trains that make up this humongous network. The visualization is currently a prototype with around 40 stations on it.</p>
+      function closeModalFunc() {
+        infoModal.classList.remove('active');
+        modalOverlay.classList.remove('active');
+      }
 
-      <p>The full dataset can be found <a href="./data/trains-full.csv">here</a>.</p>
-
-      <p>Concept by <a href="http://twitter.com/kenneth">Kenneth</a> and <a href="http://in.linkedin.com/pub/shweta-humnabadkar-cua/7/997/457">Shweta</a>, students of Information and Interface Design, at National Institute of Design, R & D Campus Bangalore.</p>
-
-      <div class="stations">
-        <h4>Stations</h4>
-        <p><strong>From:</strong> <br><span id="from">Hover over a station</span></p>
-        <p><strong>To:</strong> <br><span id="to">—</span></p>
-      </div>
-    </div>
+      infoIcon.addEventListener('click', openModal);
+      closeModal.addEventListener('click', closeModalFunc);
+      modalOverlay.addEventListener('click', closeModalFunc);
+    </script>
   </body>
 </html>
