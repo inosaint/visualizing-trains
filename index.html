@@ -12,8 +12,7 @@
         background: #f5f7fa;
         margin: 0;
         padding: 0;
-        overflow: hidden;
-        overflow-x: hidden;
+        overflow: auto;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -480,11 +479,9 @@ var line = d3.svg.line.radial()
     .angle(function(d) { return d.x / 180 * Math.PI; });
 
 var div = d3.select("body").insert("div", "script")
-    .style("top", "20px")
-    .style("left", "-160px")
     .style("width", w + "px")
     .style("height", h + "px")
-    .style("position", "absolute")
+    .style("position", "relative")
     .style("-webkit-backface-visibility", "hidden")
     .style("backface-visibility", "hidden");
 
